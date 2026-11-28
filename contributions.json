@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T12:50:01Z",
+  "generated_at": "2026-11-28T18:50:22Z",
   "username": "mohitmishra786",
   "total_merged_prs": 198,
   "total_repos": 25,
@@ -7,7 +7,7 @@
     {
       "repo": "ggml-org/llama.cpp",
       "url": "https://github.com/ggml-org/llama.cpp",
-      "stars": 136467,
+      "stars": 136482,
       "description": "LLM inference in C/C++",
       "language": "C++",
       "merged_prs": 1,
@@ -24,7 +24,7 @@
     {
       "repo": "llvm/llvm-project",
       "url": "https://github.com/llvm/llvm-project",
-      "stars": 41632,
+      "stars": 41638,
       "description": "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.",
       "language": "LLVM",
       "merged_prs": 1,
@@ -41,7 +41,7 @@
     {
       "repo": "jenkinsci/jenkins",
       "url": "https://github.com/jenkinsci/jenkins",
-      "stars": 26824,
+      "stars": 26823,
       "description": "Jenkins automation server",
       "language": "Java",
       "merged_prs": 1,
@@ -58,7 +58,7 @@
     {
       "repo": "systemd/systemd",
       "url": "https://github.com/systemd/systemd",
-      "stars": 17072,
+      "stars": 17075,
       "description": "The systemd System and Service Manager ",
       "language": "C",
       "merged_prs": 3,
@@ -75,7 +75,7 @@
     {
       "repo": "winsw/winsw",
       "url": "https://github.com/winsw/winsw",
-      "stars": 14469,
+      "stars": 14467,
       "description": "A wrapper executable that can run any executable as a Windows service, in a permissive license.",
       "language": "C#",
       "merged_prs": 5,
@@ -109,7 +109,7 @@
     {
       "repo": "kirodotdev/KiroCrew",
       "url": "https://github.com/kirodotdev/KiroCrew",
-      "stars": 5119,
+      "stars": 5124,
       "description": "A persistent workspace for development work that self-improves and continues beyond one session.",
       "language": "Python",
       "merged_prs": 1,
@@ -126,7 +126,7 @@
     {
       "repo": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "stars": 4590,
+      "stars": 4660,
       "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
       "language": "Rust",
       "merged_prs": 46,
@@ -143,7 +143,7 @@
     {
       "repo": "sched-ext/scx",
       "url": "https://github.com/sched-ext/scx",
-      "stars": 2267,
+      "stars": 2269,
       "description": "sched_ext schedulers and tools",
       "language": "C",
       "merged_prs": 5,
@@ -160,7 +160,7 @@
     {
       "repo": "Seafoam-Labs/Shelly-ALPM",
       "url": "https://github.com/Seafoam-Labs/Shelly-ALPM",
-      "stars": 1305,
+      "stars": 1306,
       "description": "Pacman alternative for ArchLinux, designed with you in mind.",
       "language": "Zig",
       "merged_prs": 5,
@@ -177,7 +177,7 @@
     {
       "repo": "edgcpp/compiler",
       "url": "https://github.com/edgcpp/compiler",
-      "stars": 1053,
+      "stars": 1054,
       "description": "The Open EDG C & C++ Compiler Project",
       "language": "C",
       "merged_prs": 7,
@@ -194,7 +194,7 @@
     {
       "repo": "sous-labs/songe",
       "url": "https://github.com/sous-labs/songe",
-      "stars": 929,
+      "stars": 931,
       "description": "A training engine for your local model, using your idle compute",
       "language": "Python",
       "merged_prs": 22,
@@ -228,7 +228,7 @@
     {
       "repo": "iamd3vil/blobasaur",
       "url": "https://github.com/iamd3vil/blobasaur",
-      "stars": 497,
+      "stars": 498,
       "description": "A Blob store based on SQLite compatible with Redis protocol",
       "language": "Rust",
       "merged_prs": 3,
