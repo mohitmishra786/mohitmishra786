@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28",
+  "generated_at": "2026-11-29",
   "total_repositories": 81,
   "total_code_lines": 443631,
   "total_files": 3664,
@@ -193,14 +193,14 @@
     }
   ],
   "contributions": {
-    "prs": 156,
-    "added": 32263,
-    "removed": 2981,
+    "prs": 158,
+    "added": 34165,
+    "removed": 3017,
     "languages": [
       {
         "name": "Python",
-        "added": 13644,
-        "removed": 563
+        "added": 15390,
+        "removed": 599
       },
       {
         "name": "Rust",
@@ -209,7 +209,7 @@
       },
       {
         "name": "Other",
-        "added": 3065,
+        "added": 3219,
         "removed": 119
       },
       {
@@ -299,7 +299,7 @@
       },
       {
         "name": "TOML",
-        "added": 5,
+        "added": 7,
         "removed": 0
       }
     ],
@@ -316,8 +316,8 @@
       },
       {
         "name": "sous-labs/songe",
-        "added": 2552,
-        "removed": 315
+        "added": 4454,
+        "removed": 351
       },
       {
         "name": "AmadeusITGroup/ai-primitives-hub",
