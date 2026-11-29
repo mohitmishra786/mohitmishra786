@@ -49,22 +49,22 @@
 ## Recently merged PRs
 
 <!-- RECENT-PRS:START -->
+- [sous-labs/songe#284](https://github.com/sous-labs/songe/pull/284): Serve the Responses API \(/v1/responses\) for Codex CLI, merged 2026-11-28
+- [sous-labs/songe#282](https://github.com/sous-labs/songe/pull/282): Continue in songe init: Songe's models in its config.yaml, merged 2026-11-28
 - [kirodotdev/KiroCrew#40711](https://github.com/kirodotdev/KiroCrew/pull/40711): fix: say the gateway is not running in kirocrew artifact, merged 2026-11-27
 - [EL4CTEO/fast-anything#162](https://github.com/EL4CTEO/fast-anything/pull/162): java, kotlin: pass NaN and infinity between the app and the port, merged 2026-11-26
 - [EL4CTEO/fast-anything#160](https://github.com/EL4CTEO/fast-anything/pull/160): tests: build the C test apps without FMA contraction, merged 2026-11-26
-- [AmadeusITGroup/ai-primitives-hub#706](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/706): fix\(cli\): report an unusable profile file in profile publish, merged 2026-11-26
-- [perses/plugins#954](https://github.com/perses/plugins/pull/954): \[BUGFIX\] TimeSeriesChart: match byName overrides exactly in the migration, merged 2026-11-26
 <!-- RECENT-PRS:END -->
 
 <details>
 <summary><b>Open PRs</b></summary>
 
 <!-- OPEN-PRS:START -->
-- [sous-labs/songe#284](https://github.com/sous-labs/songe/pull/284): Serve the Responses API \(/v1/responses\) for Codex CLI, opened 2026-11-27
-- [sous-labs/songe#282](https://github.com/sous-labs/songe/pull/282): Continue in songe init: Songe's models in its config.yaml, opened 2026-11-27
 - [winsw/winsw#1554](https://github.com/winsw/winsw/pull/1554): v3 - Do not require an elevated token for restart\!, opened 2026-11-26
 - [iamd3vil/blobasaur#69](https://github.com/iamd3vil/blobasaur/pull/69): feat\(protocol\): support SET NX, XX and GET, opened 2026-11-26
 - [winsw/winsw#1544](https://github.com/winsw/winsw/pull/1544): v2 - Do not dispose processes in the exit callback, opened 2026-11-24
+- [jenkinsci/jenkins#27854](https://github.com/jenkinsci/jenkins/pull/27854): Reject agent names that resolve to the built-in node, opened 2026-11-22
+- [jenkinsci/jenkins#27853](https://github.com/jenkinsci/jenkins/pull/27853): Count jobs with unnormalized label strings in Label\#getTiedJobCount, opened 2026-11-22
 <!-- OPEN-PRS:END -->
 
 </details>
@@ -85,22 +85,22 @@
 ## Issues I've reported
 
 <!-- OPEN-ISSUES:START -->
-- [sous-labs/songe#283](https://github.com/sous-labs/songe/issues/283): Codex CLI: serve the Responses API \(/v1/responses\), opened 2026-11-27
 - [iamd3vil/blobasaur#63](https://github.com/iamd3vil/blobasaur/issues/63): SET: support NX, XX and GET options, opened 2026-11-25
 - [llvm/llvm-project#245877](https://github.com/llvm/llvm-project/issues/245877): \[clang\] Follow-up to \#244494: share the bool enum check with getScalarTypeKind and add…, opened 2026-11-25
 - [github/copilot-cli#5547](https://github.com/github/copilot-cli/issues/5547): install.sh: VERSION=prerelease installs an older build than the latest stable release, opened 2026-11-21
 - [github/github-mcp-server#3915](https://github.com/github/github-mcp-server/issues/3915): Notification and search tools ignore owner when repo is missing and act on all…, opened 2026-11-21
+- [winsw/winsw#1535](https://github.com/winsw/winsw/issues/1535): v2 - .NET 8 Debug executables stop right after the service starts the wrapped executable, opened 2026-11-21
 <!-- OPEN-ISSUES:END -->
 
 <details>
 <summary><b>Recently closed</b></summary>
 
 <!-- CLOSED-ISSUES:START -->
+- [sous-labs/songe#283](https://github.com/sous-labs/songe/issues/283): Codex CLI: serve the Responses API \(/v1/responses\), resolved 2026-11-28
 - [kirodotdev/KiroCrew#40647](https://github.com/kirodotdev/KiroCrew/issues/40647): kirocrew artifact shows raw urlopen error text when the gateway is not running, resolved 2026-11-27
 - [EL4CTEO/fast-anything#159](https://github.com/EL4CTEO/fast-anything/issues/159): C typed-values test fails on macOS: clang fuses t += ys\[i\] \* k into an FMA, resolved 2026-11-26
 - [EL4CTEO/fast-anything#161](https://github.com/EL4CTEO/fast-anything/issues/161): Java and Kotlin: calls with NaN or infinity are never recorded, resolved 2026-11-26
 - [AmadeusITGroup/ai-primitives-hub#704](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/704): \[Bug\]: profile publish crashes \(exit 70\) on an empty or malformed profile file instead…, resolved 2026-11-26
-- [perses/perses#4786](https://github.com/perses/perses/issues/4786): Grafana migration: TimeSeriesChart byName overrides are matched as a regexp, resolved 2026-11-26
 <!-- CLOSED-ISSUES:END -->
 
 </details>
