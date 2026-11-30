@@ -34,11 +34,11 @@
 <!-- FEATURED-CONTRIBUTIONS:START -->
 | Repository | What I worked on | Merged PRs | Stars |
 |---|---|---:|---:|
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 136.7k |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 136.8k |
 | [llvm/llvm-project](https://github.com/llvm/llvm-project) | \[clang\] Convert to a C23 enum with bool underlying type like bool | [1](https://github.com/llvm/llvm-project/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 41.7k |
 | [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) | Set page title on the build's Recorded Fingerprints page | [1](https://github.com/jenkinsci/jenkins/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 26.8k |
 | [systemd/systemd](https://github.com/systemd/systemd) | man: document all LoadState values | [3](https://github.com/systemd/systemd/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 17.1k |
-| [winsw/winsw](https://github.com/winsw/winsw) | Do not dispose processes in the exit callback | [6](https://github.com/winsw/winsw/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 14.5k |
+| [winsw/winsw](https://github.com/winsw/winsw) | v3 - Do not require an elevated token for restart\! | [7](https://github.com/winsw/winsw/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 14.5k |
 | [sched-ext/scx](https://github.com/sched-ext/scx) | scx\_mlfq fix for RT drain on not-yet-created DSQs; README kernel-config note | [5](https://github.com/sched-ext/scx/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 2.3k |
 | [edgcpp/compiler](https://github.com/edgcpp/compiler) | C++ front-end fixes: auto deduction from void, 128-bit integer limits, \<meta\>/reflection | [7](https://github.com/edgcpp/compiler/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 1.1k |
 | [sched-ext/scx-loader](https://github.com/sched-ext/scx-loader) | Removed leftover scxtui references from README and scxctl | [1](https://github.com/sched-ext/scx-loader/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 53 |
@@ -49,11 +49,11 @@
 ## Recently merged PRs
 
 <!-- RECENT-PRS:START -->
+- [winsw/winsw#1554](https://github.com/winsw/winsw/pull/1554): v3 - Do not require an elevated token for restart\!, merged 2026-11-30
 - [winsw/winsw#1544](https://github.com/winsw/winsw/pull/1544): Do not dispose processes in the exit callback, merged 2026-11-29
 - [sous-labs/songe#284](https://github.com/sous-labs/songe/pull/284): Serve the Responses API \(/v1/responses\) for Codex CLI, merged 2026-11-28
 - [sous-labs/songe#282](https://github.com/sous-labs/songe/pull/282): Continue in songe init: Songe's models in its config.yaml, merged 2026-11-28
 - [kirodotdev/KiroCrew#40711](https://github.com/kirodotdev/KiroCrew/pull/40711): fix: say the gateway is not running in kirocrew artifact, merged 2026-11-27
-- [EL4CTEO/fast-anything#162](https://github.com/EL4CTEO/fast-anything/pull/162): java, kotlin: pass NaN and infinity between the app and the port, merged 2026-11-26
 <!-- RECENT-PRS:END -->
 
 <details>
@@ -63,8 +63,8 @@
 - [AmadeusITGroup/ai-primitives-hub#733](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/733): fix\(infra\): build awesome-copilot bundles with the adapter's manifest in the CLI, opened 2026-11-29
 - [AmadeusITGroup/ai-primitives-hub#731](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/731): docs: explain how to remove files left by CLI 0.2.1 uninstall, opened 2026-11-29
 - [AmadeusITGroup/ai-primitives-hub#730](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/730): fix\(cli\): install awesome-copilot bundles from the source's configured branch, opened 2026-11-29
-- [winsw/winsw#1554](https://github.com/winsw/winsw/pull/1554): v3 - Do not require an elevated token for restart\!, opened 2026-11-26
 - [iamd3vil/blobasaur#69](https://github.com/iamd3vil/blobasaur/pull/69): feat\(protocol\): support SET NX, XX and GET, opened 2026-11-26
+- [jenkinsci/jenkins#27854](https://github.com/jenkinsci/jenkins/pull/27854): Reject agent names that resolve to the built-in node, opened 2026-11-22
 <!-- OPEN-PRS:END -->
 
 </details>
@@ -96,11 +96,11 @@
 <summary><b>Recently closed</b></summary>
 
 <!-- CLOSED-ISSUES:START -->
+- [winsw/winsw#1533](https://github.com/winsw/winsw/issues/1533): restart\! fails with Access is denied for non-administrator service accounts, resolved 2026-11-30
 - [sous-labs/songe#283](https://github.com/sous-labs/songe/issues/283): Codex CLI: serve the Responses API \(/v1/responses\), resolved 2026-11-28
 - [kirodotdev/KiroCrew#40647](https://github.com/kirodotdev/KiroCrew/issues/40647): kirocrew artifact shows raw urlopen error text when the gateway is not running, resolved 2026-11-27
 - [EL4CTEO/fast-anything#159](https://github.com/EL4CTEO/fast-anything/issues/159): C typed-values test fails on macOS: clang fuses t += ys\[i\] \* k into an FMA, resolved 2026-11-26
 - [EL4CTEO/fast-anything#161](https://github.com/EL4CTEO/fast-anything/issues/161): Java and Kotlin: calls with NaN or infinity are never recorded, resolved 2026-11-26
-- [AmadeusITGroup/ai-primitives-hub#704](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/704): \[Bug\]: profile publish crashes \(exit 70\) on an empty or malformed profile file instead…, resolved 2026-11-26
 <!-- CLOSED-ISSUES:END -->
 
 </details>
