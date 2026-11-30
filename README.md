@@ -151,12 +151,12 @@
 </p>
 
 <!-- LOC-STATS-START -->
-![Lines of code in my public repos: 443,631](https://img.shields.io/badge/code%20in%20my%20public%20repos-443.63k%20lines-blue) ![Lines added in merged PRs to other projects: 34,165](https://img.shields.io/badge/added%20via%20merged%20PRs%20to%20other%20projects-34.16k%20lines-green)
+![Lines of code in my public repos: 443,631](https://img.shields.io/badge/code%20in%20my%20public%20repos-443.63k%20lines-blue) ![Lines added in merged PRs to other projects: 34,168](https://img.shields.io/badge/added%20via%20merged%20PRs%20to%20other%20projects-34.17k%20lines-green)
 
 <details>
 <summary>Lines-of-code details</summary>
 
-_As of 2026-11-29. Counts own public, non-fork, non-archived repositories (cloc, excluding data/docs formats and vendored/build directories)._
+_As of 2026-11-30. Counts own public, non-fork, non-archived repositories (cloc, excluding data/docs formats and vendored/build directories)._
 
 | Metric | Count |
 |--------|------:|
@@ -213,13 +213,13 @@ _As of 2026-11-29. Counts own public, non-fork, non-archived repositories (cloc,
 | [mohitmishra786/repo2video](https://github.com/mohitmishra786/repo2video) | 6,997 |
 | [mohitmishra786/never](https://github.com/mohitmishra786/never) | 6,610 |
 
-**Lines changed in my 158 merged PRs to other people's public repos**: +34,165 / -3,017 _(from the PR file diffs; data, docs, lockfiles and notebooks excluded)_
+**Lines changed in my 159 merged PRs to other people's public repos**: +34,168 / -3,021 _(from the PR file diffs; data, docs, lockfiles and notebooks excluded)_
 
 | Language | Added | Removed |
 |----------|------:|--------:|
 | Python | 15,390 | 599 |
 | Rust | 6,607 | 544 |
-| Other | 3,219 | 119 |
+| Other | 3,222 | 123 |
 | Dart | 2,431 | 1,008 |
 | TypeScript | 1,997 | 137 |
 | YAML | 1,349 | 11 |

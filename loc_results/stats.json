@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29",
+  "generated_at": "2026-11-30",
   "total_repositories": 81,
   "total_code_lines": 443631,
   "total_files": 3664,
@@ -193,9 +193,9 @@
     }
   ],
   "contributions": {
-    "prs": 158,
-    "added": 34165,
-    "removed": 3017,
+    "prs": 159,
+    "added": 34168,
+    "removed": 3021,
     "languages": [
       {
         "name": "Python",
@@ -209,8 +209,8 @@
       },
       {
         "name": "Other",
-        "added": 3219,
-        "removed": 119
+        "added": 3222,
+        "removed": 123
       },
       {
         "name": "Dart",
@@ -380,14 +380,14 @@
         "removed": 4
       },
       {
+        "name": "winsw/winsw",
+        "added": 38,
+        "removed": 18
+      },
+      {
         "name": "sched-ext/scx",
         "added": 35,
         "removed": 73
-      },
-      {
-        "name": "winsw/winsw",
-        "added": 35,
-        "removed": 14
       },
       {
         "name": "microsoft/nvx",
