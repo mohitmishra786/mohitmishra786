@@ -41,7 +41,7 @@
 | [winsw/winsw](https://github.com/winsw/winsw) | v3 - Publish the Arm64 executable in releases | [8](https://github.com/winsw/winsw/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 14.5k |
 | [sched-ext/scx](https://github.com/sched-ext/scx) | scx\_mlfq fix for RT drain on not-yet-created DSQs; README kernel-config note | [5](https://github.com/sched-ext/scx/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 2.3k |
 | [edgcpp/compiler](https://github.com/edgcpp/compiler) | C++ front-end fixes: auto deduction from void, 128-bit integer limits, \<meta\>/reflection | [7](https://github.com/edgcpp/compiler/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 1.1k |
-| [sched-ext/scx-loader](https://github.com/sched-ext/scx-loader) | Removed leftover scxtui references from README and scxctl | [1](https://github.com/sched-ext/scx-loader/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 53 |
+| [sched-ext/scx-loader](https://github.com/sched-ext/scx-loader) | Removed leftover scxtui references from README and scxctl | [1](https://github.com/sched-ext/scx-loader/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 54 |
 <!-- FEATURED-CONTRIBUTIONS:END -->
 
 <sub>Merged PRs into public repositories I don't own, refreshed every 6 hours by <a href=".github/workflows/recent-activity.yml">recent-activity.yml</a> (data: <a href="contributions.json">contributions.json</a>).</sub>
@@ -96,11 +96,11 @@
 <summary><b>Recently closed</b></summary>
 
 <!-- CLOSED-ISSUES:START -->
+- [winsw/winsw#1535](https://github.com/winsw/winsw/issues/1535): v2 - .NET 8 Debug executables stop right after the service starts the wrapped executable, resolved 2026-12-01
 - [winsw/winsw#1533](https://github.com/winsw/winsw/issues/1533): restart\! fails with Access is denied for non-administrator service accounts, resolved 2026-11-30
 - [sous-labs/songe#283](https://github.com/sous-labs/songe/issues/283): Codex CLI: serve the Responses API \(/v1/responses\), resolved 2026-11-28
 - [kirodotdev/KiroCrew#40647](https://github.com/kirodotdev/KiroCrew/issues/40647): kirocrew artifact shows raw urlopen error text when the gateway is not running, resolved 2026-11-27
 - [EL4CTEO/fast-anything#159](https://github.com/EL4CTEO/fast-anything/issues/159): C typed-values test fails on macOS: clang fuses t += ys\[i\] \* k into an FMA, resolved 2026-11-26
-- [EL4CTEO/fast-anything#161](https://github.com/EL4CTEO/fast-anything/issues/161): Java and Kotlin: calls with NaN or infinity are never recorded, resolved 2026-11-26
 <!-- CLOSED-ISSUES:END -->
 
 </details>
