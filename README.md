@@ -60,11 +60,11 @@
 <summary><b>Open PRs</b></summary>
 
 <!-- OPEN-PRS:START -->
+- [AmadeusITGroup/ai-primitives-hub#741](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/741): fix\(vscode\): drop the type marker from item ids when naming installed files, opened 2026-12-01
 - [AmadeusITGroup/ai-primitives-hub#733](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/733): fix\(infra\): build awesome-copilot bundles with the adapter's manifest in the CLI, opened 2026-11-29
 - [AmadeusITGroup/ai-primitives-hub#731](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/731): docs: explain how to remove files left by CLI 0.2.1 uninstall, opened 2026-11-29
 - [AmadeusITGroup/ai-primitives-hub#730](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/730): fix\(cli\): install awesome-copilot bundles from the source's configured branch, opened 2026-11-29
 - [iamd3vil/blobasaur#69](https://github.com/iamd3vil/blobasaur/pull/69): feat\(protocol\): support SET NX, XX and GET, opened 2026-11-26
-- [jenkinsci/jenkins#27854](https://github.com/jenkinsci/jenkins/pull/27854): Reject agent names that resolve to the built-in node, opened 2026-11-22
 <!-- OPEN-PRS:END -->
 
 </details>
@@ -85,11 +85,11 @@
 ## Issues I've reported
 
 <!-- OPEN-ISSUES:START -->
+- [AmadeusITGroup/ai-primitives-hub#740](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/740): \[Bug\]: CLI install from a \`skills\` source writes no files \(exit 0\) or fails with…, opened 2026-12-01
+- [AmadeusITGroup/ai-primitives-hub#739](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/739): \[Bug\]: CLI profile install/activate and record replay fail with "failed to fetch bundle…, opened 2026-12-01
 - [AmadeusITGroup/ai-primitives-hub#729](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/729): \[Bug\]: CLI install from an \`awesome-copilot\` source writes no files and reports success, opened 2026-11-29
 - [AmadeusITGroup/ai-primitives-hub#728](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/728): \[Bug\]: install from an \`awesome-copilot\` source ignores \`config.branch\`, opened 2026-11-29
 - [AmadeusITGroup/ai-primitives-hub#727](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/727): \[Bug\]: CLI 0.2.1 uninstall leaves prompts, instructions and agents from collection…, opened 2026-11-29
-- [iamd3vil/blobasaur#63](https://github.com/iamd3vil/blobasaur/issues/63): SET: support NX, XX and GET options, opened 2026-11-25
-- [llvm/llvm-project#245877](https://github.com/llvm/llvm-project/issues/245877): \[clang\] Follow-up to \#244494: share the bool enum check with getScalarTypeKind and add…, opened 2026-11-25
 <!-- OPEN-ISSUES:END -->
 
 <details>
