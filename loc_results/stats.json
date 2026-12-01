@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30",
+  "generated_at": "2026-12-01",
   "total_repositories": 81,
   "total_code_lines": 443631,
   "total_files": 3664,
@@ -193,9 +193,9 @@
     }
   ],
   "contributions": {
-    "prs": 159,
-    "added": 34168,
-    "removed": 3021,
+    "prs": 160,
+    "added": 34171,
+    "removed": 3027,
     "languages": [
       {
         "name": "Python",
@@ -209,8 +209,8 @@
       },
       {
         "name": "Other",
-        "added": 3222,
-        "removed": 123
+        "added": 3225,
+        "removed": 129
       },
       {
         "name": "Dart",
@@ -381,8 +381,8 @@
       },
       {
         "name": "winsw/winsw",
-        "added": 38,
-        "removed": 18
+        "added": 41,
+        "removed": 24
       },
       {
         "name": "sched-ext/scx",
