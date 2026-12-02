@@ -60,11 +60,11 @@
 <summary><b>Open PRs</b></summary>
 
 <!-- OPEN-PRS:START -->
+- [iamd3vil/blobasaur#83](https://github.com/iamd3vil/blobasaur/pull/83): feat\(protocol\): support SET EXAT and KEEPTTL, opened 2026-12-02
 - [AmadeusITGroup/ai-primitives-hub#741](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/741): fix\(vscode\): drop the type marker from item ids when naming installed files, opened 2026-12-01
 - [AmadeusITGroup/ai-primitives-hub#733](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/733): fix\(infra\): build awesome-copilot bundles with the adapter's manifest in the CLI, opened 2026-11-29
 - [AmadeusITGroup/ai-primitives-hub#731](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/731): docs: explain how to remove files left by CLI 0.2.1 uninstall, opened 2026-11-29
 - [AmadeusITGroup/ai-primitives-hub#730](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/730): fix\(cli\): install awesome-copilot bundles from the source's configured branch, opened 2026-11-29
-- [iamd3vil/blobasaur#69](https://github.com/iamd3vil/blobasaur/pull/69): feat\(protocol\): support SET NX, XX and GET, opened 2026-11-26
 <!-- OPEN-PRS:END -->
 
 </details>
