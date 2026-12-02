@@ -34,7 +34,7 @@
 <!-- FEATURED-CONTRIBUTIONS:START -->
 | Repository | What I worked on | Merged PRs | Stars |
 |---|---|---:|---:|
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 136.9k |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 137k |
 | [llvm/llvm-project](https://github.com/llvm/llvm-project) | \[clang\] Convert to a C23 enum with bool underlying type like bool | [1](https://github.com/llvm/llvm-project/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 41.7k |
 | [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) | Set page title on the build's Recorded Fingerprints page | [1](https://github.com/jenkinsci/jenkins/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 26.8k |
 | [systemd/systemd](https://github.com/systemd/systemd) | man: document all LoadState values | [3](https://github.com/systemd/systemd/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 17.1k |
@@ -85,11 +85,11 @@
 ## Issues I've reported
 
 <!-- OPEN-ISSUES:START -->
+- [AmadeusITGroup/ai-primitives-hub#745](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/745): \[Feature\]: profile activate / profile install --skip-unsupported \(CLI\), opened 2026-12-02
 - [AmadeusITGroup/ai-primitives-hub#740](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/740): \[Bug\]: CLI install from a \`skills\` source writes no files \(exit 0\) or fails with…, opened 2026-12-01
 - [AmadeusITGroup/ai-primitives-hub#739](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/739): \[Bug\]: CLI profile install/activate and record replay fail with "failed to fetch bundle…, opened 2026-12-01
 - [AmadeusITGroup/ai-primitives-hub#729](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/729): \[Bug\]: CLI install from an \`awesome-copilot\` source writes no files and reports success, opened 2026-11-29
 - [AmadeusITGroup/ai-primitives-hub#728](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/728): \[Bug\]: install from an \`awesome-copilot\` source ignores \`config.branch\`, opened 2026-11-29
-- [AmadeusITGroup/ai-primitives-hub#727](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/727): \[Bug\]: CLI 0.2.1 uninstall leaves prompts, instructions and agents from collection…, opened 2026-11-29
 <!-- OPEN-ISSUES:END -->
 
 <details>
