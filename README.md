@@ -49,11 +49,11 @@
 ## Recently merged PRs
 
 <!-- RECENT-PRS:START -->
+- [AmadeusITGroup/ai-primitives-hub#741](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/741): fix\(vscode\): drop the type marker from item ids when naming installed files, merged 2026-12-02
 - [winsw/winsw#1560](https://github.com/winsw/winsw/pull/1560): v3 - Publish the Arm64 executable in releases, merged 2026-12-01
 - [winsw/winsw#1554](https://github.com/winsw/winsw/pull/1554): v3 - Do not require an elevated token for restart\!, merged 2026-11-30
 - [winsw/winsw#1544](https://github.com/winsw/winsw/pull/1544): Do not dispose processes in the exit callback, merged 2026-11-29
 - [sous-labs/songe#284](https://github.com/sous-labs/songe/pull/284): Serve the Responses API \(/v1/responses\) for Codex CLI, merged 2026-11-28
-- [sous-labs/songe#282](https://github.com/sous-labs/songe/pull/282): Continue in songe init: Songe's models in its config.yaml, merged 2026-11-28
 <!-- RECENT-PRS:END -->
 
 <details>
@@ -61,10 +61,10 @@
 
 <!-- OPEN-PRS:START -->
 - [iamd3vil/blobasaur#83](https://github.com/iamd3vil/blobasaur/pull/83): feat\(protocol\): support SET EXAT and KEEPTTL, opened 2026-12-02
-- [AmadeusITGroup/ai-primitives-hub#741](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/741): fix\(vscode\): drop the type marker from item ids when naming installed files, opened 2026-12-01
 - [AmadeusITGroup/ai-primitives-hub#733](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/733): fix\(infra\): build awesome-copilot bundles with the adapter's manifest in the CLI, opened 2026-11-29
 - [AmadeusITGroup/ai-primitives-hub#731](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/731): docs: explain how to remove files left by CLI 0.2.1 uninstall, opened 2026-11-29
 - [AmadeusITGroup/ai-primitives-hub#730](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/730): fix\(cli\): install awesome-copilot bundles from the source's configured branch, opened 2026-11-29
+- [jenkinsci/jenkins#27854](https://github.com/jenkinsci/jenkins/pull/27854): Reject agent names that resolve to the built-in node, opened 2026-11-22
 <!-- OPEN-PRS:END -->
 
 </details>
