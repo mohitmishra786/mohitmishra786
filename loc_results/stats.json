@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01",
+  "generated_at": "2026-12-02",
   "total_repositories": 81,
   "total_code_lines": 443631,
   "total_files": 3664,
@@ -193,9 +193,9 @@
     }
   ],
   "contributions": {
-    "prs": 160,
-    "added": 34171,
-    "removed": 3027,
+    "prs": 161,
+    "added": 34173,
+    "removed": 3031,
     "languages": [
       {
         "name": "Python",
@@ -224,8 +224,8 @@
       },
       {
         "name": "YAML",
-        "added": 1349,
-        "removed": 11
+        "added": 1351,
+        "removed": 15
       },
       {
         "name": "C",
@@ -381,8 +381,8 @@
       },
       {
         "name": "winsw/winsw",
-        "added": 41,
-        "removed": 24
+        "added": 43,
+        "removed": 28
       },
       {
         "name": "sched-ext/scx",
