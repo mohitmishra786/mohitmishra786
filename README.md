@@ -34,11 +34,11 @@
 <!-- FEATURED-CONTRIBUTIONS:START -->
 | Repository | What I worked on | Merged PRs | Stars |
 |---|---|---:|---:|
+| [flutter/flutter](https://github.com/flutter/flutter) | \[flutter\_tools\] Find Chromium on Linux when google-chrome is not on the PATH | [1](https://github.com/flutter/flutter/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 181.6k |
 | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 137.1k |
 | [llvm/llvm-project](https://github.com/llvm/llvm-project) | \[clang\] Convert to a C23 enum with bool underlying type like bool | [1](https://github.com/llvm/llvm-project/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 41.7k |
 | [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) | Set page title on the build's Recorded Fingerprints page | [1](https://github.com/jenkinsci/jenkins/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 26.8k |
 | [systemd/systemd](https://github.com/systemd/systemd) | man: document all LoadState values | [3](https://github.com/systemd/systemd/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 17.1k |
-| [winsw/winsw](https://github.com/winsw/winsw) | v3 - Publish the Arm64 executable in releases | [8](https://github.com/winsw/winsw/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 14.5k |
 | [sched-ext/scx](https://github.com/sched-ext/scx) | scx\_mlfq fix for RT drain on not-yet-created DSQs; README kernel-config note | [5](https://github.com/sched-ext/scx/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 2.3k |
 | [edgcpp/compiler](https://github.com/edgcpp/compiler) | C++ front-end fixes: auto deduction from void, 128-bit integer limits, \<meta\>/reflection | [8](https://github.com/edgcpp/compiler/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 1.1k |
 | [sched-ext/scx-loader](https://github.com/sched-ext/scx-loader) | Removed leftover scxtui references from README and scxctl | [1](https://github.com/sched-ext/scx-loader/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 54 |
@@ -49,22 +49,22 @@
 ## Recently merged PRs
 
 <!-- RECENT-PRS:START -->
+- [flutter/flutter#197095](https://github.com/flutter/flutter/pull/197095): \[flutter\_tools\] Find Chromium on Linux when google-chrome is not on the PATH, merged 2026-12-03
 - [edgcpp/compiler#544](https://github.com/edgcpp/compiler/pull/544): Make a braced cast to an rvalue reference that binds to a temporary an xvalue. \[GH \#507\], merged 2026-12-03
 - [AmadeusITGroup/ai-primitives-hub#741](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/741): fix\(vscode\): drop the type marker from item ids when naming installed files, merged 2026-12-02
 - [winsw/winsw#1560](https://github.com/winsw/winsw/pull/1560): v3 - Publish the Arm64 executable in releases, merged 2026-12-01
 - [winsw/winsw#1554](https://github.com/winsw/winsw/pull/1554): v3 - Do not require an elevated token for restart\!, merged 2026-11-30
-- [winsw/winsw#1544](https://github.com/winsw/winsw/pull/1544): Do not dispose processes in the exit callback, merged 2026-11-29
 <!-- RECENT-PRS:END -->
 
 <details>
 <summary><b>Open PRs</b></summary>
 
 <!-- OPEN-PRS:START -->
+- [winsw/winsw#1563](https://github.com/winsw/winsw/pull/1563): v2 - Do not write to a disposed log file when roll-by-size-time rolls at autoRollAtTime, opened 2026-12-03
+- [AmadeusITGroup/ai-primitives-hub#748](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/748): chore: add LICENSE at the repository root, opened 2026-12-03
+- [winsw/winsw#1562](https://github.com/winsw/winsw/pull/1562): v2 - Add the .NET executables to the NuGet package, opened 2026-12-03
 - [iamd3vil/blobasaur#83](https://github.com/iamd3vil/blobasaur/pull/83): feat\(protocol\): support SET EXAT and KEEPTTL, opened 2026-12-02
 - [AmadeusITGroup/ai-primitives-hub#733](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/733): fix\(infra\): build awesome-copilot bundles with the adapter's manifest in the CLI, opened 2026-11-29
-- [AmadeusITGroup/ai-primitives-hub#731](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/731): docs: explain how to remove files left by CLI 0.2.1 uninstall, opened 2026-11-29
-- [AmadeusITGroup/ai-primitives-hub#730](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/730): fix\(cli\): install awesome-copilot bundles from the source's configured branch, opened 2026-11-29
-- [jenkinsci/jenkins#27854](https://github.com/jenkinsci/jenkins/pull/27854): Reject agent names that resolve to the built-in node, opened 2026-11-22
 <!-- OPEN-PRS:END -->
 
 </details>
@@ -85,11 +85,11 @@
 ## Issues I've reported
 
 <!-- OPEN-ISSUES:START -->
+- [AmadeusITGroup/ai-primitives-hub#747](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/747): Add a LICENSE file at the repository root, opened 2026-12-03
 - [AmadeusITGroup/ai-primitives-hub#745](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/745): \[Feature\]: profile activate / profile install --skip-unsupported \(CLI\), opened 2026-12-02
 - [AmadeusITGroup/ai-primitives-hub#740](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/740): \[Bug\]: CLI install from a \`skills\` source writes no files \(exit 0\) or fails with…, opened 2026-12-01
 - [AmadeusITGroup/ai-primitives-hub#739](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/739): \[Bug\]: CLI profile install/activate and record replay fail with "failed to fetch bundle…, opened 2026-12-01
 - [AmadeusITGroup/ai-primitives-hub#729](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/729): \[Bug\]: CLI install from an \`awesome-copilot\` source writes no files and reports success, opened 2026-11-29
-- [AmadeusITGroup/ai-primitives-hub#728](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/728): \[Bug\]: install from an \`awesome-copilot\` source ignores \`config.branch\`, opened 2026-11-29
 <!-- OPEN-ISSUES:END -->
 
 <details>

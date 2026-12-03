@@ -1,13 +1,30 @@
 {
-  "generated_at": "2026-12-03T01:11:56Z",
+  "generated_at": "2026-12-03T07:06:43Z",
   "username": "mohitmishra786",
-  "total_merged_prs": 205,
-  "total_repos": 25,
+  "total_merged_prs": 206,
+  "total_repos": 26,
   "repos": [
+    {
+      "repo": "flutter/flutter",
+      "url": "https://github.com/flutter/flutter",
+      "stars": 181576,
+      "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
+      "language": "Dart",
+      "merged_prs": 1,
+      "merged_prs_url": "https://github.com/flutter/flutter/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786",
+      "summary": "[flutter_tools] Find Chromium on Linux when google-chrome is not on the PATH",
+      "featured": false,
+      "latest_pr": {
+        "number": 197095,
+        "title": "[flutter_tools] Find Chromium on Linux when google-chrome is not on the PATH",
+        "url": "https://github.com/flutter/flutter/pull/197095",
+        "merged_at": "2026-12-03"
+      }
+    },
     {
       "repo": "ggml-org/llama.cpp",
       "url": "https://github.com/ggml-org/llama.cpp",
-      "stars": 137055,
+      "stars": 137076,
       "description": "LLM inference in C/C++",
       "language": "C++",
       "merged_prs": 1,
@@ -24,7 +41,7 @@
     {
       "repo": "llvm/llvm-project",
       "url": "https://github.com/llvm/llvm-project",
-      "stars": 41696,
+      "stars": 41701,
       "description": "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.",
       "language": "LLVM",
       "merged_prs": 1,
@@ -41,7 +58,7 @@
     {
       "repo": "jenkinsci/jenkins",
       "url": "https://github.com/jenkinsci/jenkins",
-      "stars": 26847,
+      "stars": 26848,
       "description": "Jenkins automation server",
       "language": "Java",
       "merged_prs": 1,
@@ -109,7 +126,7 @@
     {
       "repo": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "stars": 5555,
+      "stars": 5605,
       "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
       "language": "Rust",
       "merged_prs": 46,
@@ -126,7 +143,7 @@
     {
       "repo": "kirodotdev/KiroCrew",
       "url": "https://github.com/kirodotdev/KiroCrew",
-      "stars": 5202,
+      "stars": 5208,
       "description": "A persistent workspace for development work that self-improves and continues beyond one session.",
       "language": "Python",
       "merged_prs": 1,
@@ -177,7 +194,7 @@
     {
       "repo": "sous-labs/songe",
       "url": "https://github.com/sous-labs/songe",
-      "stars": 1246,
+      "stars": 1250,
       "description": "A training engine for your local model, using your idle compute",
       "language": "Python",
       "merged_prs": 24,
@@ -211,7 +228,7 @@
     {
       "repo": "microsoft/nvx",
       "url": "https://github.com/microsoft/nvx",
-      "stars": 885,
+      "stars": 887,
       "description": "Cross-Platform Micro-VM Sandbox for Agentic Workloads",
       "language": "Rust",
       "merged_prs": 2,
