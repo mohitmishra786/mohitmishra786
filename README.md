@@ -60,11 +60,11 @@
 <summary><b>Open PRs</b></summary>
 
 <!-- OPEN-PRS:START -->
+- [nanomq/NanoNNG#1737](https://github.com/nanomq/NanoNNG/pull/1737): \* FIX \[mqtt\] accept an MQTT 5 CONNACK without properties, opened 2026-12-04
+- [youki-dev/youki#3964](https://github.com/youki-dev/youki/pull/3964): test: re-enable 12 runc compatibility tests that now pass, opened 2026-12-04
+- [llvm/llvm-project#248790](https://github.com/llvm/llvm-project/pull/248790): \[clang\] Use getScalarTypeKind for bool-like enums in CodeGen and add constexpr tests, opened 2026-12-04
+- [systemd/systemd#45263](https://github.com/systemd/systemd/pull/45263): man: document when $HOME and $SHELL are not set, opened 2026-12-04
 - [winsw/winsw#1563](https://github.com/winsw/winsw/pull/1563): v2 - Do not write to a disposed log file when roll-by-size-time rolls at autoRollAtTime, opened 2026-12-03
-- [AmadeusITGroup/ai-primitives-hub#748](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/748): chore: add LICENSE at the repository root, opened 2026-12-03
-- [winsw/winsw#1562](https://github.com/winsw/winsw/pull/1562): v2 - Add the .NET executables to the NuGet package, opened 2026-12-03
-- [iamd3vil/blobasaur#83](https://github.com/iamd3vil/blobasaur/pull/83): feat\(protocol\): support SET EXAT and KEEPTTL, opened 2026-12-02
-- [AmadeusITGroup/ai-primitives-hub#733](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/733): fix\(infra\): build awesome-copilot bundles with the adapter's manifest in the CLI, opened 2026-11-29
 <!-- OPEN-PRS:END -->
 
 </details>
@@ -85,11 +85,11 @@
 ## Issues I've reported
 
 <!-- OPEN-ISSUES:START -->
+- [youki-dev/youki#3965](https://github.com/youki-dev/youki/issues/3965): \[Bug\]: youki exec ignores the container's process settings \(user, cwd, umask, rlimits…, opened 2026-12-04
+- [sustainable-computing-io/kepler#2821](https://github.com/sustainable-computing-io/kepler/issues/2821): Negative kube.podInformer.pollInterval passes validation and panics the kubelet pod…, opened 2026-12-04
+- [sustainable-computing-io/kepler#2820](https://github.com/sustainable-computing-io/kepler/issues/2820): stdout exporter clears terminated workloads before Prometheus exports them, opened 2026-12-04
 - [AmadeusITGroup/ai-primitives-hub#747](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/747): Add a LICENSE file at the repository root, opened 2026-12-03
 - [AmadeusITGroup/ai-primitives-hub#745](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/745): \[Feature\]: profile activate / profile install --skip-unsupported \(CLI\), opened 2026-12-02
-- [AmadeusITGroup/ai-primitives-hub#740](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/740): \[Bug\]: CLI install from a \`skills\` source writes no files \(exit 0\) or fails with…, opened 2026-12-01
-- [AmadeusITGroup/ai-primitives-hub#739](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/739): \[Bug\]: CLI profile install/activate and record replay fail with "failed to fetch bundle…, opened 2026-12-01
-- [AmadeusITGroup/ai-primitives-hub#729](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/729): \[Bug\]: CLI install from an \`awesome-copilot\` source writes no files and reports success, opened 2026-11-29
 <!-- OPEN-ISSUES:END -->
 
 <details>
