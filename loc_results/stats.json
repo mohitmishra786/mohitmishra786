@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02",
+  "generated_at": "2026-12-04",
   "total_repositories": 81,
   "total_code_lines": 443631,
   "total_files": 3664,
@@ -193,9 +193,9 @@
     }
   ],
   "contributions": {
-    "prs": 161,
-    "added": 34173,
-    "removed": 3031,
+    "prs": 164,
+    "added": 34496,
+    "removed": 3069,
     "languages": [
       {
         "name": "Python",
@@ -214,13 +214,13 @@
       },
       {
         "name": "Dart",
-        "added": 2431,
-        "removed": 1008
+        "added": 2525,
+        "removed": 1022
       },
       {
         "name": "TypeScript",
-        "added": 1997,
-        "removed": 137
+        "added": 2166,
+        "removed": 161
       },
       {
         "name": "YAML",
@@ -229,12 +229,12 @@
       },
       {
         "name": "C",
-        "added": 720,
+        "added": 726,
         "removed": 127
       },
       {
         "name": "C++",
-        "added": 658,
+        "added": 712,
         "removed": 59
       },
       {
@@ -321,8 +321,8 @@
       },
       {
         "name": "AmadeusITGroup/ai-primitives-hub",
-        "added": 1997,
-        "removed": 137
+        "added": 2166,
+        "removed": 161
       },
       {
         "name": "gutsOfDarkness/crave-delivery",
@@ -331,7 +331,7 @@
       },
       {
         "name": "edgcpp/compiler",
-        "added": 865,
+        "added": 925,
         "removed": 60
       },
       {
@@ -368,6 +368,11 @@
         "name": "systemd/systemd",
         "added": 114,
         "removed": 36
+      },
+      {
+        "name": "flutter/flutter",
+        "added": 94,
+        "removed": 14
       },
       {
         "name": "chrinovicmu/netHex",

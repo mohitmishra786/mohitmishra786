@@ -1,4 +1,4 @@
-_As of 2026-12-02. Counts own public, non-fork, non-archived repositories (cloc, excluding data/docs formats and vendored/build directories)._
+_As of 2026-12-04. Counts own public, non-fork, non-archived repositories (cloc, excluding data/docs formats and vendored/build directories)._
 
 | Metric | Count |
 |--------|------:|
@@ -55,17 +55,17 @@ _As of 2026-12-02. Counts own public, non-fork, non-archived repositories (cloc,
 | [mohitmishra786/repo2video](https://github.com/mohitmishra786/repo2video) | 6,997 |
 | [mohitmishra786/never](https://github.com/mohitmishra786/never) | 6,610 |
 
-**Lines changed in my 161 merged PRs to other people's public repos**: +34,173 / -3,031 _(from the PR file diffs; data, docs, lockfiles and notebooks excluded)_
+**Lines changed in my 164 merged PRs to other people's public repos**: +34,496 / -3,069 _(from the PR file diffs; data, docs, lockfiles and notebooks excluded)_
 
 | Language | Added | Removed |
 |----------|------:|--------:|
 | Python | 15,390 | 599 |
 | Rust | 6,607 | 544 |
 | Other | 3,225 | 129 |
-| Dart | 2,431 | 1,008 |
-| TypeScript | 1,997 | 137 |
+| Dart | 2,525 | 1,022 |
+| TypeScript | 2,166 | 161 |
 | YAML | 1,351 | 15 |
-| C | 720 | 127 |
-| C++ | 658 | 59 |
+| C | 726 | 127 |
+| C++ | 712 | 59 |
 | Java | 460 | 9 |
 | Go | 400 | 252 |

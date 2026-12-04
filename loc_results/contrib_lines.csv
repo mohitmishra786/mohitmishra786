@@ -5,6 +5,7 @@ AmadeusITGroup/ai-primitives-hub,680,2026-11-14,TypeScript,1078,78
 AmadeusITGroup/ai-primitives-hub,703,2026-11-20,TypeScript,29,5
 AmadeusITGroup/ai-primitives-hub,706,2026-11-26,TypeScript,75,7
 AmadeusITGroup/ai-primitives-hub,707,2026-11-20,TypeScript,284,19
+AmadeusITGroup/ai-primitives-hub,741,2026-12-02,TypeScript,169,24
 EL4CTEO/fast-anything,6,2026-11-22,Python,1,1
 EL4CTEO/fast-anything,6,2026-11-22,Rust,55,9
 EL4CTEO/fast-anything,8,2026-11-22,Rust,3,0
@@ -167,9 +168,12 @@ edgcpp/compiler,388,2026-10-31,C/C++ Header,10,0
 edgcpp/compiler,388,2026-10-31,Other,0,1
 edgcpp/compiler,541,2026-11-19,C,4,2
 edgcpp/compiler,541,2026-11-19,C++,26,0
+edgcpp/compiler,544,2026-12-03,C,6,0
+edgcpp/compiler,544,2026-12-03,C++,54,0
 edgcpp/compiler,547,2026-11-20,C,17,3
 edgcpp/compiler,547,2026-11-20,C++,225,0
 edgcpp/compiler,547,2026-11-20,Other,0,2
+flutter/flutter,197095,2026-12-03,Dart,94,14
 ggml-org/llama.cpp,32641,2026-11-22,C++,9,22
 gutsOfDarkness/crave-delivery,1,2026-01-17,Dart,6,0
 gutsOfDarkness/crave-delivery,1,2026-01-17,Other,81,0
