@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-04T06:52:34Z",
+  "generated_at": "2026-12-04T12:50:39Z",
   "username": "mohitmishra786",
-  "total_merged_prs": 206,
+  "total_merged_prs": 208,
   "total_repos": 26,
   "repos": [
     {
       "repo": "flutter/flutter",
       "url": "https://github.com/flutter/flutter",
-      "stars": 181596,
+      "stars": 181610,
       "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
       "language": "Dart",
       "merged_prs": 1,
@@ -24,7 +24,7 @@
     {
       "repo": "ggml-org/llama.cpp",
       "url": "https://github.com/ggml-org/llama.cpp",
-      "stars": 137207,
+      "stars": 137241,
       "description": "LLM inference in C/C++",
       "language": "C++",
       "merged_prs": 1,
@@ -41,7 +41,7 @@
     {
       "repo": "llvm/llvm-project",
       "url": "https://github.com/llvm/llvm-project",
-      "stars": 41717,
+      "stars": 41716,
       "description": "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.",
       "language": "LLVM",
       "merged_prs": 1,
@@ -58,7 +58,7 @@
     {
       "repo": "jenkinsci/jenkins",
       "url": "https://github.com/jenkinsci/jenkins",
-      "stars": 26850,
+      "stars": 26852,
       "description": "Jenkins automation server",
       "language": "Java",
       "merged_prs": 1,
@@ -75,7 +75,7 @@
     {
       "repo": "systemd/systemd",
       "url": "https://github.com/systemd/systemd",
-      "stars": 17084,
+      "stars": 17088,
       "description": "The systemd System and Service Manager ",
       "language": "C",
       "merged_prs": 3,
@@ -126,7 +126,7 @@
     {
       "repo": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "stars": 6047,
+      "stars": 6251,
       "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
       "language": "Rust",
       "merged_prs": 46,
@@ -143,7 +143,7 @@
     {
       "repo": "kirodotdev/KiroCrew",
       "url": "https://github.com/kirodotdev/KiroCrew",
-      "stars": 5224,
+      "stars": 5226,
       "description": "A persistent workspace for development work that self-improves and continues beyond one session.",
       "language": "Python",
       "merged_prs": 1,
@@ -177,7 +177,7 @@
     {
       "repo": "Seafoam-Labs/Shelly-ALPM",
       "url": "https://github.com/Seafoam-Labs/Shelly-ALPM",
-      "stars": 1310,
+      "stars": 1309,
       "description": "Pacman alternative for ArchLinux, designed with you in mind.",
       "language": "Zig",
       "merged_prs": 5,
@@ -194,7 +194,7 @@
     {
       "repo": "sous-labs/songe",
       "url": "https://github.com/sous-labs/songe",
-      "stars": 1264,
+      "stars": 1265,
       "description": "A training engine for your local model, using your idle compute",
       "language": "Python",
       "merged_prs": 24,
@@ -214,15 +214,15 @@
       "stars": 1061,
       "description": "The Open EDG C & C++ Compiler Project",
       "language": "C",
-      "merged_prs": 8,
+      "merged_prs": 10,
       "merged_prs_url": "https://github.com/edgcpp/compiler/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786",
       "summary": "C++ front-end fixes: auto deduction from void, 128-bit integer limits, <meta>/reflection",
       "featured": true,
       "latest_pr": {
-        "number": 544,
-        "title": "Make a braced cast to an rvalue reference that binds to a temporary an xvalue. [GH #507]",
-        "url": "https://github.com/edgcpp/compiler/pull/544",
-        "merged_at": "2026-12-03"
+        "number": 545,
+        "title": "C++26: Warn about omitting the comma before a variadic ellipsis (P3176R1). [GH #371]",
+        "url": "https://github.com/edgcpp/compiler/pull/545",
+        "merged_at": "2026-12-04"
       }
     },
     {

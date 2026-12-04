@@ -40,7 +40,7 @@
 | [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) | Set page title on the build's Recorded Fingerprints page | [1](https://github.com/jenkinsci/jenkins/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 26.9k |
 | [systemd/systemd](https://github.com/systemd/systemd) | man: document all LoadState values | [3](https://github.com/systemd/systemd/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 17.1k |
 | [sched-ext/scx](https://github.com/sched-ext/scx) | scx\_mlfq fix for RT drain on not-yet-created DSQs; README kernel-config note | [5](https://github.com/sched-ext/scx/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 2.3k |
-| [edgcpp/compiler](https://github.com/edgcpp/compiler) | C++ front-end fixes: auto deduction from void, 128-bit integer limits, \<meta\>/reflection | [8](https://github.com/edgcpp/compiler/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 1.1k |
+| [edgcpp/compiler](https://github.com/edgcpp/compiler) | C++ front-end fixes: auto deduction from void, 128-bit integer limits, \<meta\>/reflection | [10](https://github.com/edgcpp/compiler/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 1.1k |
 | [sched-ext/scx-loader](https://github.com/sched-ext/scx-loader) | Removed leftover scxtui references from README and scxctl | [1](https://github.com/sched-ext/scx-loader/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 54 |
 <!-- FEATURED-CONTRIBUTIONS:END -->
 
@@ -49,22 +49,22 @@
 ## Recently merged PRs
 
 <!-- RECENT-PRS:START -->
+- [edgcpp/compiler#545](https://github.com/edgcpp/compiler/pull/545): C++26: Warn about omitting the comma before a variadic ellipsis \(P3176R1\). \[GH \#371\], merged 2026-12-04
+- [edgcpp/compiler#542](https://github.com/edgcpp/compiler/pull/542): Give co\_await the value category of await\_resume\(\). \[GH \#447\], merged 2026-12-04
 - [flutter/flutter#197095](https://github.com/flutter/flutter/pull/197095): \[flutter\_tools\] Find Chromium on Linux when google-chrome is not on the PATH, merged 2026-12-03
 - [edgcpp/compiler#544](https://github.com/edgcpp/compiler/pull/544): Make a braced cast to an rvalue reference that binds to a temporary an xvalue. \[GH \#507\], merged 2026-12-03
 - [AmadeusITGroup/ai-primitives-hub#741](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/741): fix\(vscode\): drop the type marker from item ids when naming installed files, merged 2026-12-02
-- [winsw/winsw#1560](https://github.com/winsw/winsw/pull/1560): v3 - Publish the Arm64 executable in releases, merged 2026-12-01
-- [winsw/winsw#1554](https://github.com/winsw/winsw/pull/1554): v3 - Do not require an elevated token for restart\!, merged 2026-11-30
 <!-- RECENT-PRS:END -->
 
 <details>
 <summary><b>Open PRs</b></summary>
 
 <!-- OPEN-PRS:START -->
+- [nanomq/nanomq#2502](https://github.com/nanomq/nanomq/pull/2502): \* FIX \[bridge\] accept an MQTT 5 CONNACK without properties, opened 2026-12-04
+- [kptdev/kpt#4906](https://github.com/kptdev/kpt/pull/4906): Add missing built-in kinds to the namespace scope table, opened 2026-12-04
+- [youki-dev/youki#3966](https://github.com/youki-dev/youki/pull/3966): fix\(libcontainer\): inherit the container's process settings in exec, opened 2026-12-04
 - [nanomq/NanoNNG#1737](https://github.com/nanomq/NanoNNG/pull/1737): \* FIX \[mqtt\] accept an MQTT 5 CONNACK without properties, opened 2026-12-04
 - [youki-dev/youki#3964](https://github.com/youki-dev/youki/pull/3964): test: re-enable 12 runc compatibility tests that now pass, opened 2026-12-04
-- [llvm/llvm-project#248790](https://github.com/llvm/llvm-project/pull/248790): \[clang\] Use getScalarTypeKind for bool-like enums in CodeGen and add constexpr tests, opened 2026-12-04
-- [systemd/systemd#45263](https://github.com/systemd/systemd/pull/45263): man: document when $HOME and $SHELL are not set, opened 2026-12-04
-- [winsw/winsw#1563](https://github.com/winsw/winsw/pull/1563): v2 - Do not write to a disposed log file when roll-by-size-time rolls at autoRollAtTime, opened 2026-12-03
 <!-- OPEN-PRS:END -->
 
 </details>
