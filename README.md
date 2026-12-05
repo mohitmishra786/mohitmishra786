@@ -151,12 +151,12 @@
 </p>
 
 <!-- LOC-STATS-START -->
-![Lines of code in my public repos: 443,631](https://img.shields.io/badge/code%20in%20my%20public%20repos-443.63k%20lines-blue) ![Lines added in merged PRs to other projects: 34,496](https://img.shields.io/badge/added%20via%20merged%20PRs%20to%20other%20projects-34.5k%20lines-green)
+![Lines of code in my public repos: 443,631](https://img.shields.io/badge/code%20in%20my%20public%20repos-443.63k%20lines-blue) ![Lines added in merged PRs to other projects: 35,064](https://img.shields.io/badge/added%20via%20merged%20PRs%20to%20other%20projects-35.06k%20lines-green)
 
 <details>
 <summary>Lines-of-code details</summary>
 
-_As of 2026-12-04. Counts own public, non-fork, non-archived repositories (cloc, excluding data/docs formats and vendored/build directories)._
+_As of 2026-12-05. Counts own public, non-fork, non-archived repositories (cloc, excluding data/docs formats and vendored/build directories)._
 
 | Metric | Count |
 |--------|------:|
@@ -213,20 +213,20 @@ _As of 2026-12-04. Counts own public, non-fork, non-archived repositories (cloc,
 | [mohitmishra786/repo2video](https://github.com/mohitmishra786/repo2video) | 6,997 |
 | [mohitmishra786/never](https://github.com/mohitmishra786/never) | 6,610 |
 
-**Lines changed in my 164 merged PRs to other people's public repos**: +34,496 / -3,069 _(from the PR file diffs; data, docs, lockfiles and notebooks excluded)_
+**Lines changed in my 170 merged PRs to other people's public repos**: +35,064 / -3,108 _(from the PR file diffs; data, docs, lockfiles and notebooks excluded)_
 
 | Language | Added | Removed |
 |----------|------:|--------:|
 | Python | 15,390 | 599 |
-| Rust | 6,607 | 544 |
-| Other | 3,225 | 129 |
+| Rust | 6,645 | 552 |
+| Other | 3,428 | 130 |
 | Dart | 2,525 | 1,022 |
 | TypeScript | 2,166 | 161 |
 | YAML | 1,351 | 15 |
-| C | 726 | 127 |
-| C++ | 712 | 59 |
+| C++ | 850 | 59 |
+| C | 770 | 141 |
+| Go | 543 | 267 |
 | Java | 460 | 9 |
-| Go | 400 | 252 |
 
 </details>
 <!-- LOC-STATS-END -->

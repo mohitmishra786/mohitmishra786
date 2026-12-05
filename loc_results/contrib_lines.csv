@@ -6,6 +6,7 @@ AmadeusITGroup/ai-primitives-hub,703,2026-11-20,TypeScript,29,5
 AmadeusITGroup/ai-primitives-hub,706,2026-11-26,TypeScript,75,7
 AmadeusITGroup/ai-primitives-hub,707,2026-11-20,TypeScript,284,19
 AmadeusITGroup/ai-primitives-hub,741,2026-12-02,TypeScript,169,24
+AmadeusITGroup/ai-primitives-hub,748,2026-12-04,Other,190,0
 EL4CTEO/fast-anything,6,2026-11-22,Python,1,1
 EL4CTEO/fast-anything,6,2026-11-22,Rust,55,9
 EL4CTEO/fast-anything,8,2026-11-22,Rust,3,0
@@ -149,6 +150,8 @@ Seafoam-Labs/Shelly-ALPM,2101,2026-10-27,Zig,109,13
 Seafoam-Labs/Shelly-ALPM,2102,2026-11-14,Zig,30,6
 Seafoam-Labs/Shelly-ALPM,2227,2026-11-21,Zig,77,1
 Seafoam-Labs/Shelly-ALPM,2245,2026-11-24,Zig,112,1
+bootc-dev/bootc,2728,2026-12-05,Other,12,0
+bootc-dev/bootc,2728,2026-12-05,Rust,38,8
 chrinovicmu/netHex,3,2025-03-31,C,89,36
 edgcpp/compiler,206,2026-10-09,C,26,8
 edgcpp/compiler,206,2026-10-09,C++,73,0
@@ -168,8 +171,14 @@ edgcpp/compiler,388,2026-10-31,C/C++ Header,10,0
 edgcpp/compiler,388,2026-10-31,Other,0,1
 edgcpp/compiler,541,2026-11-19,C,4,2
 edgcpp/compiler,541,2026-11-19,C++,26,0
+edgcpp/compiler,542,2026-12-04,C,35,14
+edgcpp/compiler,542,2026-12-04,C++,92,0
+edgcpp/compiler,542,2026-12-04,C/C++ Header,2,1
+edgcpp/compiler,542,2026-12-04,Other,1,1
 edgcpp/compiler,544,2026-12-03,C,6,0
 edgcpp/compiler,544,2026-12-03,C++,54,0
+edgcpp/compiler,545,2026-12-04,C,9,0
+edgcpp/compiler,545,2026-12-04,C++,46,0
 edgcpp/compiler,547,2026-11-20,C,17,3
 edgcpp/compiler,547,2026-11-20,C++,225,0
 edgcpp/compiler,547,2026-11-20,Other,0,2
@@ -213,6 +222,7 @@ iamd3vil/blobasaur,62,2026-11-25,Rust,196,6
 jenkinsci/jenkins,27821,2026-11-21,Java,11,0
 jenkinsci/jenkins,27821,2026-11-21,Other,1,1
 kirodotdev/KiroCrew,40711,2026-11-27,Python,19,6
+kptdev/kpt,4906,2026-12-04,Go,44,0
 llvm/llvm-project,244494,2026-11-24,C,100,0
 llvm/llvm-project,244494,2026-11-24,C++,21,7
 microsoft/mimalloc,1514,2026-11-21,C,12,0
@@ -220,6 +230,7 @@ microsoft/mimalloc,1514,2026-11-21,C/C++ Header,4,4
 microsoft/mimalloc,1516,2026-11-22,C,6,0
 microsoft/mimalloc,1516,2026-11-22,YAML,34,0
 microsoft/nvx,1888,2026-11-21,Python,25,3
+perses/perses,4784,2026-12-04,Go,99,15
 perses/plugins,952,2026-11-20,Other,2,2
 perses/plugins,954,2026-11-26,Other,9,2
 sched-ext/scx,3934,2026-10-25,C (BPF),10,8

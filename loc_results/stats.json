@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04",
+  "generated_at": "2026-12-05",
   "total_repositories": 81,
   "total_code_lines": 443631,
   "total_files": 3664,
@@ -193,9 +193,9 @@
     }
   ],
   "contributions": {
-    "prs": 164,
-    "added": 34496,
-    "removed": 3069,
+    "prs": 170,
+    "added": 35064,
+    "removed": 3108,
     "languages": [
       {
         "name": "Python",
@@ -204,13 +204,13 @@
       },
       {
         "name": "Rust",
-        "added": 6607,
-        "removed": 544
+        "added": 6645,
+        "removed": 552
       },
       {
         "name": "Other",
-        "added": 3225,
-        "removed": 129
+        "added": 3428,
+        "removed": 130
       },
       {
         "name": "Dart",
@@ -228,24 +228,24 @@
         "removed": 15
       },
       {
-        "name": "C",
-        "added": 726,
-        "removed": 127
+        "name": "C++",
+        "added": 850,
+        "removed": 59
       },
       {
-        "name": "C++",
-        "added": 712,
-        "removed": 59
+        "name": "C",
+        "added": 770,
+        "removed": 141
+      },
+      {
+        "name": "Go",
+        "added": 543,
+        "removed": 267
       },
       {
         "name": "Java",
         "added": 460,
         "removed": 9
-      },
-      {
-        "name": "Go",
-        "added": 400,
-        "removed": 252
       },
       {
         "name": "Zig",
@@ -279,8 +279,8 @@
       },
       {
         "name": "C/C++ Header",
-        "added": 43,
-        "removed": 72
+        "added": 45,
+        "removed": 73
       },
       {
         "name": "C (BPF)",
@@ -321,7 +321,7 @@
       },
       {
         "name": "AmadeusITGroup/ai-primitives-hub",
-        "added": 2166,
+        "added": 2356,
         "removed": 161
       },
       {
@@ -331,8 +331,8 @@
       },
       {
         "name": "edgcpp/compiler",
-        "added": 925,
-        "removed": 60
+        "added": 1110,
+        "removed": 76
       },
       {
         "name": "iamd3vil/blobasaur",
@@ -370,6 +370,11 @@
         "removed": 36
       },
       {
+        "name": "perses/perses",
+        "added": 99,
+        "removed": 15
+      },
+      {
         "name": "flutter/flutter",
         "added": 94,
         "removed": 14
@@ -383,6 +388,16 @@
         "name": "microsoft/mimalloc",
         "added": 56,
         "removed": 4
+      },
+      {
+        "name": "bootc-dev/bootc",
+        "added": 50,
+        "removed": 8
+      },
+      {
+        "name": "kptdev/kpt",
+        "added": 44,
+        "removed": 0
       },
       {
         "name": "winsw/winsw",
