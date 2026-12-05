@@ -60,11 +60,11 @@
 <summary><b>Open PRs</b></summary>
 
 <!-- OPEN-PRS:START -->
+- [protocolbuffers/protobuf#31915](https://github.com/protocolbuffers/protobuf/pull/31915): Add \_\_debugInfo\(\) to Message and RepeatedField in the PHP extension, opened 2026-12-05
+- [kubernetes-sigs/cli-utils#688](https://github.com/kubernetes-sigs/cli-utils/pull/688): Return an error when status times out, opened 2026-12-05
+- [youki-dev/youki#3973](https://github.com/youki-dev/youki/pull/3973): fix\(libcontainer\): kill all processes on SIGKILL without a private PID namespace, opened 2026-12-05
 - [ggml-org/llama.cpp#33730](https://github.com/ggml-org/llama.cpp/pull/33730): ggml: fix SUB and DIV backward pass for broadcasting, opened 2026-12-04
 - [nanomq/nanomq#2503](https://github.com/nanomq/nanomq/pull/2503): \* FIX \[rest\_api\] apply the documented filters to GET /subscriptions, opened 2026-12-04
-- [nanomq/NanoNNG#1739](https://github.com/nanomq/NanoNNG/pull/1739): \* FIX \[scram\] make NNG\_ENABLE\_SCRAM build and fix client proof check, opened 2026-12-04
-- [nanomq/nanomq#2502](https://github.com/nanomq/nanomq/pull/2502): \* FIX \[bridge\] accept an MQTT 5 CONNACK without properties, opened 2026-12-04
-- [youki-dev/youki#3966](https://github.com/youki-dev/youki/pull/3966): fix\(libcontainer\): inherit the container's process settings in exec, opened 2026-12-04
 <!-- OPEN-PRS:END -->
 
 </details>
@@ -85,11 +85,11 @@
 ## Issues I've reported
 
 <!-- OPEN-ISSUES:START -->
+- [youki-dev/youki#3972](https://github.com/youki-dev/youki/issues/3972): \[Bug\]: youki kill KILL leaves exec'd processes running when the container has no…, opened 2026-12-05
+- [youki-dev/youki#3971](https://github.com/youki-dev/youki/issues/3971): tests/runc: 12 skipped tests in runc\_test\_pattern now pass, opened 2026-12-05
 - [nanomq/NanoNNG#1738](https://github.com/nanomq/NanoNNG/issues/1738): NNG\_ENABLE\_SCRAM=ON does not link, and SCRAM server side rejects every valid client proof, opened 2026-12-04
 - [youki-dev/youki#3965](https://github.com/youki-dev/youki/issues/3965): \[Bug\]: youki exec ignores the container's process settings \(user, cwd, umask, rlimits…, opened 2026-12-04
 - [sustainable-computing-io/kepler#2821](https://github.com/sustainable-computing-io/kepler/issues/2821): Negative kube.podInformer.pollInterval passes validation and panics the kubelet pod…, opened 2026-12-04
-- [sustainable-computing-io/kepler#2820](https://github.com/sustainable-computing-io/kepler/issues/2820): stdout exporter clears terminated workloads before Prometheus exports them, opened 2026-12-04
-- [AmadeusITGroup/ai-primitives-hub#745](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/745): \[Feature\]: profile activate / profile install --skip-unsupported \(CLI\), opened 2026-12-02
 <!-- OPEN-ISSUES:END -->
 
 <details>
