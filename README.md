@@ -26,8 +26,15 @@
 | [underTheHoodOfExecutables](https://github.com/mohitmishra786/underTheHoodOfExecutables) | How source becomes an executable: ELF, linking and binary optimization ([site](https://mohitmishra786.github.io/underTheHoodOfExecutables/)) | ![stars](https://img.shields.io/github/stars/mohitmishra786/underTheHoodOfExecutables?style=flat-square&label=) |
 | [exploring-os](https://github.com/mohitmishra786/exploring-os) | Operating-system concepts, one topic a day, with implementations in C ([site](https://mohitmishra786.github.io/exploring-os/)) | ![stars](https://img.shields.io/github/stars/mohitmishra786/exploring-os?style=flat-square&label=) |
 | [myJourneyOfBuildingOS](https://github.com/mohitmishra786/myJourneyOfBuildingOS) | Book in progress on building an OS from scratch, in C ([site](https://mohitmishra786.github.io/myJourneyOfBuildingOS/)) | ![stars](https://img.shields.io/github/stars/mohitmishra786/myJourneyOfBuildingOS?style=flat-square&label=) |
-| [low-level-dev-skills](https://github.com/mohitmishra786/low-level-dev-skills) | AI agent skills for C/C++, Rust and Zig toolchains: compilers, debuggers, profilers, sanitizers ([site](https://www.lowleveldevskills.com)) | ![stars](https://img.shields.io/github/stars/mohitmishra786/low-level-dev-skills?style=flat-square&label=) |
+| [low-level-dev-skills](https://github.com/mohitmishra786/low-level-dev-skills) | AI agent skills for C/C++, Rust and Zig toolchains: compilers, debuggers, profilers, sanitizers ([site](https://www.lowleveldevskills.com)). Installs in Grok Build ([PR](https://github.com/mohitmishra786/low-level-dev-skills/pull/37)) | ![stars](https://img.shields.io/github/stars/mohitmishra786/low-level-dev-skills?style=flat-square&label=) |
+| [weirling](https://github.com/mohitmishra786/weirling) | Reading app. Optional xAI Grok provider, separate from Groq ([site](https://weirling.com), [PR](https://github.com/mohitmishra786/weirling/pull/406)) | ![stars](https://img.shields.io/github/stars/mohitmishra786/weirling?style=flat-square&label=) |
+| [Build a Distributed System](https://builddistributedsystem.com) | Hands-on distributed systems course | |
+| [Low Level Craft](https://lowlevelcraft.com) | Compilers, OS, firmware and security tasks | |
+| [Blog](https://www.mohitmishra7.com/blog) | Writing on systems and the web | |
+| [YouTube](https://www.youtube.com/@kernelkafe) | Kernel Kafe | |
 | [implement-from-scratch](https://github.com/implement-from-scratch) | My org of from-scratch guides and C implementations: Unix shell, thread-safe memory allocator, ls, TCP server ([site](https://website-seven-murex-43.vercel.app)) | ![stars](https://img.shields.io/github/stars/implement-from-scratch?style=flat-square&label=) |
+
+xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohitmishra786/weirling/pull/406), [prompt-craft](https://github.com/mohitmishra786/prompt-craft/pull/35), [writ](https://github.com/mohitmishra786/writ/pull/2), and [CodeDocGen](https://github.com/mohitmishra786/CodeDocGen/pull/27).
 
 ## Featured open-source contributions
 
