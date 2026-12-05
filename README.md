@@ -37,7 +37,7 @@
 | [flutter/flutter](https://github.com/flutter/flutter) | \[flutter\_tools\] Find Chromium on Linux when google-chrome is not on the PATH | [1](https://github.com/flutter/flutter/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 181.6k |
 | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 137.3k |
 | [llvm/llvm-project](https://github.com/llvm/llvm-project) | \[clang\] Convert to a C23 enum with bool underlying type like bool | [1](https://github.com/llvm/llvm-project/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 41.7k |
-| [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) | Set page title on the build's Recorded Fingerprints page | [1](https://github.com/jenkinsci/jenkins/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 26.9k |
+| [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) | Set page title on the build's Recorded Fingerprints page | [1](https://github.com/jenkinsci/jenkins/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 26.8k |
 | [systemd/systemd](https://github.com/systemd/systemd) | man: document all LoadState values | [3](https://github.com/systemd/systemd/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 17.1k |
 | [sched-ext/scx](https://github.com/sched-ext/scx) | scx\_mlfq fix for RT drain on not-yet-created DSQs; README kernel-config note | [5](https://github.com/sched-ext/scx/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 2.3k |
 | [edgcpp/compiler](https://github.com/edgcpp/compiler) | C++ front-end fixes: auto deduction from void, 128-bit integer limits, \<meta\>/reflection | [10](https://github.com/edgcpp/compiler/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 1.1k |
@@ -49,11 +49,11 @@
 ## Recently merged PRs
 
 <!-- RECENT-PRS:START -->
+- [bootc-dev/bootc#2728](https://github.com/bootc-dev/bootc/pull/2728): store: Create ostree/bootc if missing before touching it, merged 2026-12-05
 - [AmadeusITGroup/ai-primitives-hub#748](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/748): chore: add LICENSE at the repository root, merged 2026-12-04
 - [perses/perses#4784](https://github.com/perses/perses/pull/4784): \[BUGFIX\] Return a 400 for a datasource proxy without spec, merged 2026-12-04
 - [kptdev/kpt#4906](https://github.com/kptdev/kpt/pull/4906): Add missing built-in kinds to the namespace scope table, merged 2026-12-04
 - [edgcpp/compiler#545](https://github.com/edgcpp/compiler/pull/545): C++26: Warn about omitting the comma before a variadic ellipsis \(P3176R1\). \[GH \#371\], merged 2026-12-04
-- [edgcpp/compiler#542](https://github.com/edgcpp/compiler/pull/542): Give co\_await the value category of await\_resume\(\). \[GH \#447\], merged 2026-12-04
 <!-- RECENT-PRS:END -->
 
 <details>
@@ -63,8 +63,8 @@
 - [ggml-org/llama.cpp#33730](https://github.com/ggml-org/llama.cpp/pull/33730): ggml: fix SUB and DIV backward pass for broadcasting, opened 2026-12-04
 - [nanomq/nanomq#2503](https://github.com/nanomq/nanomq/pull/2503): \* FIX \[rest\_api\] apply the documented filters to GET /subscriptions, opened 2026-12-04
 - [nanomq/NanoNNG#1739](https://github.com/nanomq/NanoNNG/pull/1739): \* FIX \[scram\] make NNG\_ENABLE\_SCRAM build and fix client proof check, opened 2026-12-04
-- [bootc-dev/bootc#2728](https://github.com/bootc-dev/bootc/pull/2728): store: Create ostree/bootc if missing before touching it, opened 2026-12-04
 - [nanomq/nanomq#2502](https://github.com/nanomq/nanomq/pull/2502): \* FIX \[bridge\] accept an MQTT 5 CONNACK without properties, opened 2026-12-04
+- [youki-dev/youki#3966](https://github.com/youki-dev/youki/pull/3966): fix\(libcontainer\): inherit the container's process settings in exec, opened 2026-12-04
 <!-- OPEN-PRS:END -->
 
 </details>

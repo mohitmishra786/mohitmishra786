@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-04T18:50:49Z",
+  "generated_at": "2026-12-05T00:55:42Z",
   "username": "mohitmishra786",
-  "total_merged_prs": 211,
-  "total_repos": 28,
+  "total_merged_prs": 212,
+  "total_repos": 29,
   "repos": [
     {
       "repo": "flutter/flutter",
       "url": "https://github.com/flutter/flutter",
-      "stars": 181601,
+      "stars": 181600,
       "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
       "language": "Dart",
       "merged_prs": 1,
@@ -24,7 +24,7 @@
     {
       "repo": "ggml-org/llama.cpp",
       "url": "https://github.com/ggml-org/llama.cpp",
-      "stars": 137287,
+      "stars": 137304,
       "description": "LLM inference in C/C++",
       "language": "C++",
       "merged_prs": 1,
@@ -41,7 +41,7 @@
     {
       "repo": "llvm/llvm-project",
       "url": "https://github.com/llvm/llvm-project",
-      "stars": 41714,
+      "stars": 41715,
       "description": "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.",
       "language": "LLVM",
       "merged_prs": 1,
@@ -58,7 +58,7 @@
     {
       "repo": "jenkinsci/jenkins",
       "url": "https://github.com/jenkinsci/jenkins",
-      "stars": 26850,
+      "stars": 26843,
       "description": "Jenkins automation server",
       "language": "Java",
       "merged_prs": 1,
@@ -75,7 +75,7 @@
     {
       "repo": "systemd/systemd",
       "url": "https://github.com/systemd/systemd",
-      "stars": 17089,
+      "stars": 17091,
       "description": "The systemd System and Service Manager ",
       "language": "C",
       "merged_prs": 3,
@@ -109,7 +109,7 @@
     {
       "repo": "microsoft/mimalloc",
       "url": "https://github.com/microsoft/mimalloc",
-      "stars": 13606,
+      "stars": 13603,
       "description": "mimalloc is a compact general purpose allocator with excellent performance.",
       "language": "C",
       "merged_prs": 2,
@@ -126,7 +126,7 @@
     {
       "repo": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "stars": 6400,
+      "stars": 6459,
       "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
       "language": "Rust",
       "merged_prs": 46,
@@ -143,7 +143,7 @@
     {
       "repo": "kirodotdev/KiroCrew",
       "url": "https://github.com/kirodotdev/KiroCrew",
-      "stars": 5232,
+      "stars": 5234,
       "description": "A persistent workspace for development work that self-improves and continues beyond one session.",
       "language": "Python",
       "merged_prs": 1,
@@ -160,7 +160,7 @@
     {
       "repo": "perses/perses",
       "url": "https://github.com/perses/perses",
-      "stars": 2570,
+      "stars": 2569,
       "description": "The CNCF sandbox for observability visualisation. Supports Prometheus, Tempo, Loki, Pyroscope, and more!",
       "language": "Go",
       "merged_prs": 1,
@@ -175,9 +175,26 @@
       }
     },
     {
+      "repo": "bootc-dev/bootc",
+      "url": "https://github.com/bootc-dev/bootc",
+      "stars": 2394,
+      "description": "Boot and upgrade via container images",
+      "language": "Rust",
+      "merged_prs": 1,
+      "merged_prs_url": "https://github.com/bootc-dev/bootc/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786",
+      "summary": "store: Create ostree/bootc if missing before touching it",
+      "featured": false,
+      "latest_pr": {
+        "number": 2728,
+        "title": "store: Create ostree/bootc if missing before touching it",
+        "url": "https://github.com/bootc-dev/bootc/pull/2728",
+        "merged_at": "2026-12-05"
+      }
+    },
+    {
       "repo": "sched-ext/scx",
       "url": "https://github.com/sched-ext/scx",
-      "stars": 2280,
+      "stars": 2282,
       "description": "sched_ext schedulers and tools",
       "language": "C",
       "merged_prs": 5,
@@ -194,7 +211,7 @@
     {
       "repo": "kptdev/kpt",
       "url": "https://github.com/kptdev/kpt",
-      "stars": 1913,
+      "stars": 1914,
       "description": "Automate Kubernetes Configuration Editing",
       "language": "Go",
       "merged_prs": 1,
@@ -211,7 +228,7 @@
     {
       "repo": "Seafoam-Labs/Shelly-ALPM",
       "url": "https://github.com/Seafoam-Labs/Shelly-ALPM",
-      "stars": 1309,
+      "stars": 1310,
       "description": "Pacman alternative for ArchLinux, designed with you in mind.",
       "language": "Zig",
       "merged_prs": 5,
@@ -228,7 +245,7 @@
     {
       "repo": "sous-labs/songe",
       "url": "https://github.com/sous-labs/songe",
-      "stars": 1268,
+      "stars": 1269,
       "description": "A training engine for your local model, using your idle compute",
       "language": "Python",
       "merged_prs": 24,
@@ -262,7 +279,7 @@
     {
       "repo": "microsoft/nvx",
       "url": "https://github.com/microsoft/nvx",
-      "stars": 887,
+      "stars": 889,
       "description": "Cross-Platform Micro-VM Sandbox for Agentic Workloads",
       "language": "Rust",
       "merged_prs": 2,
