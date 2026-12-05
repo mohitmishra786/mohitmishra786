@@ -35,7 +35,7 @@
 | Repository | What I worked on | Merged PRs | Stars |
 |---|---|---:|---:|
 | [flutter/flutter](https://github.com/flutter/flutter) | \[flutter\_tools\] Find Chromium on Linux when google-chrome is not on the PATH | [1](https://github.com/flutter/flutter/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 181.6k |
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 137.3k |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 137.4k |
 | [llvm/llvm-project](https://github.com/llvm/llvm-project) | \[clang\] Convert to a C23 enum with bool underlying type like bool | [1](https://github.com/llvm/llvm-project/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 41.7k |
 | [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) | Set page title on the build's Recorded Fingerprints page | [1](https://github.com/jenkinsci/jenkins/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 26.8k |
 | [systemd/systemd](https://github.com/systemd/systemd) | man: document all LoadState values | [3](https://github.com/systemd/systemd/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 17.1k |
@@ -73,11 +73,11 @@
 <summary><b>Recently merged into my own repos</b></summary>
 
 <!-- RECENT-OWN-MERGES:START -->
+- [mohitmishra786/weirling#403](https://github.com/mohitmishra786/weirling/pull/403): Dependency and security updates: Next 16.4.6, backend group, CodeQL notes, merged 2026-12-05
 - [mohitmishra786/portfolio#19](https://github.com/mohitmishra786/portfolio/pull/19): fix: update ELF book publication date, merged 2026-11-21
 - [mohitmishra786/mohitmishra786#61](https://github.com/mohitmishra786/mohitmishra786/pull/61): Use GH\_PAT for the gh search steps, merged 2026-11-21
 - [mohitmishra786/mohitmishra786#60](https://github.com/mohitmishra786/mohitmishra786/pull/60): Retry failed gh calls in contributions.py, merged 2026-11-21
 - [mohitmishra786/portfolio#18](https://github.com/mohitmishra786/portfolio/pull/18): feat: show PRs and issues in other projects on open source page, merged 2026-11-20
-- [mohitmishra786/low-level-dev-skills#35](https://github.com/mohitmishra786/low-level-dev-skills/pull/35): Add tracing-profilers skill \(Perfetto, Tracy\), merged 2026-11-20
 <!-- RECENT-OWN-MERGES:END -->
 
 </details>
