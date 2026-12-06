@@ -42,7 +42,7 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 | Repository | What I worked on | Merged PRs | Stars |
 |---|---|---:|---:|
 | [flutter/flutter](https://github.com/flutter/flutter) | \[flutter\_tools\] Find Chromium on Linux when google-chrome is not on the PATH | [1](https://github.com/flutter/flutter/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 181.6k |
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 137.7k |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 137.8k |
 | [llvm/llvm-project](https://github.com/llvm/llvm-project) | \[clang\] Convert to a C23 enum with bool underlying type like bool | [1](https://github.com/llvm/llvm-project/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 41.7k |
 | [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) | Set page title on the build's Recorded Fingerprints page | [1](https://github.com/jenkinsci/jenkins/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 26.9k |
 | [systemd/systemd](https://github.com/systemd/systemd) | man: document all LoadState values | [3](https://github.com/systemd/systemd/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 17.1k |
@@ -56,22 +56,22 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Recently merged PRs
 
 <!-- RECENT-PRS:START -->
+- [youki-dev/youki#3964](https://github.com/youki-dev/youki/pull/3964): test: re-enable 12 runc compatibility tests that now pass, merged 2026-12-06
 - [bootc-dev/bootc#2728](https://github.com/bootc-dev/bootc/pull/2728): store: Create ostree/bootc if missing before touching it, merged 2026-12-05
 - [AmadeusITGroup/ai-primitives-hub#748](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/748): chore: add LICENSE at the repository root, merged 2026-12-04
 - [perses/perses#4784](https://github.com/perses/perses/pull/4784): \[BUGFIX\] Return a 400 for a datasource proxy without spec, merged 2026-12-04
 - [kptdev/kpt#4906](https://github.com/kptdev/kpt/pull/4906): Add missing built-in kinds to the namespace scope table, merged 2026-12-04
-- [edgcpp/compiler#545](https://github.com/edgcpp/compiler/pull/545): C++26: Warn about omitting the comma before a variadic ellipsis \(P3176R1\). \[GH \#371\], merged 2026-12-04
 <!-- RECENT-PRS:END -->
 
 <details>
 <summary><b>Open PRs</b></summary>
 
 <!-- OPEN-PRS:START -->
+- [openai/mcpfs#32](https://github.com/openai/mcpfs/pull/32): Resolve bash for local mounts when /bin/bash is missing, opened 2026-12-06
+- [openai/mcpfs#31](https://github.com/openai/mcpfs/pull/31): Add a per-server --request-timeout mount option, opened 2026-12-06
+- [openai/mcpfs#28](https://github.com/openai/mcpfs/pull/28): Run the QEMU demos with the max CPU model and 1 GiB, opened 2026-12-06
 - [protocolbuffers/protobuf#31915](https://github.com/protocolbuffers/protobuf/pull/31915): Add \_\_debugInfo\(\) to Message and RepeatedField in the PHP extension, opened 2026-12-05
 - [kubernetes-sigs/cli-utils#688](https://github.com/kubernetes-sigs/cli-utils/pull/688): Return an error when status times out, opened 2026-12-05
-- [youki-dev/youki#3973](https://github.com/youki-dev/youki/pull/3973): fix\(libcontainer\): kill all processes on SIGKILL without a private PID namespace, opened 2026-12-05
-- [ggml-org/llama.cpp#33730](https://github.com/ggml-org/llama.cpp/pull/33730): ggml: fix SUB and DIV backward pass for broadcasting, opened 2026-12-04
-- [nanomq/nanomq#2503](https://github.com/nanomq/nanomq/pull/2503): \* FIX \[rest\_api\] apply the documented filters to GET /subscriptions, opened 2026-12-04
 <!-- OPEN-PRS:END -->
 
 </details>
@@ -80,11 +80,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Recently merged into my own repos</b></summary>
 
 <!-- RECENT-OWN-MERGES:START -->
-- [implement-from-scratch/website#9](https://github.com/implement-from-scratch/website/pull/9): Fix Vercel deploys \(next-mdx-remote 6\), add CI, make npm run build fail on failure, merged 2026-12-06
-- [implement-from-scratch/shell-c#3](https://github.com/implement-from-scratch/shell-c/pull/3): Run the build and tests on macOS in CI, merged 2026-12-06
-- [implement-from-scratch/ls-c#3](https://github.com/implement-from-scratch/ls-c/pull/3): Run the build and tests on macOS in CI, merged 2026-12-06
-- [implement-from-scratch/shell-c#2](https://github.com/implement-from-scratch/shell-c/pull/2): Add the dev container and docker-check, merged 2026-12-06
-- [implement-from-scratch/tcp-server-c#2](https://github.com/implement-from-scratch/tcp-server-c/pull/2): Add the dev container and docker-check; remove stale scripts, merged 2026-12-06
+- [implement-from-scratch/website#15](https://github.com/implement-from-scratch/website/pull/15): Show language versions of a guide, and add a roadmap, merged 2026-12-06
+- [implement-from-scratch/tcp-server-rust#1](https://github.com/implement-from-scratch/tcp-server-rust/pull/1): Port tcp-server-c to Rust, merged 2026-12-06
+- [implement-from-scratch/website#14](https://github.com/implement-from-scratch/website/pull/14): Add the bytecode-vm-c guide, merged 2026-12-06
+- [implement-from-scratch/bytecode-vm-c#1](https://github.com/implement-from-scratch/bytecode-vm-c/pull/1): Add the bytecode VM guide: a small language compiled to bytecode, merged 2026-12-06
+- [implement-from-scratch/website#13](https://github.com/implement-from-scratch/website/pull/13): Add the slab-allocator-c guide, merged 2026-12-06
 <!-- RECENT-OWN-MERGES:END -->
 
 </details>
@@ -92,22 +92,22 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Issues I've reported
 
 <!-- OPEN-ISSUES:START -->
+- [openai/mcpfs#30](https://github.com/openai/mcpfs/issues/30): Mounted tools fail on NixOS because scripts use \#\!/bin/bash, opened 2026-12-06
+- [openai/mcpfs#29](https://github.com/openai/mcpfs/issues/29): Tool calls and resource reads cannot take longer than five seconds, opened 2026-12-06
+- [openai/mcpfs#27](https://github.com/openai/mcpfs/issues/27): QEMU demos fail on Ubuntu 26.04 hosts, opened 2026-12-06
 - [youki-dev/youki#3972](https://github.com/youki-dev/youki/issues/3972): \[Bug\]: youki kill KILL leaves exec'd processes running when the container has no…, opened 2026-12-05
-- [youki-dev/youki#3971](https://github.com/youki-dev/youki/issues/3971): tests/runc: 12 skipped tests in runc\_test\_pattern now pass, opened 2026-12-05
 - [nanomq/NanoNNG#1738](https://github.com/nanomq/NanoNNG/issues/1738): NNG\_ENABLE\_SCRAM=ON does not link, and SCRAM server side rejects every valid client proof, opened 2026-12-04
-- [youki-dev/youki#3965](https://github.com/youki-dev/youki/issues/3965): \[Bug\]: youki exec ignores the container's process settings \(user, cwd, umask, rlimits…, opened 2026-12-04
-- [sustainable-computing-io/kepler#2821](https://github.com/sustainable-computing-io/kepler/issues/2821): Negative kube.podInformer.pollInterval passes validation and panics the kubelet pod…, opened 2026-12-04
 <!-- OPEN-ISSUES:END -->
 
 <details>
 <summary><b>Recently closed</b></summary>
 
 <!-- CLOSED-ISSUES:START -->
+- [youki-dev/youki#3971](https://github.com/youki-dev/youki/issues/3971): tests/runc: 12 skipped tests in runc\_test\_pattern now pass, resolved 2026-12-06
 - [AmadeusITGroup/ai-primitives-hub#747](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/747): Add a LICENSE file at the repository root, resolved 2026-12-04
 - [perses/perses#4783](https://github.com/perses/perses/issues/4783): Datasource with a null or missing proxy spec returns HTTP 500, resolved 2026-12-04
 - [winsw/winsw#1535](https://github.com/winsw/winsw/issues/1535): v2 - .NET 8 Debug executables stop right after the service starts the wrapped executable, resolved 2026-12-01
 - [winsw/winsw#1533](https://github.com/winsw/winsw/issues/1533): restart\! fails with Access is denied for non-administrator service accounts, resolved 2026-11-30
-- [sous-labs/songe#283](https://github.com/sous-labs/songe/issues/283): Codex CLI: serve the Responses API \(/v1/responses\), resolved 2026-11-28
 <!-- CLOSED-ISSUES:END -->
 
 </details>
