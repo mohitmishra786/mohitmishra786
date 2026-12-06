@@ -42,7 +42,7 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 | Repository | What I worked on | Merged PRs | Stars |
 |---|---|---:|---:|
 | [flutter/flutter](https://github.com/flutter/flutter) | \[flutter\_tools\] Find Chromium on Linux when google-chrome is not on the PATH | [1](https://github.com/flutter/flutter/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 181.6k |
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 137.8k |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 137.9k |
 | [llvm/llvm-project](https://github.com/llvm/llvm-project) | \[clang\] Convert to a C23 enum with bool underlying type like bool | [1](https://github.com/llvm/llvm-project/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 41.7k |
 | [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) | Set page title on the build's Recorded Fingerprints page | [1](https://github.com/jenkinsci/jenkins/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 26.9k |
 | [systemd/systemd](https://github.com/systemd/systemd) | man: document all LoadState values | [3](https://github.com/systemd/systemd/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 17.1k |
@@ -80,11 +80,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Recently merged into my own repos</b></summary>
 
 <!-- RECENT-OWN-MERGES:START -->
-- [implement-from-scratch/website#15](https://github.com/implement-from-scratch/website/pull/15): Show language versions of a guide, and add a roadmap, merged 2026-12-06
-- [implement-from-scratch/tcp-server-rust#1](https://github.com/implement-from-scratch/tcp-server-rust/pull/1): Port tcp-server-c to Rust, merged 2026-12-06
-- [implement-from-scratch/website#14](https://github.com/implement-from-scratch/website/pull/14): Add the bytecode-vm-c guide, merged 2026-12-06
-- [implement-from-scratch/bytecode-vm-c#1](https://github.com/implement-from-scratch/bytecode-vm-c/pull/1): Add the bytecode VM guide: a small language compiled to bytecode, merged 2026-12-06
-- [implement-from-scratch/website#13](https://github.com/implement-from-scratch/website/pull/13): Add the slab-allocator-c guide, merged 2026-12-06
+- [implement-from-scratch/btree-store-c#1](https://github.com/implement-from-scratch/btree-store-c/pull/1): Add the B+tree storage engine guide, merged 2026-12-06
+- [implement-from-scratch/bytecode-vm-c#4](https://github.com/implement-from-scratch/bytecode-vm-c/pull/4): Add a mark-and-sweep garbage collector, merged 2026-12-06
+- [implement-from-scratch/memory-allocator-c#5](https://github.com/implement-from-scratch/memory-allocator-c/pull/5): Rewrite the guide to quote the allocator it describes, merged 2026-12-06
+- [implement-from-scratch/website#17](https://github.com/implement-from-scratch/website/pull/17): Add full-text search, edit links, a sitemap, and social images, merged 2026-12-06
+- [implement-from-scratch/tcp-server-rust#3](https://github.com/implement-from-scratch/tcp-server-rust/pull/3): Check that code quoted in docs/ matches the source, merged 2026-12-06
 <!-- RECENT-OWN-MERGES:END -->
 
 </details>
@@ -103,11 +103,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Recently closed</b></summary>
 
 <!-- CLOSED-ISSUES:START -->
+- [AmadeusITGroup/ai-primitives-hub#727](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/727): \[Bug\]: CLI 0.2.1 uninstall leaves prompts, instructions and agents from collection…, resolved 2026-12-06
 - [youki-dev/youki#3971](https://github.com/youki-dev/youki/issues/3971): tests/runc: 12 skipped tests in runc\_test\_pattern now pass, resolved 2026-12-06
 - [AmadeusITGroup/ai-primitives-hub#747](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/747): Add a LICENSE file at the repository root, resolved 2026-12-04
 - [perses/perses#4783](https://github.com/perses/perses/issues/4783): Datasource with a null or missing proxy spec returns HTTP 500, resolved 2026-12-04
 - [winsw/winsw#1535](https://github.com/winsw/winsw/issues/1535): v2 - .NET 8 Debug executables stop right after the service starts the wrapped executable, resolved 2026-12-01
-- [winsw/winsw#1533](https://github.com/winsw/winsw/issues/1533): restart\! fails with Access is denied for non-administrator service accounts, resolved 2026-11-30
 <!-- CLOSED-ISSUES:END -->
 
 </details>
