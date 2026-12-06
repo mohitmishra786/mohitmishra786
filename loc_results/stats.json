@@ -1,43 +1,36 @@
 {
-  "generated_at": "2026-12-05",
-  "total_repositories": 81,
-  "total_code_lines": 443631,
-  "total_files": 3664,
+  "generated_at": "2026-12-06",
+  "total_repositories": 58,
+  "total_code_lines": 382942,
+  "total_files": 3354,
   "languages": [
     {
       "language": "Python",
-      "files": 1173,
-      "blank": 33504,
-      "comment": 29612,
-      "code": 128655
+      "files": 1127,
+      "blank": 32614,
+      "comment": 28774,
+      "code": 125571
     },
     {
       "language": "TypeScript",
-      "files": 837,
-      "blank": 12491,
-      "comment": 7796,
-      "code": 88699
-    },
-    {
-      "language": "HTML",
-      "files": 118,
-      "blank": 1040,
-      "comment": 158,
-      "code": 53170
+      "files": 838,
+      "blank": 12511,
+      "comment": 7806,
+      "code": 88847
     },
     {
       "language": "Go",
       "files": 212,
-      "blank": 4670,
-      "comment": 1165,
-      "code": 33856
+      "blank": 4674,
+      "comment": 1168,
+      "code": 33909
     },
     {
       "language": "CSS",
-      "files": 54,
-      "blank": 3632,
+      "files": 52,
+      "blank": 3621,
       "comment": 644,
-      "code": 31070
+      "code": 31002
     },
     {
       "language": "C",
@@ -48,10 +41,10 @@
     },
     {
       "language": "YAML",
-      "files": 211,
-      "blank": 3183,
-      "comment": 1013,
-      "code": 17241
+      "files": 191,
+      "blank": 3046,
+      "comment": 910,
+      "code": 16426
     },
     {
       "language": "Rust",
@@ -61,18 +54,18 @@
       "code": 15337
     },
     {
-      "language": "C++",
-      "files": 262,
-      "blank": 2348,
-      "comment": 1617,
-      "code": 12954
+      "language": "JavaScript",
+      "files": 111,
+      "blank": 1417,
+      "comment": 1116,
+      "code": 9564
     },
     {
-      "language": "JavaScript",
-      "files": 142,
-      "blank": 1589,
-      "comment": 1259,
-      "code": 10339
+      "language": "HTML",
+      "files": 84,
+      "blank": 916,
+      "comment": 130,
+      "code": 9270
     },
     {
       "language": "Swift",
@@ -82,11 +75,11 @@
       "code": 8251
     },
     {
-      "language": "Jupyter Notebook",
-      "files": 42,
-      "blank": 0,
-      "comment": 95595,
-      "code": 6011
+      "language": "C++",
+      "files": 115,
+      "blank": 923,
+      "comment": 637,
+      "code": 4553
     },
     {
       "language": "SWIG",
@@ -97,10 +90,17 @@
     },
     {
       "language": "Bourne Shell",
-      "files": 53,
-      "blank": 804,
-      "comment": 484,
-      "code": 3305
+      "files": 49,
+      "blank": 777,
+      "comment": 462,
+      "code": 3209
+    },
+    {
+      "language": "Jupyter Notebook",
+      "files": 29,
+      "blank": 0,
+      "comment": 32047,
+      "code": 2921
     },
     {
       "language": "Assembly",
@@ -113,11 +113,7 @@
   "top_repos": [
     {
       "repo": "mohitmishra786/weirling",
-      "code": 56840
-    },
-    {
-      "repo": "mohitmishra786/Of-Genomes-And-Genetics---HackerEarth-ML",
-      "code": 43894
+      "code": 56938
     },
     {
       "repo": "mohitmishra786/matchquill",
@@ -153,11 +149,11 @@
     },
     {
       "repo": "mohitmishra786/vislab",
-      "code": 14214
+      "code": 14257
     },
     {
       "repo": "mohitmishra786/writ",
-      "code": 12880
+      "code": 12933
     },
     {
       "repo": "mohitmishra786/hacktoberfest-2022",
@@ -190,6 +186,10 @@
     {
       "repo": "mohitmishra786/never",
       "code": 6610
+    },
+    {
+      "repo": "mohitmishra786/CodeDocGen",
+      "code": 6036
     }
   ],
   "contributions": {

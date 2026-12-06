@@ -11,9 +11,6 @@ mohitmishra786/agentroles,TOML,2,7,0,80
 mohitmishra786/amILearningEnough,YAML,3,6,0,128
 mohitmishra786/amILearningEnough,CSS,1,15,6,58
 mohitmishra786/amILearningEnough,HTML,1,5,2,44
-mohitmishra786/Application-Form,JavaScript,9,39,89,236
-mohitmishra786/Application-Form,CSS,2,11,0,68
-mohitmishra786/Application-Form,HTML,1,3,20,20
 mohitmishra786/asm-mnist,Assembly,1,110,67,470
 mohitmishra786/aurora-dev,Python,146,8011,9498,25406
 mohitmishra786/aurora-dev,TypeScript,7,137,106,1063
@@ -31,16 +28,15 @@ mohitmishra786/BitsAndBytes,C/C++ Header,3,10,0,72
 mohitmishra786/BitsAndBytes,C++,1,17,7,54
 mohitmishra786/BitsAndBytes,Python,1,6,3,17
 mohitmishra786/BitsAndBytes,make,1,4,0,12
-mohitmishra786/Chatbot,Jupyter Notebook,1,0,1263,331
 mohitmishra786/chessman,SCSS,4,108,72,540
 mohitmishra786/chessman,C,4,94,20,450
 mohitmishra786/chessman,HTML,9,23,1,315
 mohitmishra786/chessman,YAML,3,28,56,106
 mohitmishra786/chessman,CSS,1,16,17,75
 mohitmishra786/chessman,Ruby,1,5,1,17
-mohitmishra786/CodeDocGen,Python,36,1656,2188,5486
-mohitmishra786/CodeDocGen,TypeScript,4,59,14,264
-mohitmishra786/CodeDocGen,YAML,2,37,22,156
+mohitmishra786/CodeDocGen,Python,37,1677,2195,5613
+mohitmishra786/CodeDocGen,TypeScript,4,59,14,265
+mohitmishra786/CodeDocGen,YAML,2,37,22,158
 mohitmishra786/confscout,TypeScript,150,2286,1735,13877
 mohitmishra786/confscout,Python,20,680,502,2706
 mohitmishra786/confscout,JavaScript,10,45,33,333
@@ -66,19 +62,15 @@ mohitmishra786/decoding-magic-of-compiler,HTML,4,26,0,126
 mohitmishra786/decoding-magic-of-compiler,YAML,3,16,8,97
 mohitmishra786/decoding-magic-of-compiler,Bourne Shell,2,21,22,68
 mohitmishra786/decoding-magic-of-compiler,Ruby,1,10,6,22
-mohitmishra786/DSA-For-Placements,C++,16,99,53,485
 mohitmishra786/exploring-os,CSS,1,28,8,150
 mohitmishra786/exploring-os,HTML,7,13,3,132
 mohitmishra786/exploring-os,C,5,23,7,98
 mohitmishra786/exploring-os,YAML,1,4,3,22
 mohitmishra786/exploring-os,JavaScript,1,3,0,13
 mohitmishra786/exploring-os,make,1,6,7,8
-mohitmishra786/Full-Stack-Engineering,JavaScript,1,3,1,9
-mohitmishra786/Full-Stack-Engineering,HTML,1,0,0,1
 mohitmishra786/full-stack-practice,JavaScript,2,23,5,68
 mohitmishra786/full-stack-practice,HTML,1,4,0,10
 mohitmishra786/full-stack-practice,Bourne Shell,1,0,0,3
-mohitmishra786/GFG-100-Days-Of-Code,C++,5,1,3,77
 mohitmishra786/hacktoberfest-2022,C++,104,839,493,4149
 mohitmishra786/hacktoberfest-2022,Python,105,383,148,2743
 mohitmishra786/hacktoberfest-2022,HTML,6,38,69,1599
@@ -95,7 +87,6 @@ mohitmishra786/inside-the-machine,YAML,2,18,12,97
 mohitmishra786/inside-the-machine,Ruby,1,6,7,30
 mohitmishra786/inside-the-machine,Bourne Shell,1,8,6,14
 mohitmishra786/inside-the-machine,JavaScript,1,5,4,13
-mohitmishra786/INT-248,Jupyter Notebook,1,0,1591,1531
 mohitmishra786/just-some-comparisions,Bourne Shell,1,12,4,83
 mohitmishra786/just-some-comparisions,Python,2,15,5,59
 mohitmishra786/just-some-comparisions,Java,1,4,1,26
@@ -111,8 +102,6 @@ mohitmishra786/kaggle-c-lib,C/C++ Header,1,6,3,22
 mohitmishra786/KernelKafe,CSS,2,49,3,251
 mohitmishra786/KernelKafe,HTML,3,11,0,227
 mohitmishra786/kernelkafe-privacy,YAML,1,0,0,2
-mohitmishra786/Leetcode-Study-Plan,C++,13,32,32,217
-mohitmishra786/Leetcode-Study-Plan,Python,2,3,4,11
 mohitmishra786/LFN-Thoth-Mentorship,Jupyter Notebook,2,0,2,0
 mohitmishra786/linux-distro-setup-in-mac,TypeScript,9,110,64,602
 mohitmishra786/linux-distro-setup-in-mac,Bourne Shell,8,108,84,550
@@ -120,11 +109,10 @@ mohitmishra786/linux-distro-setup-in-mac,C,25,135,69,480
 mohitmishra786/linux-distro-setup-in-mac,YAML,2,19,0,198
 mohitmishra786/linux-distro-setup-in-mac,make,1,23,9,87
 mohitmishra786/linux-distro-setup-in-mac,C/C++ Header,2,8,4,16
-mohitmishra786/Location-of-SpaceStation,Jupyter Notebook,1,0,1262,13
 mohitmishra786/low-level-dev-skills,CSS,1,120,6,654
 mohitmishra786/low-level-dev-skills,JavaScript,1,32,27,513
-mohitmishra786/low-level-dev-skills,HTML,1,15,0,186
-mohitmishra786/low-level-dev-skills,Python,1,13,6,54
+mohitmishra786/low-level-dev-skills,HTML,1,15,0,190
+mohitmishra786/low-level-dev-skills,Python,1,16,6,65
 mohitmishra786/low-level-dev-skills,YAML,1,5,1,17
 mohitmishra786/low-level-quest,JavaScript,31,415,357,2908
 mohitmishra786/low-level-quest,CSS,13,311,38,1872
@@ -167,10 +155,6 @@ mohitmishra786/ML-and-DL,PowerShell,1,49,246,104
 mohitmishra786/ML-and-DL,DOS Batch,4,33,3,84
 mohitmishra786/ML-and-DL,CSS,1,11,0,71
 mohitmishra786/ML-and-DL,HTML,1,2,0,43
-mohitmishra786/MLOps-For-AI-Engineers,PowerShell,1,48,89,104
-mohitmishra786/MLOps-For-AI-Engineers,DOS Batch,2,15,1,38
-mohitmishra786/MLOps-For-AI-Engineers,Python,2,8,11,15
-mohitmishra786/Model-Deployment,Jupyter Notebook,1,0,112,218
 mohitmishra786/mohit-portfolio,CSS,2,2068,125,20521
 mohitmishra786/mohit-portfolio,JSX,16,58,2,890
 mohitmishra786/mohit-portfolio,JavaScript,4,19,5,381
@@ -178,31 +162,14 @@ mohitmishra786/mohit-portfolio,YAML,1,0,0,10
 mohitmishra786/mohitmishra786,Python,5,191,76,987
 mohitmishra786/mohitmishra786,YAML,9,58,36,333
 mohitmishra786/mohitmishra786,Bourne Shell,1,7,8,28
-mohitmishra786/Mushroom-Classification-iNeuron.ai-,Jupyter Notebook,2,0,2977,190
-mohitmishra786/Mushroom-Classification-iNeuron.ai-,YAML,1,4,6,12
-mohitmishra786/My-Blogs,YAML,1,0,0,14
 mohitmishra786/My-Code-Snippets,C++,10,67,137,350
 mohitmishra786/My-Code-Snippets,Python,1,61,21,222
-mohitmishra786/My-Codechef-Solutions,C++,14,181,92,1069
-mohitmishra786/My-Codeforces-Solution,C++,99,1112,800,6553
-mohitmishra786/My-Data-Science-Journey,YAML,9,77,57,501
-mohitmishra786/My-Data-Science-Journey,HTML,30,53,8,423
-mohitmishra786/My-Data-Science-Journey,SCSS,4,72,43,403
-mohitmishra786/My-Data-Science-Journey,JavaScript,1,39,36,225
-mohitmishra786/My-Data-Science-Journey,Bourne Shell,4,27,22,96
-mohitmishra786/My-Data-Science-Journey,Jupyter Notebook,1,0,776,71
-mohitmishra786/My-Data-Science-Journey,INI,1,1,0,43
-mohitmishra786/My-Data-Science-Journey,Python,4,12,13,41
-mohitmishra786/My-Data-Science-Journey,make,1,11,10,32
-mohitmishra786/My-Data-Science-Journey,Ruby,2,4,0,20
-mohitmishra786/My-Data-Science-Journey,Dockerfile,2,3,1,12
 mohitmishra786/myJourneyOfBuildingOS,C,23,1520,801,6388
 mohitmishra786/myJourneyOfBuildingOS,HTML,2,114,11,910
 mohitmishra786/myJourneyOfBuildingOS,JavaScript,2,104,46,828
 mohitmishra786/myJourneyOfBuildingOS,make,5,85,60,448
 mohitmishra786/myJourneyOfBuildingOS,YAML,6,5,0,49
 mohitmishra786/myJourneyOfBuildingOS,D,4,0,0,4
-mohitmishra786/Neural-Networks-from-Scratch,Python,8,64,87,115
 mohitmishra786/neuro-code,Python,58,2335,2860,7484
 mohitmishra786/neuro-code,TypeScript,44,891,563,4868
 mohitmishra786/neuro-code,CSS,1,206,45,1314
@@ -218,8 +185,6 @@ mohitmishra786/never,YAML,4,52,25,179
 mohitmishra786/never,Bourne Shell,1,38,34,143
 mohitmishra786/never,JavaScript,2,13,13,72
 mohitmishra786/never,Ruby,1,3,0,15
-mohitmishra786/Of-Genomes-And-Genetics---HackerEarth-ML,HTML,1,68,0,43459
-mohitmishra786/Of-Genomes-And-Genetics---HackerEarth-ML,Jupyter Notebook,1,0,50936,435
 mohitmishra786/portfolio,TypeScript,57,323,95,3734
 mohitmishra786/portfolio,CSS,1,12,0,147
 mohitmishra786/portfolio,YAML,1,3,21,65
@@ -230,11 +195,11 @@ mohitmishra786/postgres-hackers-explorer,YAML,4,95,124,566
 mohitmishra786/postgres-hackers-explorer,SQL,2,23,76,269
 mohitmishra786/postgres-hackers-explorer,CSS,1,51,35,267
 mohitmishra786/postgres-hackers-explorer,JavaScript,1,0,0,6
-mohitmishra786/prompt-craft,TypeScript,19,448,279,2789
+mohitmishra786/prompt-craft,TypeScript,20,468,289,2925
 mohitmishra786/prompt-craft,JavaScript,4,12,5,27
 mohitmishra786/repo2video,Python,27,1607,1631,6323
 mohitmishra786/repo2video,TypeScript,2,21,0,266
-mohitmishra786/repo2video,YAML,4,27,8,200
+mohitmishra786/repo2video,YAML,4,27,9,200
 mohitmishra786/repo2video,HTML,1,5,0,100
 mohitmishra786/repo2video,TOML,1,7,4,67
 mohitmishra786/repo2video,JavaScript,4,4,3,23
@@ -244,9 +209,7 @@ mohitmishra786/resource-grep,Python,15,371,424,1550
 mohitmishra786/resource-grep,HTML,1,139,5,925
 mohitmishra786/resource-grep,YAML,1,8,0,129
 mohitmishra786/resource-grep,Dockerfile,6,40,28,75
-mohitmishra786/REST-API,JavaScript,2,16,8,37
 mohitmishra786/reversingBits,HTML,1,120,1,760
-mohitmishra786/Sales_Data_Analysis,Jupyter Notebook,1,0,3339,97
 mohitmishra786/scoop-bucket,YAML,2,5,0,47
 mohitmishra786/single-page-portfolio,TypeScript,5,29,0,498
 mohitmishra786/single-page-portfolio,CSS,1,0,0,36
@@ -258,9 +221,6 @@ mohitmishra786/strict,TOML,1,13,0,126
 mohitmishra786/strict,Go,1,18,1,87
 mohitmishra786/strict,Rust,1,12,0,74
 mohitmishra786/strict,TypeScript,1,9,0,51
-mohitmishra786/Tea-Leaf-Quality,Python,30,822,736,3089
-mohitmishra786/Tea-Leaf-Quality,YAML,10,61,45,333
-mohitmishra786/Tea-Leaf-Quality,Dockerfile,1,6,10,9
 mohitmishra786/tensor-programming,CSS,2,50,14,332
 mohitmishra786/tensor-programming,SCSS,1,48,10,195
 mohitmishra786/tensor-programming,HTML,4,14,0,151
@@ -281,18 +241,17 @@ mohitmishra786/undertow,YAML,14,40,29,629
 mohitmishra786/undertow,TOML,16,40,24,347
 mohitmishra786/undertow,Bourne Shell,1,14,13,74
 mohitmishra786/undertow,Python,1,17,19,52
-mohitmishra786/Virtual-Assistant,Python,1,22,7,38
+mohitmishra786/vislab,YAML,10,1669,20,6362
 mohitmishra786/vislab,TypeScript,84,686,255,6323
-mohitmishra786/vislab,YAML,9,1664,18,6319
 mohitmishra786/vislab,JavaScript,8,76,54,572
 mohitmishra786/vislab,Bourne Shell,2,219,115,451
 mohitmishra786/vislab,Astro,6,17,4,372
 mohitmishra786/vislab,HTML,6,6,1,145
 mohitmishra786/vislab,CSS,2,2,0,22
 mohitmishra786/vislab,Ruby,1,2,0,10
-mohitmishra786/weirling,Python,412,9534,4635,41707
-mohitmishra786/weirling,TypeScript,145,995,693,11654
-mohitmishra786/weirling,YAML,25,124,213,1511
+mohitmishra786/weirling,Python,412,9551,4648,41794
+mohitmishra786/weirling,TypeScript,145,995,693,11665
+mohitmishra786/weirling,YAML,25,124,215,1511
 mohitmishra786/weirling,CSS,2,61,95,721
 mohitmishra786/weirling,JavaScript,8,45,64,423
 mohitmishra786/weirling,HTML,4,62,0,343
@@ -302,12 +261,10 @@ mohitmishra786/weirling,TOML,3,18,28,69
 mohitmishra786/weirling,make,1,20,8,40
 mohitmishra786/weirling,INI,1,9,0,31
 mohitmishra786/weirling,SQL,1,0,0,1
-mohitmishra786/Welcome-to-Building-Transformer-Based-Natural-Language-Processing-Applications-,Jupyter Notebook,4,0,1292,204
-mohitmishra786/Welcome-to-Building-Transformer-Based-Natural-Language-Processing-Applications-,HTML,1,0,0,1
 mohitmishra786/WhyNotNow,HTML,7,59,4,509
 mohitmishra786/WhyNotNow,CSS,3,62,17,385
 mohitmishra786/WhyNotNow,JavaScript,3,70,36,337
-mohitmishra786/writ,Go,58,850,567,10039
+mohitmishra786/writ,Go,58,854,570,10092
 mohitmishra786/writ,TypeScript,10,98,55,1344
 mohitmishra786/writ,YAML,2,241,10,952
 mohitmishra786/writ,SQL,6,19,21,228
@@ -321,4 +278,3 @@ mohitmishra786/yt-setup,TOML,1,10,5,105
 mohitmishra786/yt-setup,YAML,3,18,2,63
 mohitmishra786/yt-setup,C,1,1,0,9
 mohitmishra786/yt-setup,Rust,1,0,0,6
-mohitmishra786/Zomato-Clone,JavaScript,18,75,9,268
