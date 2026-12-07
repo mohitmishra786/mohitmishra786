@@ -56,11 +56,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Recently merged PRs
 
 <!-- RECENT-PRS:START -->
+- [nanomq/NanoNNG#1739](https://github.com/nanomq/NanoNNG/pull/1739): \* FIX \[scram\] make NNG\_ENABLE\_SCRAM build and fix client proof check, merged 2026-12-07
+- [nanomq/NanoNNG#1737](https://github.com/nanomq/NanoNNG/pull/1737): \* FIX \[mqtt\] accept an MQTT 5 CONNACK without properties, merged 2026-12-07
 - [youki-dev/youki#3964](https://github.com/youki-dev/youki/pull/3964): test: re-enable 12 runc compatibility tests that now pass, merged 2026-12-06
 - [bootc-dev/bootc#2728](https://github.com/bootc-dev/bootc/pull/2728): store: Create ostree/bootc if missing before touching it, merged 2026-12-05
 - [AmadeusITGroup/ai-primitives-hub#748](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/748): chore: add LICENSE at the repository root, merged 2026-12-04
-- [perses/perses#4784](https://github.com/perses/perses/pull/4784): \[BUGFIX\] Return a 400 for a datasource proxy without spec, merged 2026-12-04
-- [kptdev/kpt#4906](https://github.com/kptdev/kpt/pull/4906): Add missing built-in kinds to the namespace scope table, merged 2026-12-04
 <!-- RECENT-PRS:END -->
 
 <details>
@@ -80,11 +80,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Recently merged into my own repos</b></summary>
 
 <!-- RECENT-OWN-MERGES:START -->
+- [implement-from-scratch/website#24](https://github.com/implement-from-scratch/website/pull/24): List the http-server and kv-store Rust ports, merged 2026-12-07
+- [implement-from-scratch/kv-store-rust#1](https://github.com/implement-from-scratch/kv-store-rust/pull/1): Port kv-store-c to Rust, merged 2026-12-07
+- [implement-from-scratch/http-server-rust#1](https://github.com/implement-from-scratch/http-server-rust/pull/1): Port http-server-c to Rust, merged 2026-12-07
 - [implement-from-scratch/ls-c#8](https://github.com/implement-from-scratch/ls-c/pull/8): Remove two quotations whose source cannot be confirmed, merged 2026-12-07
 - [implement-from-scratch/website#23](https://github.com/implement-from-scratch/website/pull/23): Fit a roadmap of six steps on the page, merged 2026-12-07
-- [implement-from-scratch/website#22](https://github.com/implement-from-scratch/website/pull/22): List filesystem-c, raft-c, and tcp-ip-stack-c, merged 2026-12-07
-- [implement-from-scratch/tcp-ip-stack-c#1](https://github.com/implement-from-scratch/tcp-ip-stack-c/pull/1): Add ustack, a user-space TCP/IP stack, merged 2026-12-07
-- [implement-from-scratch/raft-c#1](https://github.com/implement-from-scratch/raft-c/pull/1): Add raftd, Raft consensus, merged 2026-12-07
 <!-- RECENT-OWN-MERGES:END -->
 
 </details>
@@ -103,11 +103,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Recently closed</b></summary>
 
 <!-- CLOSED-ISSUES:START -->
+- [nanomq/NanoNNG#1738](https://github.com/nanomq/NanoNNG/issues/1738): NNG\_ENABLE\_SCRAM=ON does not link, and SCRAM server side rejects every valid client proof, resolved 2026-12-07
 - [AmadeusITGroup/ai-primitives-hub#727](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/727): \[Bug\]: CLI 0.2.1 uninstall leaves prompts, instructions and agents from collection…, resolved 2026-12-06
 - [youki-dev/youki#3971](https://github.com/youki-dev/youki/issues/3971): tests/runc: 12 skipped tests in runc\_test\_pattern now pass, resolved 2026-12-06
 - [AmadeusITGroup/ai-primitives-hub#747](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/747): Add a LICENSE file at the repository root, resolved 2026-12-04
 - [perses/perses#4783](https://github.com/perses/perses/issues/4783): Datasource with a null or missing proxy spec returns HTTP 500, resolved 2026-12-04
-- [winsw/winsw#1535](https://github.com/winsw/winsw/issues/1535): v2 - .NET 8 Debug executables stop right after the service starts the wrapped executable, resolved 2026-12-01
 <!-- CLOSED-ISSUES:END -->
 
 </details>
