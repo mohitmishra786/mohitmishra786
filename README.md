@@ -41,8 +41,8 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <!-- FEATURED-CONTRIBUTIONS:START -->
 | Repository | What I worked on | Merged PRs | Stars |
 |---|---|---:|---:|
-| [flutter/flutter](https://github.com/flutter/flutter) | \[flutter\_tools\] Find Chromium on Linux when google-chrome is not on the PATH | [1](https://github.com/flutter/flutter/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 181.6k |
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 137.9k |
+| [flutter/flutter](https://github.com/flutter/flutter) | \[flutter\_tools\] Find Chromium on Linux when google-chrome is not on the PATH | [1](https://github.com/flutter/flutter/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 181.7k |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 138k |
 | [llvm/llvm-project](https://github.com/llvm/llvm-project) | \[clang\] Convert to a C23 enum with bool underlying type like bool | [1](https://github.com/llvm/llvm-project/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 41.7k |
 | [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) | Set page title on the build's Recorded Fingerprints page | [1](https://github.com/jenkinsci/jenkins/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 26.9k |
 | [systemd/systemd](https://github.com/systemd/systemd) | man: document all LoadState values | [3](https://github.com/systemd/systemd/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 17.1k |
@@ -67,11 +67,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Open PRs</b></summary>
 
 <!-- OPEN-PRS:START -->
+- [bootc-dev/bootc#2738](https://github.com/bootc-dev/bootc/pull/2738): composefs: Apply install config kargs and karg deletes on install, opened 2026-12-07
 - [openai/mcpfs#32](https://github.com/openai/mcpfs/pull/32): Resolve bash for local mounts when /bin/bash is missing, opened 2026-12-06
 - [openai/mcpfs#31](https://github.com/openai/mcpfs/pull/31): Add a per-server --request-timeout mount option, opened 2026-12-06
 - [openai/mcpfs#28](https://github.com/openai/mcpfs/pull/28): Run the QEMU demos with the max CPU model and 1 GiB, opened 2026-12-06
 - [protocolbuffers/protobuf#31915](https://github.com/protocolbuffers/protobuf/pull/31915): Add \_\_debugInfo\(\) to Message and RepeatedField in the PHP extension, opened 2026-12-05
-- [kubernetes-sigs/cli-utils#688](https://github.com/kubernetes-sigs/cli-utils/pull/688): Return an error when status times out, opened 2026-12-05
 <!-- OPEN-PRS:END -->
 
 </details>
@@ -80,11 +80,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Recently merged into my own repos</b></summary>
 
 <!-- RECENT-OWN-MERGES:START -->
-- [implement-from-scratch/btree-store-c#1](https://github.com/implement-from-scratch/btree-store-c/pull/1): Add the B+tree storage engine guide, merged 2026-12-06
-- [implement-from-scratch/bytecode-vm-c#4](https://github.com/implement-from-scratch/bytecode-vm-c/pull/4): Add a mark-and-sweep garbage collector, merged 2026-12-06
-- [implement-from-scratch/memory-allocator-c#5](https://github.com/implement-from-scratch/memory-allocator-c/pull/5): Rewrite the guide to quote the allocator it describes, merged 2026-12-06
-- [implement-from-scratch/website#17](https://github.com/implement-from-scratch/website/pull/17): Add full-text search, edit links, a sitemap, and social images, merged 2026-12-06
-- [implement-from-scratch/tcp-server-rust#3](https://github.com/implement-from-scratch/tcp-server-rust/pull/3): Check that code quoted in docs/ matches the source, merged 2026-12-06
+- [implement-from-scratch/website#19](https://github.com/implement-from-scratch/website/pull/19): List container-runtime-c, merged 2026-12-07
+- [implement-from-scratch/container-runtime-c#1](https://github.com/implement-from-scratch/container-runtime-c/pull/1): Add mc, a minimal container runtime, and its guide, merged 2026-12-07
+- [implement-from-scratch/website#18](https://github.com/implement-from-scratch/website/pull/18): Add the dns-resolver-c, btree-store-c, and debugger-c guides, merged 2026-12-07
+- [implement-from-scratch/dns-resolver-c#1](https://github.com/implement-from-scratch/dns-resolver-c/pull/1): Add the DNS resolver guide, merged 2026-12-07
+- [implement-from-scratch/debugger-c#1](https://github.com/implement-from-scratch/debugger-c/pull/1): Add the debugger guide, merged 2026-12-07
 <!-- RECENT-OWN-MERGES:END -->
 
 </details>
