@@ -67,11 +67,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Open PRs</b></summary>
 
 <!-- OPEN-PRS:START -->
+- [AmadeusITGroup/ai-primitives-hub#755](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/755): fix\(cli\): point to --force when required profile bundles fail on unrecorded files, opened 2026-12-07
 - [bootc-dev/bootc#2738](https://github.com/bootc-dev/bootc/pull/2738): composefs: Apply install config kargs and karg deletes on install, opened 2026-12-07
 - [openai/mcpfs#32](https://github.com/openai/mcpfs/pull/32): Resolve bash for local mounts when /bin/bash is missing, opened 2026-12-06
 - [openai/mcpfs#31](https://github.com/openai/mcpfs/pull/31): Add a per-server --request-timeout mount option, opened 2026-12-06
 - [openai/mcpfs#28](https://github.com/openai/mcpfs/pull/28): Run the QEMU demos with the max CPU model and 1 GiB, opened 2026-12-06
-- [protocolbuffers/protobuf#31915](https://github.com/protocolbuffers/protobuf/pull/31915): Add \_\_debugInfo\(\) to Message and RepeatedField in the PHP extension, opened 2026-12-05
 <!-- OPEN-PRS:END -->
 
 </details>
@@ -80,11 +80,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Recently merged into my own repos</b></summary>
 
 <!-- RECENT-OWN-MERGES:START -->
-- [implement-from-scratch/website#19](https://github.com/implement-from-scratch/website/pull/19): List container-runtime-c, merged 2026-12-07
-- [implement-from-scratch/container-runtime-c#1](https://github.com/implement-from-scratch/container-runtime-c/pull/1): Add mc, a minimal container runtime, and its guide, merged 2026-12-07
-- [implement-from-scratch/website#18](https://github.com/implement-from-scratch/website/pull/18): Add the dns-resolver-c, btree-store-c, and debugger-c guides, merged 2026-12-07
-- [implement-from-scratch/dns-resolver-c#1](https://github.com/implement-from-scratch/dns-resolver-c/pull/1): Add the DNS resolver guide, merged 2026-12-07
-- [implement-from-scratch/debugger-c#1](https://github.com/implement-from-scratch/debugger-c/pull/1): Add the debugger guide, merged 2026-12-07
+- [implement-from-scratch/ls-c#8](https://github.com/implement-from-scratch/ls-c/pull/8): Remove two quotations whose source cannot be confirmed, merged 2026-12-07
+- [implement-from-scratch/website#23](https://github.com/implement-from-scratch/website/pull/23): Fit a roadmap of six steps on the page, merged 2026-12-07
+- [implement-from-scratch/website#22](https://github.com/implement-from-scratch/website/pull/22): List filesystem-c, raft-c, and tcp-ip-stack-c, merged 2026-12-07
+- [implement-from-scratch/tcp-ip-stack-c#1](https://github.com/implement-from-scratch/tcp-ip-stack-c/pull/1): Add ustack, a user-space TCP/IP stack, merged 2026-12-07
+- [implement-from-scratch/raft-c#1](https://github.com/implement-from-scratch/raft-c/pull/1): Add raftd, Raft consensus, merged 2026-12-07
 <!-- RECENT-OWN-MERGES:END -->
 
 </details>
@@ -92,11 +92,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Issues I've reported
 
 <!-- OPEN-ISSUES:START -->
+- [AmadeusITGroup/ai-primitives-hub#756](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/756): \[Bug\]: install: BUNDLE.DESTINATION\_CONFLICT hint points to doctor instead of --force or…, opened 2026-12-07
+- [AmadeusITGroup/ai-primitives-hub#754](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/754): \[Bug\]: profile activate hint points to sources and required: false when the cause is…, opened 2026-12-07
 - [openai/mcpfs#30](https://github.com/openai/mcpfs/issues/30): Mounted tools fail on NixOS because scripts use \#\!/bin/bash, opened 2026-12-06
 - [openai/mcpfs#29](https://github.com/openai/mcpfs/issues/29): Tool calls and resource reads cannot take longer than five seconds, opened 2026-12-06
 - [openai/mcpfs#27](https://github.com/openai/mcpfs/issues/27): QEMU demos fail on Ubuntu 26.04 hosts, opened 2026-12-06
-- [youki-dev/youki#3972](https://github.com/youki-dev/youki/issues/3972): \[Bug\]: youki kill KILL leaves exec'd processes running when the container has no…, opened 2026-12-05
-- [nanomq/NanoNNG#1738](https://github.com/nanomq/NanoNNG/issues/1738): NNG\_ENABLE\_SCRAM=ON does not link, and SCRAM server side rejects every valid client proof, opened 2026-12-04
 <!-- OPEN-ISSUES:END -->
 
 <details>
