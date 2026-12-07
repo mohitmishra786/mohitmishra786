@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06",
+  "generated_at": "2026-12-07",
   "total_repositories": 58,
   "total_code_lines": 382942,
   "total_files": 3354,
@@ -193,9 +193,9 @@
     }
   ],
   "contributions": {
-    "prs": 170,
-    "added": 35064,
-    "removed": 3108,
+    "prs": 171,
+    "added": 35076,
+    "removed": 3120,
     "languages": [
       {
         "name": "Python",
@@ -209,8 +209,8 @@
       },
       {
         "name": "Other",
-        "added": 3428,
-        "removed": 130
+        "added": 3440,
+        "removed": 142
       },
       {
         "name": "Dart",
@@ -423,6 +423,11 @@
         "name": "jenkinsci/jenkins",
         "added": 12,
         "removed": 1
+      },
+      {
+        "name": "youki-dev/youki",
+        "added": 12,
+        "removed": 12
       },
       {
         "name": "perses/plugins",
