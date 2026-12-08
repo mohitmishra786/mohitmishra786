@@ -48,7 +48,7 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 | [systemd/systemd](https://github.com/systemd/systemd) | man: document all LoadState values | [3](https://github.com/systemd/systemd/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 17.1k |
 | [sched-ext/scx](https://github.com/sched-ext/scx) | scx\_mlfq fix for RT drain on not-yet-created DSQs; README kernel-config note | [5](https://github.com/sched-ext/scx/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 2.3k |
 | [edgcpp/compiler](https://github.com/edgcpp/compiler) | C++ front-end fixes: auto deduction from void, 128-bit integer limits, \<meta\>/reflection | [10](https://github.com/edgcpp/compiler/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 1.1k |
-| [sched-ext/scx-loader](https://github.com/sched-ext/scx-loader) | Removed leftover scxtui references from README and scxctl | [1](https://github.com/sched-ext/scx-loader/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 54 |
+| [sched-ext/scx-loader](https://github.com/sched-ext/scx-loader) | Removed leftover scxtui references from README and scxctl | [1](https://github.com/sched-ext/scx-loader/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 55 |
 <!-- FEATURED-CONTRIBUTIONS:END -->
 
 <sub>Merged PRs into public repositories I don't own, refreshed every 6 hours by <a href=".github/workflows/recent-activity.yml">recent-activity.yml</a> (data: <a href="contributions.json">contributions.json</a>).</sub>
@@ -92,11 +92,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Issues I've reported
 
 <!-- OPEN-ISSUES:START -->
+- [AmadeusITGroup/ai-primitives-hub#758](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/758): \[Feature\]: install --force: override every destination conflict and move ownership to…, opened 2026-12-08
 - [AmadeusITGroup/ai-primitives-hub#756](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/756): \[Bug\]: install: BUNDLE.DESTINATION\_CONFLICT hint points to doctor instead of --force or…, opened 2026-12-07
 - [AmadeusITGroup/ai-primitives-hub#754](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/754): \[Bug\]: profile activate hint points to sources and required: false when the cause is…, opened 2026-12-07
 - [openai/mcpfs#30](https://github.com/openai/mcpfs/issues/30): Mounted tools fail on NixOS because scripts use \#\!/bin/bash, opened 2026-12-06
 - [openai/mcpfs#29](https://github.com/openai/mcpfs/issues/29): Tool calls and resource reads cannot take longer than five seconds, opened 2026-12-06
-- [openai/mcpfs#27](https://github.com/openai/mcpfs/issues/27): QEMU demos fail on Ubuntu 26.04 hosts, opened 2026-12-06
 <!-- OPEN-ISSUES:END -->
 
 <details>
