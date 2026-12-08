@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07",
+  "generated_at": "2026-12-08",
   "total_repositories": 58,
   "total_code_lines": 382942,
   "total_files": 3354,
@@ -193,9 +193,9 @@
     }
   ],
   "contributions": {
-    "prs": 171,
-    "added": 35076,
-    "removed": 3120,
+    "prs": 173,
+    "added": 35300,
+    "removed": 3132,
     "languages": [
       {
         "name": "Python",
@@ -228,14 +228,14 @@
         "removed": 15
       },
       {
+        "name": "C",
+        "added": 992,
+        "removed": 152
+      },
+      {
         "name": "C++",
         "added": 850,
         "removed": 59
-      },
-      {
-        "name": "C",
-        "added": 770,
-        "removed": 141
       },
       {
         "name": "Go",
@@ -301,6 +301,11 @@
         "name": "TOML",
         "added": 7,
         "removed": 0
+      },
+      {
+        "name": "CMake",
+        "added": 2,
+        "removed": 1
       }
     ],
     "repos": [
@@ -348,6 +353,11 @@
         "name": "Seafoam-Labs/Shelly-ALPM",
         "added": 355,
         "removed": 22
+      },
+      {
+        "name": "nanomq/NanoNNG",
+        "added": 224,
+        "removed": 12
       },
       {
         "name": "OmdenaAI/omdena-colombia-career-recommender-system",

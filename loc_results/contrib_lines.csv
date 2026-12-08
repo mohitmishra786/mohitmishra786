@@ -230,6 +230,9 @@ microsoft/mimalloc,1514,2026-11-21,C/C++ Header,4,4
 microsoft/mimalloc,1516,2026-11-22,C,6,0
 microsoft/mimalloc,1516,2026-11-22,YAML,34,0
 microsoft/nvx,1888,2026-11-21,Python,25,3
+nanomq/NanoNNG,1737,2026-12-07,C,165,6
+nanomq/NanoNNG,1739,2026-12-07,C,57,5
+nanomq/NanoNNG,1739,2026-12-07,CMake,2,1
 perses/perses,4784,2026-12-04,Go,99,15
 perses/plugins,952,2026-11-20,Other,2,2
 perses/plugins,954,2026-11-26,Other,9,2
