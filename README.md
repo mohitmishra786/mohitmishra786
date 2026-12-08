@@ -56,11 +56,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Recently merged PRs
 
 <!-- RECENT-PRS:START -->
+- [AmadeusITGroup/ai-primitives-hub#731](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/731): docs: explain how to remove files left by CLI 0.2.1 uninstall, merged 2026-12-08
 - [nanomq/NanoNNG#1739](https://github.com/nanomq/NanoNNG/pull/1739): \* FIX \[scram\] make NNG\_ENABLE\_SCRAM build and fix client proof check, merged 2026-12-07
 - [nanomq/NanoNNG#1737](https://github.com/nanomq/NanoNNG/pull/1737): \* FIX \[mqtt\] accept an MQTT 5 CONNACK without properties, merged 2026-12-07
 - [youki-dev/youki#3964](https://github.com/youki-dev/youki/pull/3964): test: re-enable 12 runc compatibility tests that now pass, merged 2026-12-06
 - [bootc-dev/bootc#2728](https://github.com/bootc-dev/bootc/pull/2728): store: Create ostree/bootc if missing before touching it, merged 2026-12-05
-- [AmadeusITGroup/ai-primitives-hub#748](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/748): chore: add LICENSE at the repository root, merged 2026-12-04
 <!-- RECENT-PRS:END -->
 
 <details>
@@ -80,11 +80,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Recently merged into my own repos</b></summary>
 
 <!-- RECENT-OWN-MERGES:START -->
+- [implement-from-scratch/website#26](https://github.com/implement-from-scratch/website/pull/26): Link to Buy Me a Coffee from the header and footer, merged 2026-12-08
+- [implement-from-scratch/website#25](https://github.com/implement-from-scratch/website/pull/25): Link each chapter to graded exercises on the same topic, and state the MIT license, merged 2026-12-08
 - [implement-from-scratch/website#24](https://github.com/implement-from-scratch/website/pull/24): List the http-server and kv-store Rust ports, merged 2026-12-07
 - [implement-from-scratch/kv-store-rust#1](https://github.com/implement-from-scratch/kv-store-rust/pull/1): Port kv-store-c to Rust, merged 2026-12-07
 - [implement-from-scratch/http-server-rust#1](https://github.com/implement-from-scratch/http-server-rust/pull/1): Port http-server-c to Rust, merged 2026-12-07
-- [implement-from-scratch/ls-c#8](https://github.com/implement-from-scratch/ls-c/pull/8): Remove two quotations whose source cannot be confirmed, merged 2026-12-07
-- [implement-from-scratch/website#23](https://github.com/implement-from-scratch/website/pull/23): Fit a roadmap of six steps on the page, merged 2026-12-07
 <!-- RECENT-OWN-MERGES:END -->
 
 </details>
