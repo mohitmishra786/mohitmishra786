@@ -80,11 +80,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Recently merged into my own repos</b></summary>
 
 <!-- RECENT-OWN-MERGES:START -->
+- [mohitmishra786/yt-setup#6](https://github.com/mohitmishra786/yt-setup/pull/6): fix\(upload-video\): allow past dates on uploaded items; caption names for parts 13-14, merged 2026-12-09
 - [implement-from-scratch/website#29](https://github.com/implement-from-scratch/website/pull/29): Add a site icon, and serve it at the paths browsers ask for, merged 2026-12-08
 - [implement-from-scratch/website#27](https://github.com/implement-from-scratch/website/pull/27): Pitch the two practice sites under the home page hero, merged 2026-12-08
 - [implement-from-scratch/website#26](https://github.com/implement-from-scratch/website/pull/26): Link to Buy Me a Coffee from the header and footer, merged 2026-12-08
 - [implement-from-scratch/website#25](https://github.com/implement-from-scratch/website/pull/25): Link each chapter to graded exercises on the same topic, and state the MIT license, merged 2026-12-08
-- [implement-from-scratch/website#24](https://github.com/implement-from-scratch/website/pull/24): List the http-server and kv-store Rust ports, merged 2026-12-07
 <!-- RECENT-OWN-MERGES:END -->
 
 </details>
@@ -92,11 +92,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Issues I've reported
 
 <!-- OPEN-ISSUES:START -->
+- [AmadeusITGroup/ai-primitives-hub#761](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/761): Resolve a destination conflict by merging instead of replacing, opened 2026-12-09
+- [AmadeusITGroup/ai-primitives-hub#760](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/760): Report files that two bundles in one profile both write, when validating a hub, opened 2026-12-09
 - [openai/mcpfs#30](https://github.com/openai/mcpfs/issues/30): Mounted tools fail on NixOS because scripts use \#\!/bin/bash, opened 2026-12-06
 - [openai/mcpfs#29](https://github.com/openai/mcpfs/issues/29): Tool calls and resource reads cannot take longer than five seconds, opened 2026-12-06
 - [openai/mcpfs#27](https://github.com/openai/mcpfs/issues/27): QEMU demos fail on Ubuntu 26.04 hosts, opened 2026-12-06
-- [youki-dev/youki#3972](https://github.com/youki-dev/youki/issues/3972): \[Bug\]: youki kill KILL leaves exec'd processes running when the container has no…, opened 2026-12-05
-- [youki-dev/youki#3965](https://github.com/youki-dev/youki/issues/3965): \[Bug\]: youki exec ignores the container's process settings \(user, cwd, umask, rlimits…, opened 2026-12-04
 <!-- OPEN-ISSUES:END -->
 
 <details>
