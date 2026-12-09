@@ -42,8 +42,8 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 | Repository | What I worked on | Merged PRs | Stars |
 |---|---|---:|---:|
 | [flutter/flutter](https://github.com/flutter/flutter) | \[flutter\_tools\] Find Chromium on Linux when google-chrome is not on the PATH | [1](https://github.com/flutter/flutter/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 181.7k |
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 138.3k |
-| [llvm/llvm-project](https://github.com/llvm/llvm-project) | \[clang\] Convert to a C23 enum with bool underlying type like bool | [1](https://github.com/llvm/llvm-project/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 41.7k |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 138.4k |
+| [llvm/llvm-project](https://github.com/llvm/llvm-project) | \[clang\] Convert to a C23 enum with bool underlying type like bool | [1](https://github.com/llvm/llvm-project/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 41.8k |
 | [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) | Set page title on the build's Recorded Fingerprints page | [1](https://github.com/jenkinsci/jenkins/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 26.9k |
 | [systemd/systemd](https://github.com/systemd/systemd) | man: document all LoadState values | [3](https://github.com/systemd/systemd/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 17.1k |
 | [sched-ext/scx](https://github.com/sched-ext/scx) | scx\_mlfq fix for RT drain on not-yet-created DSQs; README kernel-config note | [5](https://github.com/sched-ext/scx/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 2.3k |
@@ -56,11 +56,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Recently merged PRs
 
 <!-- RECENT-PRS:START -->
+- [AmadeusITGroup/ai-primitives-hub#759](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/759): feat\(cli\): let --force override every destination conflict and take over another…, merged 2026-12-09
 - [AmadeusITGroup/ai-primitives-hub#733](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/733): fix\(infra\): build awesome-copilot bundles with the adapter's manifest in the CLI, merged 2026-12-08
 - [AmadeusITGroup/ai-primitives-hub#731](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/731): docs: explain how to remove files left by CLI 0.2.1 uninstall, merged 2026-12-08
 - [nanomq/NanoNNG#1739](https://github.com/nanomq/NanoNNG/pull/1739): \* FIX \[scram\] make NNG\_ENABLE\_SCRAM build and fix client proof check, merged 2026-12-07
 - [nanomq/NanoNNG#1737](https://github.com/nanomq/NanoNNG/pull/1737): \* FIX \[mqtt\] accept an MQTT 5 CONNACK without properties, merged 2026-12-07
-- [youki-dev/youki#3964](https://github.com/youki-dev/youki/pull/3964): test: re-enable 12 runc compatibility tests that now pass, merged 2026-12-06
 <!-- RECENT-PRS:END -->
 
 <details>
@@ -68,10 +68,10 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 
 <!-- OPEN-PRS:START -->
 - [AmadeusITGroup/ai-primitives-hub#757](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/757): fix\(cli\): install profile bundles from local-awesome-copilot sources, opened 2026-12-08
-- [AmadeusITGroup/ai-primitives-hub#755](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/755): fix\(cli\): point to --force when required profile bundles fail on unrecorded files, opened 2026-12-07
 - [bootc-dev/bootc#2738](https://github.com/bootc-dev/bootc/pull/2738): composefs: Apply install config kargs and karg deletes on install, opened 2026-12-07
 - [openai/mcpfs#32](https://github.com/openai/mcpfs/pull/32): Resolve bash for local mounts when /bin/bash is missing, opened 2026-12-06
 - [openai/mcpfs#31](https://github.com/openai/mcpfs/pull/31): Add a per-server --request-timeout mount option, opened 2026-12-06
+- [openai/mcpfs#28](https://github.com/openai/mcpfs/pull/28): Run the QEMU demos with the max CPU model and 1 GiB, opened 2026-12-06
 <!-- OPEN-PRS:END -->
 
 </details>
@@ -92,22 +92,22 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Issues I've reported
 
 <!-- OPEN-ISSUES:START -->
-- [AmadeusITGroup/ai-primitives-hub#758](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/758): \[Feature\]: install --force: override every destination conflict and move ownership to…, opened 2026-12-08
-- [AmadeusITGroup/ai-primitives-hub#756](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/756): \[Bug\]: install: BUNDLE.DESTINATION\_CONFLICT hint points to doctor instead of --force or…, opened 2026-12-07
-- [AmadeusITGroup/ai-primitives-hub#754](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/754): \[Bug\]: profile activate hint points to sources and required: false when the cause is…, opened 2026-12-07
 - [openai/mcpfs#30](https://github.com/openai/mcpfs/issues/30): Mounted tools fail on NixOS because scripts use \#\!/bin/bash, opened 2026-12-06
 - [openai/mcpfs#29](https://github.com/openai/mcpfs/issues/29): Tool calls and resource reads cannot take longer than five seconds, opened 2026-12-06
+- [openai/mcpfs#27](https://github.com/openai/mcpfs/issues/27): QEMU demos fail on Ubuntu 26.04 hosts, opened 2026-12-06
+- [youki-dev/youki#3972](https://github.com/youki-dev/youki/issues/3972): \[Bug\]: youki kill KILL leaves exec'd processes running when the container has no…, opened 2026-12-05
+- [youki-dev/youki#3965](https://github.com/youki-dev/youki/issues/3965): \[Bug\]: youki exec ignores the container's process settings \(user, cwd, umask, rlimits…, opened 2026-12-04
 <!-- OPEN-ISSUES:END -->
 
 <details>
 <summary><b>Recently closed</b></summary>
 
 <!-- CLOSED-ISSUES:START -->
+- [AmadeusITGroup/ai-primitives-hub#758](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/758): \[Feature\]: install --force: override every destination conflict and move ownership to…, resolved 2026-12-09
+- [AmadeusITGroup/ai-primitives-hub#754](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/754): \[Bug\]: profile activate hint points to sources and required: false when the cause is…, resolved 2026-12-09
+- [AmadeusITGroup/ai-primitives-hub#756](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/756): \[Bug\]: install: BUNDLE.DESTINATION\_CONFLICT hint points to doctor instead of --force or…, resolved 2026-12-09
 - [AmadeusITGroup/ai-primitives-hub#729](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/729): \[Bug\]: CLI install from an \`awesome-copilot\` source writes no files and reports success, resolved 2026-12-08
 - [nanomq/NanoNNG#1738](https://github.com/nanomq/NanoNNG/issues/1738): NNG\_ENABLE\_SCRAM=ON does not link, and SCRAM server side rejects every valid client proof, resolved 2026-12-07
-- [AmadeusITGroup/ai-primitives-hub#727](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/727): \[Bug\]: CLI 0.2.1 uninstall leaves prompts, instructions and agents from collection…, resolved 2026-12-06
-- [youki-dev/youki#3971](https://github.com/youki-dev/youki/issues/3971): tests/runc: 12 skipped tests in runc\_test\_pattern now pass, resolved 2026-12-06
-- [AmadeusITGroup/ai-primitives-hub#747](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/747): Add a LICENSE file at the repository root, resolved 2026-12-04
 <!-- CLOSED-ISSUES:END -->
 
 </details>
