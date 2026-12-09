@@ -1,4 +1,4 @@
-_As of 2026-12-08. Counts own public, non-fork, non-archived repositories (cloc, excluding data/docs formats and vendored/build directories)._
+_As of 2026-12-09. Counts own public, non-fork, non-archived repositories (cloc, excluding data/docs formats and vendored/build directories)._
 
 | Metric | Count |
 |--------|------:|
@@ -55,15 +55,15 @@ _As of 2026-12-08. Counts own public, non-fork, non-archived repositories (cloc,
 | [mohitmishra786/never](https://github.com/mohitmishra786/never) | 6,610 |
 | [mohitmishra786/CodeDocGen](https://github.com/mohitmishra786/CodeDocGen) | 6,036 |
 
-**Lines changed in my 173 merged PRs to other people's public repos**: +35,300 / -3,132 _(from the PR file diffs; data, docs, lockfiles and notebooks excluded)_
+**Lines changed in my 174 merged PRs to other people's public repos**: +35,854 / -3,287 _(from the PR file diffs; data, docs, lockfiles and notebooks excluded)_
 
 | Language | Added | Removed |
 |----------|------:|--------:|
 | Python | 15,390 | 599 |
 | Rust | 6,645 | 552 |
 | Other | 3,440 | 142 |
+| TypeScript | 2,720 | 316 |
 | Dart | 2,525 | 1,022 |
-| TypeScript | 2,166 | 161 |
 | YAML | 1,351 | 15 |
 | C | 992 | 152 |
 | C++ | 850 | 59 |

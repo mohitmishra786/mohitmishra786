@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08",
+  "generated_at": "2026-12-09",
   "total_repositories": 58,
   "total_code_lines": 382942,
   "total_files": 3354,
@@ -193,9 +193,9 @@
     }
   ],
   "contributions": {
-    "prs": 173,
-    "added": 35300,
-    "removed": 3132,
+    "prs": 174,
+    "added": 35854,
+    "removed": 3287,
     "languages": [
       {
         "name": "Python",
@@ -213,14 +213,14 @@
         "removed": 142
       },
       {
+        "name": "TypeScript",
+        "added": 2720,
+        "removed": 316
+      },
+      {
         "name": "Dart",
         "added": 2525,
         "removed": 1022
-      },
-      {
-        "name": "TypeScript",
-        "added": 2166,
-        "removed": 161
       },
       {
         "name": "YAML",
@@ -326,8 +326,8 @@
       },
       {
         "name": "AmadeusITGroup/ai-primitives-hub",
-        "added": 2356,
-        "removed": 161
+        "added": 2910,
+        "removed": 316
       },
       {
         "name": "gutsOfDarkness/crave-delivery",
