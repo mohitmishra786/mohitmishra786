@@ -41,7 +41,7 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <!-- FEATURED-CONTRIBUTIONS:START -->
 | Repository | What I worked on | Merged PRs | Stars |
 |---|---|---:|---:|
-| [flutter/flutter](https://github.com/flutter/flutter) | \[flutter\_tools\] Find Chromium on Linux when google-chrome is not on the PATH | [1](https://github.com/flutter/flutter/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 181.7k |
+| [flutter/flutter](https://github.com/flutter/flutter) | \[flutter\_tools\] Find Chromium on Linux when google-chrome is not on the PATH | [1](https://github.com/flutter/flutter/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 181.6k |
 | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 138.4k |
 | [llvm/llvm-project](https://github.com/llvm/llvm-project) | \[clang\] Convert to a C23 enum with bool underlying type like bool | [1](https://github.com/llvm/llvm-project/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 41.8k |
 | [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) | Set page title on the build's Recorded Fingerprints page | [1](https://github.com/jenkinsci/jenkins/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 26.9k |
@@ -92,11 +92,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Issues I've reported
 
 <!-- OPEN-ISSUES:START -->
-- [AmadeusITGroup/ai-primitives-hub#761](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/761): Resolve a destination conflict by merging instead of replacing, opened 2026-12-09
-- [AmadeusITGroup/ai-primitives-hub#760](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/760): Report files that two bundles in one profile both write, when validating a hub, opened 2026-12-09
-- [openai/mcpfs#30](https://github.com/openai/mcpfs/issues/30): Mounted tools fail on NixOS because scripts use \#\!/bin/bash, opened 2026-12-06
-- [openai/mcpfs#29](https://github.com/openai/mcpfs/issues/29): Tool calls and resource reads cannot take longer than five seconds, opened 2026-12-06
-- [openai/mcpfs#27](https://github.com/openai/mcpfs/issues/27): QEMU demos fail on Ubuntu 26.04 hosts, opened 2026-12-06
+- [AmadeusITGroup/ai-primitives-hub#769](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/769): status and doctor don't report installed files that are missing or edited, opened 2026-12-09
+- [AmadeusITGroup/ai-primitives-hub#768](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/768): install --dry-run reports success when the install would fail on a destination conflict, opened 2026-12-09
+- [AmadeusITGroup/ai-primitives-hub#767](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/767): uninstall deletes a file another bundle gave up with --force, leaving that bundle…, opened 2026-12-09
+- [AmadeusITGroup/ai-primitives-hub#766](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/766): Use recorded conflict choices to suggest answers \(later\), opened 2026-12-09
+- [AmadeusITGroup/ai-primitives-hub#765](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/765): VS Code extension: let the user choose which file to keep when an install finds a…, opened 2026-12-09
 <!-- OPEN-ISSUES:END -->
 
 <details>
