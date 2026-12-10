@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-09",
+  "generated_at": "2026-12-10",
   "total_repositories": 58,
-  "total_code_lines": 382942,
+  "total_code_lines": 382967,
   "total_files": 3354,
   "languages": [
     {
       "language": "Python",
       "files": 1127,
-      "blank": 32614,
-      "comment": 28774,
-      "code": 125571
+      "blank": 32618,
+      "comment": 28779,
+      "code": 125596
     },
     {
       "language": "TypeScript",
@@ -161,7 +161,7 @@
     },
     {
       "repo": "mohitmishra786/yt-setup",
-      "code": 9642
+      "code": 9667
     },
     {
       "repo": "mohitmishra786/control",
@@ -193,9 +193,9 @@
     }
   ],
   "contributions": {
-    "prs": 174,
-    "added": 35854,
-    "removed": 3287,
+    "prs": 175,
+    "added": 36950,
+    "removed": 3423,
     "languages": [
       {
         "name": "Python",
@@ -208,14 +208,14 @@
         "removed": 552
       },
       {
+        "name": "TypeScript",
+        "added": 3816,
+        "removed": 452
+      },
+      {
         "name": "Other",
         "added": 3440,
         "removed": 142
-      },
-      {
-        "name": "TypeScript",
-        "added": 2720,
-        "removed": 316
       },
       {
         "name": "Dart",
@@ -326,8 +326,8 @@
       },
       {
         "name": "AmadeusITGroup/ai-primitives-hub",
-        "added": 2910,
-        "removed": 316
+        "added": 4006,
+        "removed": 452
       },
       {
         "name": "gutsOfDarkness/crave-delivery",
