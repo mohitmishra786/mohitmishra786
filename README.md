@@ -67,11 +67,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Open PRs</b></summary>
 
 <!-- OPEN-PRS:START -->
+- [awslabs/aidlc-workflows#4354](https://github.com/awslabs/aidlc-workflows/pull/4354): fix\(config\): adding a harness on a fresh clone combines the .gitignore part another…, opened 2026-12-10
 - [AmadeusITGroup/ai-primitives-hub#776](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/776): feat: ask once about files in the way of an install, and remember the answer, opened 2026-12-10
 - [AmadeusITGroup/ai-primitives-hub#775](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/775): fix\(cli\): make install --dry-run and status show what is really on disk, opened 2026-12-10
 - [AmadeusITGroup/ai-primitives-hub#773](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/773): fix\(cli\): install skills and local collections in profile installs, and add…, opened 2026-12-10
 - [bootc-dev/bootc#2738](https://github.com/bootc-dev/bootc/pull/2738): composefs: Apply install config kargs and karg deletes on install, opened 2026-12-07
-- [openai/mcpfs#32](https://github.com/openai/mcpfs/pull/32): Resolve bash for local mounts when /bin/bash is missing, opened 2026-12-06
 <!-- OPEN-PRS:END -->
 
 </details>
