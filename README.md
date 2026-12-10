@@ -42,7 +42,7 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 | Repository | What I worked on | Merged PRs | Stars |
 |---|---|---:|---:|
 | [flutter/flutter](https://github.com/flutter/flutter) | \[flutter\_tools\] Find Chromium on Linux when google-chrome is not on the PATH | [1](https://github.com/flutter/flutter/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 181.6k |
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 138.4k |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 138.5k |
 | [llvm/llvm-project](https://github.com/llvm/llvm-project) | \[clang\] Convert to a C23 enum with bool underlying type like bool | [1](https://github.com/llvm/llvm-project/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 41.8k |
 | [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) | Set page title on the build's Recorded Fingerprints page | [1](https://github.com/jenkinsci/jenkins/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 26.9k |
 | [systemd/systemd](https://github.com/systemd/systemd) | man: document all LoadState values | [3](https://github.com/systemd/systemd/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 17.1k |
@@ -67,11 +67,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Open PRs</b></summary>
 
 <!-- OPEN-PRS:START -->
-- [AmadeusITGroup/ai-primitives-hub#757](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/757): fix\(cli\): install profile bundles from local-awesome-copilot sources, opened 2026-12-08
+- [AmadeusITGroup/ai-primitives-hub#776](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/776): feat: ask once about files in the way of an install, and remember the answer, opened 2026-12-10
+- [AmadeusITGroup/ai-primitives-hub#775](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/775): fix\(cli\): make install --dry-run and status show what is really on disk, opened 2026-12-10
+- [AmadeusITGroup/ai-primitives-hub#773](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/773): fix\(cli\): install skills and local collections in profile installs, and add…, opened 2026-12-10
 - [bootc-dev/bootc#2738](https://github.com/bootc-dev/bootc/pull/2738): composefs: Apply install config kargs and karg deletes on install, opened 2026-12-07
 - [openai/mcpfs#32](https://github.com/openai/mcpfs/pull/32): Resolve bash for local mounts when /bin/bash is missing, opened 2026-12-06
-- [openai/mcpfs#31](https://github.com/openai/mcpfs/pull/31): Add a per-server --request-timeout mount option, opened 2026-12-06
-- [openai/mcpfs#28](https://github.com/openai/mcpfs/pull/28): Run the QEMU demos with the max CPU model and 1 GiB, opened 2026-12-06
 <!-- OPEN-PRS:END -->
 
 </details>
@@ -92,11 +92,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Issues I've reported
 
 <!-- OPEN-ISSUES:START -->
+- [awslabs/aidlc-workflows#4352](https://github.com/awslabs/aidlc-workflows/issues/4352): \[Bug\]: Adding a second harness on a fresh clone fails with "managed block has no…, opened 2026-12-10
+- [AmadeusITGroup/ai-primitives-hub#774](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/774): Repository writer: preflight accepts a kind alias such as kind: skills that write then…, opened 2026-12-10
+- [AmadeusITGroup/ai-primitives-hub#772](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/772): A bundle installed with --skip-unsupported cannot be restored by record replay, opened 2026-12-10
+- [AmadeusITGroup/ai-primitives-hub#771](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/771): CLI records skills at version 0.0.0, so update never sees a changed skill, opened 2026-12-10
 - [AmadeusITGroup/ai-primitives-hub#769](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/769): status and doctor don't report installed files that are missing or edited, opened 2026-12-09
-- [AmadeusITGroup/ai-primitives-hub#768](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/768): install --dry-run reports success when the install would fail on a destination conflict, opened 2026-12-09
-- [AmadeusITGroup/ai-primitives-hub#767](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/767): uninstall deletes a file another bundle gave up with --force, leaving that bundle…, opened 2026-12-09
-- [AmadeusITGroup/ai-primitives-hub#766](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/766): Use recorded conflict choices to suggest answers \(later\), opened 2026-12-09
-- [AmadeusITGroup/ai-primitives-hub#765](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/765): VS Code extension: let the user choose which file to keep when an install finds a…, opened 2026-12-09
 <!-- OPEN-ISSUES:END -->
 
 <details>
