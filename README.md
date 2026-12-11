@@ -92,11 +92,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Issues I've reported
 
 <!-- OPEN-ISSUES:START -->
-- [AmadeusITGroup/ai-primitives-hub#780](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/780): VS Code extension: awesome-copilot collections with two items of the same file name…, opened 2026-12-11
-- [AmadeusITGroup/ai-primitives-hub#779](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/779): VS Code extension \(user scope\): a manifest item that maps to the same file as another…, opened 2026-12-11
-- [AmadeusITGroup/ai-primitives-hub#778](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/778): install reports success when a bundle places no file, opened 2026-12-11
-- [awslabs/aidlc-workflows#4352](https://github.com/awslabs/aidlc-workflows/issues/4352): \[Bug\]: Adding a second harness on a fresh clone fails with "managed block has no…, opened 2026-12-10
-- [AmadeusITGroup/ai-primitives-hub#774](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/774): Repository writer: preflight accepts a kind alias such as kind: skills that write then…, opened 2026-12-10
+- [AmadeusITGroup/ai-primitives-hub#802](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/802): \[Feature\]: Search index: store embedding vectors compactly, opened 2026-12-11
+- [AmadeusITGroup/ai-primitives-hub#801](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/801): \[Feature\]: Search ranking: commit the gold-set benchmark used for \#787, opened 2026-12-11
+- [AmadeusITGroup/ai-primitives-hub#800](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/800): \[Bug\]: \`index eval\` and \`index bench\` only measure keyword ranking, opened 2026-12-11
+- [AmadeusITGroup/ai-primitives-hub#799](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/799): \[Bug\]: Search: cosine similarity loop is about 8 times slower than needed, opened 2026-12-11
+- [AmadeusITGroup/ai-primitives-hub#798](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/798): \[Bug\]: Search: every query serializes the whole index, vectors included, opened 2026-12-11
 <!-- OPEN-ISSUES:END -->
 
 <details>
