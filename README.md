@@ -56,11 +56,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Recently merged PRs
 
 <!-- RECENT-PRS:START -->
+- [winsw/winsw#1562](https://github.com/winsw/winsw/pull/1562): v2 - Add the .NET executables to the NuGet package, merged 2026-12-10
 - [AmadeusITGroup/ai-primitives-hub#759](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/759): feat\(cli\): let --force override every destination conflict and take over another…, merged 2026-12-09
 - [AmadeusITGroup/ai-primitives-hub#733](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/733): fix\(infra\): build awesome-copilot bundles with the adapter's manifest in the CLI, merged 2026-12-08
 - [AmadeusITGroup/ai-primitives-hub#731](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/731): docs: explain how to remove files left by CLI 0.2.1 uninstall, merged 2026-12-08
 - [nanomq/NanoNNG#1739](https://github.com/nanomq/NanoNNG/pull/1739): \* FIX \[scram\] make NNG\_ENABLE\_SCRAM build and fix client proof check, merged 2026-12-07
-- [nanomq/NanoNNG#1737](https://github.com/nanomq/NanoNNG/pull/1737): \* FIX \[mqtt\] accept an MQTT 5 CONNACK without properties, merged 2026-12-07
 <!-- RECENT-PRS:END -->
 
 <details>
