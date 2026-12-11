@@ -42,13 +42,13 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 | Repository | What I worked on | Merged PRs | Stars |
 |---|---|---:|---:|
 | [flutter/flutter](https://github.com/flutter/flutter) | \[flutter\_tools\] Find Chromium on Linux when google-chrome is not on the PATH | [1](https://github.com/flutter/flutter/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 181.6k |
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 138.7k |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 138.8k |
 | [llvm/llvm-project](https://github.com/llvm/llvm-project) | \[clang\] Convert to a C23 enum with bool underlying type like bool | [1](https://github.com/llvm/llvm-project/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 41.8k |
 | [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) | Set page title on the build's Recorded Fingerprints page | [1](https://github.com/jenkinsci/jenkins/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 26.9k |
 | [systemd/systemd](https://github.com/systemd/systemd) | man: document all LoadState values | [3](https://github.com/systemd/systemd/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 17.1k |
 | [sched-ext/scx](https://github.com/sched-ext/scx) | scx\_mlfq fix for RT drain on not-yet-created DSQs; README kernel-config note | [5](https://github.com/sched-ext/scx/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 2.3k |
 | [edgcpp/compiler](https://github.com/edgcpp/compiler) | C++ front-end fixes: auto deduction from void, 128-bit integer limits, \<meta\>/reflection | [10](https://github.com/edgcpp/compiler/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 1.1k |
-| [sched-ext/scx-loader](https://github.com/sched-ext/scx-loader) | Removed leftover scxtui references from README and scxctl | [1](https://github.com/sched-ext/scx-loader/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 55 |
+| [sched-ext/scx-loader](https://github.com/sched-ext/scx-loader) | Removed leftover scxtui references from README and scxctl | [1](https://github.com/sched-ext/scx-loader/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 54 |
 <!-- FEATURED-CONTRIBUTIONS:END -->
 
 <sub>Merged PRs into public repositories I don't own, refreshed every 6 hours by <a href=".github/workflows/recent-activity.yml">recent-activity.yml</a> (data: <a href="contributions.json">contributions.json</a>).</sub>
@@ -56,22 +56,22 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Recently merged PRs
 
 <!-- RECENT-PRS:START -->
+- [iamd3vil/blobasaur#83](https://github.com/iamd3vil/blobasaur/pull/83): feat\(protocol\): support SET EXAT and KEEPTTL, merged 2026-12-11
 - [bootc-dev/bootc#2738](https://github.com/bootc-dev/bootc/pull/2738): composefs: Apply install config kargs and karg deletes on install, merged 2026-12-11
 - [winsw/winsw#1562](https://github.com/winsw/winsw/pull/1562): v2 - Add the .NET executables to the NuGet package, merged 2026-12-10
 - [AmadeusITGroup/ai-primitives-hub#759](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/759): feat\(cli\): let --force override every destination conflict and take over another…, merged 2026-12-09
 - [AmadeusITGroup/ai-primitives-hub#733](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/733): fix\(infra\): build awesome-copilot bundles with the adapter's manifest in the CLI, merged 2026-12-08
-- [AmadeusITGroup/ai-primitives-hub#731](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/731): docs: explain how to remove files left by CLI 0.2.1 uninstall, merged 2026-12-08
 <!-- RECENT-PRS:END -->
 
 <details>
 <summary><b>Open PRs</b></summary>
 
 <!-- OPEN-PRS:START -->
+- [AmadeusITGroup/ai-primitives-hub#781](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/781): fix: follow-ups to files in the way: recorded skips, skill versions, clearer collision…, opened 2026-12-11
 - [winsw/winsw#1575](https://github.com/winsw/winsw/pull/1575): v2 - Add requiredPrivileges to limit the privileges of the service, opened 2026-12-11
 - [winsw/winsw#1574](https://github.com/winsw/winsw/pull/1574): v2 - Keep logging when roll-by-size cannot roll or open the log file, opened 2026-12-11
 - [awslabs/aidlc-workflows#4354](https://github.com/awslabs/aidlc-workflows/pull/4354): fix\(config\): adding a harness on a fresh clone combines the .gitignore part another…, opened 2026-12-10
 - [AmadeusITGroup/ai-primitives-hub#776](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/776): feat: ask once about files in the way of an install, and remember the answer, opened 2026-12-10
-- [AmadeusITGroup/ai-primitives-hub#775](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/775): fix\(cli\): make install --dry-run and status show what is really on disk, opened 2026-12-10
 <!-- OPEN-PRS:END -->
 
 </details>
@@ -92,11 +92,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Issues I've reported
 
 <!-- OPEN-ISSUES:START -->
+- [AmadeusITGroup/ai-primitives-hub#780](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/780): VS Code extension: awesome-copilot collections with two items of the same file name…, opened 2026-12-11
+- [AmadeusITGroup/ai-primitives-hub#779](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/779): VS Code extension \(user scope\): a manifest item that maps to the same file as another…, opened 2026-12-11
+- [AmadeusITGroup/ai-primitives-hub#778](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/778): install reports success when a bundle places no file, opened 2026-12-11
 - [awslabs/aidlc-workflows#4352](https://github.com/awslabs/aidlc-workflows/issues/4352): \[Bug\]: Adding a second harness on a fresh clone fails with "managed block has no…, opened 2026-12-10
 - [AmadeusITGroup/ai-primitives-hub#774](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/774): Repository writer: preflight accepts a kind alias such as kind: skills that write then…, opened 2026-12-10
-- [AmadeusITGroup/ai-primitives-hub#772](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/772): A bundle installed with --skip-unsupported cannot be restored by record replay, opened 2026-12-10
-- [AmadeusITGroup/ai-primitives-hub#771](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/771): CLI records skills at version 0.0.0, so update never sees a changed skill, opened 2026-12-10
-- [AmadeusITGroup/ai-primitives-hub#769](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/769): status and doctor don't report installed files that are missing or edited, opened 2026-12-09
 <!-- OPEN-ISSUES:END -->
 
 <details>
