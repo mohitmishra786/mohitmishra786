@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-11T01:03:46Z",
+  "generated_at": "2026-12-11T07:00:11Z",
   "username": "mohitmishra786",
-  "total_merged_prs": 219,
+  "total_merged_prs": 220,
   "total_repos": 31,
   "repos": [
     {
       "repo": "flutter/flutter",
       "url": "https://github.com/flutter/flutter",
-      "stars": 181640,
+      "stars": 181641,
       "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
       "language": "Dart",
       "merged_prs": 1,
@@ -24,7 +24,7 @@
     {
       "repo": "ggml-org/llama.cpp",
       "url": "https://github.com/ggml-org/llama.cpp",
-      "stars": 138642,
+      "stars": 138699,
       "description": "LLM inference in C/C++",
       "language": "C++",
       "merged_prs": 1,
@@ -41,7 +41,7 @@
     {
       "repo": "llvm/llvm-project",
       "url": "https://github.com/llvm/llvm-project",
-      "stars": 41779,
+      "stars": 41782,
       "description": "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.",
       "language": "LLVM",
       "merged_prs": 1,
@@ -58,7 +58,7 @@
     {
       "repo": "jenkinsci/jenkins",
       "url": "https://github.com/jenkinsci/jenkins",
-      "stars": 26869,
+      "stars": 26868,
       "description": "Jenkins automation server",
       "language": "Java",
       "merged_prs": 1,
@@ -75,7 +75,7 @@
     {
       "repo": "systemd/systemd",
       "url": "https://github.com/systemd/systemd",
-      "stars": 17111,
+      "stars": 17112,
       "description": "The systemd System and Service Manager ",
       "language": "C",
       "merged_prs": 3,
@@ -92,7 +92,7 @@
     {
       "repo": "winsw/winsw",
       "url": "https://github.com/winsw/winsw",
-      "stars": 14492,
+      "stars": 14495,
       "description": "A wrapper executable that can run any executable as a Windows service, in a permissive license.",
       "language": "C#",
       "merged_prs": 9,
@@ -109,7 +109,7 @@
     {
       "repo": "microsoft/mimalloc",
       "url": "https://github.com/microsoft/mimalloc",
-      "stars": 13623,
+      "stars": 13624,
       "description": "mimalloc is a compact general purpose allocator with excellent performance.",
       "language": "C",
       "merged_prs": 2,
@@ -143,7 +143,7 @@
     {
       "repo": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "stars": 7222,
+      "stars": 7233,
       "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same.",
       "language": "Rust",
       "merged_prs": 46,
@@ -160,7 +160,7 @@
     {
       "repo": "kirodotdev/KiroCrew",
       "url": "https://github.com/kirodotdev/KiroCrew",
-      "stars": 5305,
+      "stars": 5308,
       "description": "A persistent workspace for development work that self-improves and continues beyond one session.",
       "language": "Python",
       "merged_prs": 1,
@@ -194,18 +194,18 @@
     {
       "repo": "bootc-dev/bootc",
       "url": "https://github.com/bootc-dev/bootc",
-      "stars": 2404,
+      "stars": 2405,
       "description": "Boot and upgrade via container images",
       "language": "Rust",
-      "merged_prs": 1,
+      "merged_prs": 2,
       "merged_prs_url": "https://github.com/bootc-dev/bootc/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786",
-      "summary": "store: Create ostree/bootc if missing before touching it",
+      "summary": "composefs: Apply install config kargs and karg deletes on install",
       "featured": false,
       "latest_pr": {
-        "number": 2728,
-        "title": "store: Create ostree/bootc if missing before touching it",
-        "url": "https://github.com/bootc-dev/bootc/pull/2728",
-        "merged_at": "2026-12-05"
+        "number": 2738,
+        "title": "composefs: Apply install config kargs and karg deletes on install",
+        "url": "https://github.com/bootc-dev/bootc/pull/2738",
+        "merged_at": "2026-12-11"
       }
     },
     {
@@ -262,7 +262,7 @@
     {
       "repo": "sous-labs/songe",
       "url": "https://github.com/sous-labs/songe",
-      "stars": 1308,
+      "stars": 1312,
       "description": "A training engine for your local model, using your idle compute",
       "language": "Python",
       "merged_prs": 24,
@@ -279,7 +279,7 @@
     {
       "repo": "edgcpp/compiler",
       "url": "https://github.com/edgcpp/compiler",
-      "stars": 1064,
+      "stars": 1065,
       "description": "The Open EDG C & C++ Compiler Project",
       "language": "C",
       "merged_prs": 10,
