@@ -67,11 +67,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Open PRs</b></summary>
 
 <!-- OPEN-PRS:START -->
+- [AmadeusITGroup/ai-primitives-hub#806](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/806): feat\(search\): ranking benchmark, faster queries and keyword ranking v2 \(\#787\), opened 2026-12-12
 - [AmadeusITGroup/ai-primitives-hub#781](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/781): fix: follow-ups to files in the way: recorded skips, skill versions, clearer collision…, opened 2026-12-11
 - [winsw/winsw#1575](https://github.com/winsw/winsw/pull/1575): v2 - Add requiredPrivileges to limit the privileges of the service, opened 2026-12-11
 - [winsw/winsw#1574](https://github.com/winsw/winsw/pull/1574): v2 - Keep logging when roll-by-size cannot roll or open the log file, opened 2026-12-11
 - [awslabs/aidlc-workflows#4354](https://github.com/awslabs/aidlc-workflows/pull/4354): fix\(config\): adding a harness on a fresh clone combines the .gitignore part another…, opened 2026-12-10
-- [AmadeusITGroup/ai-primitives-hub#776](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/776): feat: ask once about files in the way of an install, and remember the answer, opened 2026-12-10
 <!-- OPEN-PRS:END -->
 
 </details>
@@ -92,22 +92,22 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Issues I've reported
 
 <!-- OPEN-ISSUES:START -->
+- [AmadeusITGroup/ai-primitives-hub#803](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/803): \[Bug\]: An awesome-copilot-plugin source finds no plugins since awesome-copilot moved to…, opened 2026-12-12
 - [AmadeusITGroup/ai-primitives-hub#802](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/802): \[Feature\]: Search index: store embedding vectors compactly, opened 2026-12-11
 - [AmadeusITGroup/ai-primitives-hub#801](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/801): \[Feature\]: Search ranking: commit the gold-set benchmark used for \#787, opened 2026-12-11
 - [AmadeusITGroup/ai-primitives-hub#800](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/800): \[Bug\]: \`index eval\` and \`index bench\` only measure keyword ranking, opened 2026-12-11
 - [AmadeusITGroup/ai-primitives-hub#799](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/799): \[Bug\]: Search: cosine similarity loop is about 8 times slower than needed, opened 2026-12-11
-- [AmadeusITGroup/ai-primitives-hub#798](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/798): \[Bug\]: Search: every query serializes the whole index, vectors included, opened 2026-12-11
 <!-- OPEN-ISSUES:END -->
 
 <details>
 <summary><b>Recently closed</b></summary>
 
 <!-- CLOSED-ISSUES:START -->
+- [iamd3vil/blobasaur#63](https://github.com/iamd3vil/blobasaur/issues/63): SET: support NX, XX and GET options, resolved 2026-12-12
 - [sched-ext/scx#3999](https://github.com/sched-ext/scx/issues/3999): scx\_rusty: load balancer reads scx\_bpf\_now\(\) timestamps against CLOCK\_MONOTONIC, resolved 2026-12-11
 - [AmadeusITGroup/ai-primitives-hub#758](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/758): \[Feature\]: install --force: override every destination conflict and move ownership to…, resolved 2026-12-09
 - [AmadeusITGroup/ai-primitives-hub#754](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/754): \[Bug\]: profile activate hint points to sources and required: false when the cause is…, resolved 2026-12-09
 - [AmadeusITGroup/ai-primitives-hub#756](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/756): \[Bug\]: install: BUNDLE.DESTINATION\_CONFLICT hint points to doctor instead of --force or…, resolved 2026-12-09
-- [AmadeusITGroup/ai-primitives-hub#729](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/729): \[Bug\]: CLI install from an \`awesome-copilot\` source writes no files and reports success, resolved 2026-12-08
 <!-- CLOSED-ISSUES:END -->
 
 </details>
