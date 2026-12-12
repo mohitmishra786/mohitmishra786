@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11",
+  "generated_at": "2026-12-12",
   "total_repositories": 58,
   "total_code_lines": 382967,
   "total_files": 3354,
@@ -193,9 +193,9 @@
     }
   ],
   "contributions": {
-    "prs": 176,
-    "added": 36956,
-    "removed": 3424,
+    "prs": 178,
+    "added": 37904,
+    "removed": 3601,
     "languages": [
       {
         "name": "Python",
@@ -204,8 +204,8 @@
       },
       {
         "name": "Rust",
-        "added": 6645,
-        "removed": 552
+        "added": 7442,
+        "removed": 699
       },
       {
         "name": "TypeScript",
@@ -214,8 +214,8 @@
       },
       {
         "name": "Other",
-        "added": 3446,
-        "removed": 143
+        "added": 3558,
+        "removed": 173
       },
       {
         "name": "Dart",
@@ -239,7 +239,7 @@
       },
       {
         "name": "Go",
-        "added": 543,
+        "added": 582,
         "removed": 267
       },
       {
@@ -335,14 +335,14 @@
         "removed": 1322
       },
       {
+        "name": "iamd3vil/blobasaur",
+        "added": 1387,
+        "removed": 276
+      },
+      {
         "name": "edgcpp/compiler",
         "added": 1110,
         "removed": 76
-      },
-      {
-        "name": "iamd3vil/blobasaur",
-        "added": 675,
-        "removed": 190
       },
       {
         "name": "OmdenaAI/omdena-texas-homelessness",
@@ -353,6 +353,11 @@
         "name": "Seafoam-Labs/Shelly-ALPM",
         "added": 355,
         "removed": 22
+      },
+      {
+        "name": "bootc-dev/bootc",
+        "added": 286,
+        "removed": 99
       },
       {
         "name": "nanomq/NanoNNG",
@@ -398,11 +403,6 @@
         "name": "microsoft/mimalloc",
         "added": 56,
         "removed": 4
-      },
-      {
-        "name": "bootc-dev/bootc",
-        "added": 50,
-        "removed": 8
       },
       {
         "name": "winsw/winsw",

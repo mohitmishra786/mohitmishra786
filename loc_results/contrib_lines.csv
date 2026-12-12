@@ -154,6 +154,8 @@ Seafoam-Labs/Shelly-ALPM,2227,2026-11-21,Zig,77,1
 Seafoam-Labs/Shelly-ALPM,2245,2026-11-24,Zig,112,1
 bootc-dev/bootc,2728,2026-12-05,Other,12,0
 bootc-dev/bootc,2728,2026-12-05,Rust,38,8
+bootc-dev/bootc,2738,2026-12-11,Other,112,30
+bootc-dev/bootc,2738,2026-12-11,Rust,124,61
 chrinovicmu/netHex,3,2025-03-31,C,89,36
 edgcpp/compiler,206,2026-10-09,C,26,8
 edgcpp/compiler,206,2026-10-09,C++,73,0
@@ -221,6 +223,8 @@ gutsOfDarkness/crave-delivery,21,2026-01-26,Go,0,43
 iamd3vil/blobasaur,52,2026-11-24,Rust,117,0
 iamd3vil/blobasaur,54,2026-11-24,Rust,362,184
 iamd3vil/blobasaur,62,2026-11-25,Rust,196,6
+iamd3vil/blobasaur,83,2026-12-11,Go,39,0
+iamd3vil/blobasaur,83,2026-12-11,Rust,673,86
 jenkinsci/jenkins,27821,2026-11-21,Java,11,0
 jenkinsci/jenkins,27821,2026-11-21,Other,1,1
 kirodotdev/KiroCrew,40711,2026-11-27,Python,19,6
