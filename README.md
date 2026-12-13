@@ -56,11 +56,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Recently merged PRs
 
 <!-- RECENT-PRS:START -->
+- [winsw/winsw#1575](https://github.com/winsw/winsw/pull/1575): v2 - Add requiredPrivileges to limit the privileges of the service, merged 2026-12-12
+- [winsw/winsw#1574](https://github.com/winsw/winsw/pull/1574): v2 - Keep logging when roll-by-size cannot roll or open the log file, merged 2026-12-12
+- [winsw/winsw#1563](https://github.com/winsw/winsw/pull/1563): v2 - Do not write to a disposed log file when roll-by-size-time rolls at autoRollAtTime, merged 2026-12-12
 - [iamd3vil/blobasaur#83](https://github.com/iamd3vil/blobasaur/pull/83): feat\(protocol\): support SET EXAT and KEEPTTL, merged 2026-12-11
 - [bootc-dev/bootc#2738](https://github.com/bootc-dev/bootc/pull/2738): composefs: Apply install config kargs and karg deletes on install, merged 2026-12-11
-- [winsw/winsw#1562](https://github.com/winsw/winsw/pull/1562): v2 - Add the .NET executables to the NuGet package, merged 2026-12-10
-- [AmadeusITGroup/ai-primitives-hub#759](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/759): feat\(cli\): let --force override every destination conflict and take over another…, merged 2026-12-09
-- [AmadeusITGroup/ai-primitives-hub#733](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/733): fix\(infra\): build awesome-copilot bundles with the adapter's manifest in the CLI, merged 2026-12-08
 <!-- RECENT-PRS:END -->
 
 <details>
@@ -69,9 +69,9 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <!-- OPEN-PRS:START -->
 - [AmadeusITGroup/ai-primitives-hub#806](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/806): feat\(search\): ranking benchmark, faster queries and keyword ranking v2 \(\#787\), opened 2026-12-12
 - [AmadeusITGroup/ai-primitives-hub#781](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/781): fix: follow-ups to files in the way: recorded skips, skill versions, clearer collision…, opened 2026-12-11
-- [winsw/winsw#1575](https://github.com/winsw/winsw/pull/1575): v2 - Add requiredPrivileges to limit the privileges of the service, opened 2026-12-11
-- [winsw/winsw#1574](https://github.com/winsw/winsw/pull/1574): v2 - Keep logging when roll-by-size cannot roll or open the log file, opened 2026-12-11
 - [awslabs/aidlc-workflows#4354](https://github.com/awslabs/aidlc-workflows/pull/4354): fix\(config\): adding a harness on a fresh clone combines the .gitignore part another…, opened 2026-12-10
+- [AmadeusITGroup/ai-primitives-hub#776](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/776): feat: ask once about files in the way of an install, and remember the answer, opened 2026-12-10
+- [AmadeusITGroup/ai-primitives-hub#775](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/775): fix\(cli\): make install --dry-run and status show what is really on disk, opened 2026-12-10
 <!-- OPEN-PRS:END -->
 
 </details>
