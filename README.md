@@ -42,7 +42,7 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 | Repository | What I worked on | Merged PRs | Stars |
 |---|---|---:|---:|
 | [flutter/flutter](https://github.com/flutter/flutter) | \[flutter\_tools\] Find Chromium on Linux when google-chrome is not on the PATH | [1](https://github.com/flutter/flutter/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 181.6k |
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 139k |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 139.1k |
 | [llvm/llvm-project](https://github.com/llvm/llvm-project) | \[clang\] Convert to a C23 enum with bool underlying type like bool | [1](https://github.com/llvm/llvm-project/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 41.8k |
 | [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) | Set page title on the build's Recorded Fingerprints page | [1](https://github.com/jenkinsci/jenkins/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 26.8k |
 | [systemd/systemd](https://github.com/systemd/systemd) | man: document all LoadState values | [3](https://github.com/systemd/systemd/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 17.1k |
@@ -67,11 +67,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Open PRs</b></summary>
 
 <!-- OPEN-PRS:START -->
+- [winsw/winsw#1578](https://github.com/winsw/winsw/pull/1578): v2 - Keep the service running when a log file cannot be opened or written, opened 2026-12-13
 - [AmadeusITGroup/ai-primitives-hub#806](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/806): feat\(search\): ranking benchmark, faster queries and keyword ranking v2 \(\#787\), opened 2026-12-12
 - [AmadeusITGroup/ai-primitives-hub#781](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/781): fix: follow-ups to files in the way: recorded skips, skill versions, clearer collision…, opened 2026-12-11
 - [awslabs/aidlc-workflows#4354](https://github.com/awslabs/aidlc-workflows/pull/4354): fix\(config\): adding a harness on a fresh clone combines the .gitignore part another…, opened 2026-12-10
 - [AmadeusITGroup/ai-primitives-hub#776](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/776): feat: ask once about files in the way of an install, and remember the answer, opened 2026-12-10
-- [AmadeusITGroup/ai-primitives-hub#775](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/775): fix\(cli\): make install --dry-run and status show what is really on disk, opened 2026-12-10
 <!-- OPEN-PRS:END -->
 
 </details>
@@ -80,11 +80,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Recently merged into my own repos</b></summary>
 
 <!-- RECENT-OWN-MERGES:START -->
+- [mohitmishra786/neuro-code#293](https://github.com/mohitmishra786/neuro-code/pull/293): Patch dependencies, repair graph updates and enforce full backend checks, merged 2026-12-13
 - [mohitmishra786/portfolio#20](https://github.com/mohitmishra786/portfolio/pull/20): Refresh portfolio design and content, improve both themes, and update dependencies, merged 2026-12-13
 - [mohitmishra786/yt-setup#6](https://github.com/mohitmishra786/yt-setup/pull/6): fix\(upload-video\): allow past dates on uploaded items; caption names for parts 13-14, merged 2026-12-09
 - [implement-from-scratch/website#29](https://github.com/implement-from-scratch/website/pull/29): Add a site icon, and serve it at the paths browsers ask for, merged 2026-12-08
 - [implement-from-scratch/website#27](https://github.com/implement-from-scratch/website/pull/27): Pitch the two practice sites under the home page hero, merged 2026-12-08
-- [implement-from-scratch/website#26](https://github.com/implement-from-scratch/website/pull/26): Link to Buy Me a Coffee from the header and footer, merged 2026-12-08
 <!-- RECENT-OWN-MERGES:END -->
 
 </details>
@@ -92,11 +92,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Issues I've reported
 
 <!-- OPEN-ISSUES:START -->
+- [winsw/winsw#1577](https://github.com/winsw/winsw/issues/1577): Log file errors terminate WinSW and leave the process running, opened 2026-12-13
 - [AmadeusITGroup/ai-primitives-hub#803](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/803): \[Bug\]: An awesome-copilot-plugin source finds no plugins since awesome-copilot moved to…, opened 2026-12-12
 - [AmadeusITGroup/ai-primitives-hub#802](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/802): \[Feature\]: Search index: store embedding vectors compactly, opened 2026-12-11
 - [AmadeusITGroup/ai-primitives-hub#801](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/801): \[Feature\]: Search ranking: commit the gold-set benchmark used for \#787, opened 2026-12-11
 - [AmadeusITGroup/ai-primitives-hub#800](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/800): \[Bug\]: \`index eval\` and \`index bench\` only measure keyword ranking, opened 2026-12-11
-- [AmadeusITGroup/ai-primitives-hub#799](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/799): \[Bug\]: Search: cosine similarity loop is about 8 times slower than needed, opened 2026-12-11
 <!-- OPEN-ISSUES:END -->
 
 <details>
