@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12",
+  "generated_at": "2026-12-13",
   "total_repositories": 58,
   "total_code_lines": 382967,
   "total_files": 3354,
@@ -193,9 +193,9 @@
     }
   ],
   "contributions": {
-    "prs": 178,
-    "added": 37904,
-    "removed": 3601,
+    "prs": 181,
+    "added": 38403,
+    "removed": 3624,
     "languages": [
       {
         "name": "Python",
@@ -208,14 +208,14 @@
         "removed": 699
       },
       {
+        "name": "Other",
+        "added": 4055,
+        "removed": 196
+      },
+      {
         "name": "TypeScript",
         "added": 3816,
         "removed": 452
-      },
-      {
-        "name": "Other",
-        "added": 3558,
-        "removed": 173
       },
       {
         "name": "Dart",
@@ -224,7 +224,7 @@
       },
       {
         "name": "YAML",
-        "added": 1351,
+        "added": 1353,
         "removed": 15
       },
       {
@@ -345,6 +345,11 @@
         "removed": 76
       },
       {
+        "name": "winsw/winsw",
+        "added": 548,
+        "removed": 52
+      },
+      {
         "name": "OmdenaAI/omdena-texas-homelessness",
         "added": 506,
         "removed": 175
@@ -403,11 +408,6 @@
         "name": "microsoft/mimalloc",
         "added": 56,
         "removed": 4
-      },
-      {
-        "name": "winsw/winsw",
-        "added": 49,
-        "removed": 29
       },
       {
         "name": "kptdev/kpt",
