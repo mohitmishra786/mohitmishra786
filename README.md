@@ -80,11 +80,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Recently merged into my own repos</b></summary>
 
 <!-- RECENT-OWN-MERGES:START -->
+- [mohitmishra786/portfolio#20](https://github.com/mohitmishra786/portfolio/pull/20): Refresh portfolio design and content, improve both themes, and update dependencies, merged 2026-12-13
 - [mohitmishra786/yt-setup#6](https://github.com/mohitmishra786/yt-setup/pull/6): fix\(upload-video\): allow past dates on uploaded items; caption names for parts 13-14, merged 2026-12-09
 - [implement-from-scratch/website#29](https://github.com/implement-from-scratch/website/pull/29): Add a site icon, and serve it at the paths browsers ask for, merged 2026-12-08
 - [implement-from-scratch/website#27](https://github.com/implement-from-scratch/website/pull/27): Pitch the two practice sites under the home page hero, merged 2026-12-08
 - [implement-from-scratch/website#26](https://github.com/implement-from-scratch/website/pull/26): Link to Buy Me a Coffee from the header and footer, merged 2026-12-08
-- [implement-from-scratch/website#25](https://github.com/implement-from-scratch/website/pull/25): Link each chapter to graded exercises on the same topic, and state the MIT license, merged 2026-12-08
 <!-- RECENT-OWN-MERGES:END -->
 
 </details>
