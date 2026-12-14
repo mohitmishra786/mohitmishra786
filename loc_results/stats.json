@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-13",
-  "total_repositories": 58,
-  "total_code_lines": 382967,
-  "total_files": 3354,
+  "generated_at": "2026-12-14",
+  "total_repositories": 55,
+  "total_code_lines": 367980,
+  "total_files": 3061,
   "languages": [
     {
       "language": "Python",
-      "files": 1127,
-      "blank": 32618,
-      "comment": 28779,
-      "code": 125596
+      "files": 1006,
+      "blank": 31873,
+      "comment": 28190,
+      "code": 121655
     },
     {
       "language": "TypeScript",
       "files": 838,
-      "blank": 12511,
-      "comment": 7806,
-      "code": 88847
+      "blank": 12492,
+      "comment": 7784,
+      "code": 88706
     },
     {
       "language": "Go",
@@ -27,24 +27,24 @@
     },
     {
       "language": "CSS",
-      "files": 52,
-      "blank": 3621,
-      "comment": 644,
-      "code": 31002
+      "files": 46,
+      "blank": 3597,
+      "comment": 612,
+      "code": 29678
     },
     {
       "language": "C",
-      "files": 237,
-      "blank": 4499,
-      "comment": 1699,
-      "code": 20540
+      "files": 234,
+      "blank": 4487,
+      "comment": 1683,
+      "code": 20466
     },
     {
       "language": "YAML",
       "files": 191,
       "blank": 3046,
-      "comment": 910,
-      "code": 16426
+      "comment": 906,
+      "code": 16395
     },
     {
       "language": "Rust",
@@ -55,17 +55,10 @@
     },
     {
       "language": "JavaScript",
-      "files": 111,
-      "blank": 1417,
-      "comment": 1116,
-      "code": 9564
-    },
-    {
-      "language": "HTML",
-      "files": 84,
-      "blank": 916,
-      "comment": 130,
-      "code": 9270
+      "files": 105,
+      "blank": 1369,
+      "comment": 1101,
+      "code": 9410
     },
     {
       "language": "Swift",
@@ -75,11 +68,11 @@
       "code": 8251
     },
     {
-      "language": "C++",
-      "files": 115,
-      "blank": 923,
-      "comment": 637,
-      "code": 4553
+      "language": "HTML",
+      "files": 76,
+      "blank": 872,
+      "comment": 61,
+      "code": 7618
     },
     {
       "language": "SWIG",
@@ -90,17 +83,10 @@
     },
     {
       "language": "Bourne Shell",
-      "files": 49,
+      "files": 48,
       "blank": 777,
       "comment": 462,
-      "code": 3209
-    },
-    {
-      "language": "Jupyter Notebook",
-      "files": 29,
-      "blank": 0,
-      "comment": 32047,
-      "code": 2921
+      "code": 3206
     },
     {
       "language": "Assembly",
@@ -108,6 +94,20 @@
       "blank": 221,
       "comment": 149,
       "code": 1677
+    },
+    {
+      "language": "SQL",
+      "files": 19,
+      "blank": 357,
+      "comment": 440,
+      "code": 1484
+    },
+    {
+      "language": "SCSS",
+      "files": 10,
+      "blank": 234,
+      "comment": 102,
+      "code": 1093
     }
   ],
   "top_repos": [
@@ -145,7 +145,7 @@
     },
     {
       "repo": "mohitmishra786/neuro-code",
-      "code": 14656
+      "code": 14635
     },
     {
       "repo": "mohitmishra786/vislab",
@@ -154,10 +154,6 @@
     {
       "repo": "mohitmishra786/writ",
       "code": 12933
-    },
-    {
-      "repo": "mohitmishra786/hacktoberfest-2022",
-      "code": 11565
     },
     {
       "repo": "mohitmishra786/yt-setup",
@@ -190,6 +186,10 @@
     {
       "repo": "mohitmishra786/CodeDocGen",
       "code": 6036
+    },
+    {
+      "repo": "mohitmishra786/cpp-proposals-tracker",
+      "code": 5758
     }
   ],
   "contributions": {

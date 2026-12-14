@@ -68,18 +68,6 @@ mohitmishra786/exploring-os,C,5,23,7,98
 mohitmishra786/exploring-os,YAML,1,4,3,22
 mohitmishra786/exploring-os,JavaScript,1,3,0,13
 mohitmishra786/exploring-os,make,1,6,7,8
-mohitmishra786/full-stack-practice,JavaScript,2,23,5,68
-mohitmishra786/full-stack-practice,HTML,1,4,0,10
-mohitmishra786/full-stack-practice,Bourne Shell,1,0,0,3
-mohitmishra786/hacktoberfest-2022,C++,104,839,493,4149
-mohitmishra786/hacktoberfest-2022,Python,105,383,148,2743
-mohitmishra786/hacktoberfest-2022,HTML,6,38,69,1599
-mohitmishra786/hacktoberfest-2022,CSS,5,13,32,1253
-mohitmishra786/hacktoberfest-2022,Jupyter Notebook,7,0,4360,1252
-mohitmishra786/hacktoberfest-2022,Java,10,92,29,371
-mohitmishra786/hacktoberfest-2022,JavaScript,4,25,10,86
-mohitmishra786/hacktoberfest-2022,C,3,12,16,74
-mohitmishra786/hacktoberfest-2022,kvlang,2,5,0,38
 mohitmishra786/homebrew-tap,Ruby,2,12,6,94
 mohitmishra786/inside-the-machine,HTML,7,28,0,257
 mohitmishra786/inside-the-machine,SCSS,4,37,13,171
@@ -149,12 +137,6 @@ mohitmishra786/minimalist-md-site-generator,HTML,2,0,0,57
 mohitmishra786/minimalist-md-site-generator,CMake,2,9,6,29
 mohitmishra786/minimalist-md-site-generator,make,1,9,0,22
 mohitmishra786/miniPerceptron,C,2,92,9,405
-mohitmishra786/ML-and-DL,Jupyter Notebook,20,0,27685,1669
-mohitmishra786/ML-and-DL,Python,17,338,422,1208
-mohitmishra786/ML-and-DL,PowerShell,1,49,246,104
-mohitmishra786/ML-and-DL,DOS Batch,4,33,3,84
-mohitmishra786/ML-and-DL,CSS,1,11,0,71
-mohitmishra786/ML-and-DL,HTML,1,2,0,43
 mohitmishra786/mohit-portfolio,CSS,2,2068,125,20521
 mohitmishra786/mohit-portfolio,JSX,16,58,2,890
 mohitmishra786/mohit-portfolio,JavaScript,4,19,5,381
@@ -170,10 +152,10 @@ mohitmishra786/myJourneyOfBuildingOS,JavaScript,2,104,46,828
 mohitmishra786/myJourneyOfBuildingOS,make,5,85,60,448
 mohitmishra786/myJourneyOfBuildingOS,YAML,6,5,0,49
 mohitmishra786/myJourneyOfBuildingOS,D,4,0,0,4
-mohitmishra786/neuro-code,Python,58,2335,2860,7484
+mohitmishra786/neuro-code,Python,59,2311,2841,7494
 mohitmishra786/neuro-code,TypeScript,44,891,563,4868
 mohitmishra786/neuro-code,CSS,1,206,45,1314
-mohitmishra786/neuro-code,YAML,6,40,14,459
+mohitmishra786/neuro-code,YAML,6,40,10,428
 mohitmishra786/neuro-code,Bourne Shell,2,31,13,215
 mohitmishra786/neuro-code,TOML,1,15,0,129
 mohitmishra786/neuro-code,HTML,1,0,0,59
@@ -185,7 +167,7 @@ mohitmishra786/never,YAML,4,52,25,179
 mohitmishra786/never,Bourne Shell,1,38,34,143
 mohitmishra786/never,JavaScript,2,13,13,72
 mohitmishra786/never,Ruby,1,3,0,15
-mohitmishra786/portfolio,TypeScript,57,323,95,3734
+mohitmishra786/portfolio,TypeScript,57,304,73,3593
 mohitmishra786/portfolio,CSS,1,12,0,147
 mohitmishra786/portfolio,YAML,1,3,21,65
 mohitmishra786/portfolio,JavaScript,2,3,2,20
