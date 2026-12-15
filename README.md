@@ -56,11 +56,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Recently merged PRs
 
 <!-- RECENT-PRS:START -->
+- [microsoft/apm#4593](https://github.com/microsoft/apm/pull/4593): feat\(gemini\): deploy agents to .gemini/agents with validated frontmatter, merged 2026-12-15
+- [AmadeusITGroup/gh-app-auth#90](https://github.com/AmadeusITGroup/gh-app-auth/pull/90): fix\(config\): save the key path when setup falls back to the filesystem, merged 2026-12-15
 - [AmadeusITGroup/ai-primitives-hub#773](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/773): fix\(cli\): install skills and local collections in profile installs, and add…, merged 2026-12-15
 - [winsw/winsw#1575](https://github.com/winsw/winsw/pull/1575): v2 - Add requiredPrivileges to limit the privileges of the service, merged 2026-12-12
 - [winsw/winsw#1574](https://github.com/winsw/winsw/pull/1574): v2 - Keep logging when roll-by-size cannot roll or open the log file, merged 2026-12-12
-- [winsw/winsw#1563](https://github.com/winsw/winsw/pull/1563): v2 - Do not write to a disposed log file when roll-by-size-time rolls at autoRollAtTime, merged 2026-12-12
-- [iamd3vil/blobasaur#83](https://github.com/iamd3vil/blobasaur/pull/83): feat\(protocol\): support SET EXAT and KEEPTTL, merged 2026-12-11
 <!-- RECENT-PRS:END -->
 
 <details>
@@ -103,11 +103,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Recently closed</b></summary>
 
 <!-- CLOSED-ISSUES:START -->
+- [AmadeusITGroup/gh-app-auth#88](https://github.com/AmadeusITGroup/gh-app-auth/issues/88): setup fails with 'private\_key\_path is required' when no OS keyring is available, resolved 2026-12-15
 - [AmadeusITGroup/ai-primitives-hub#745](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/745): \[Feature\]: profile activate / profile install --skip-unsupported \(CLI\), resolved 2026-12-15
 - [AmadeusITGroup/ai-primitives-hub#740](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/740): \[Bug\]: CLI install from a \`skills\` source writes no files \(exit 0\) or fails with…, resolved 2026-12-15
 - [AmadeusITGroup/ai-primitives-hub#739](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/739): \[Bug\]: CLI profile install/activate and record replay fail with "failed to fetch bundle…, resolved 2026-12-15
 - [iamd3vil/blobasaur#63](https://github.com/iamd3vil/blobasaur/issues/63): SET: support NX, XX and GET options, resolved 2026-12-12
-- [sched-ext/scx#3999](https://github.com/sched-ext/scx/issues/3999): scx\_rusty: load balancer reads scx\_bpf\_now\(\) timestamps against CLOCK\_MONOTONIC, closed 2026-12-11
 <!-- CLOSED-ISSUES:END -->
 
 </details>
