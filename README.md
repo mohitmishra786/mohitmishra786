@@ -163,7 +163,7 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <details>
 <summary>Lines-of-code details</summary>
 
-_As of 2026-12-14. Counts own public, non-fork, non-archived repositories (cloc, excluding data/docs formats and vendored/build directories)._
+_As of 2026-12-15. Counts own public, non-fork, non-archived repositories (cloc, excluding data/docs formats and vendored/build directories)._
 
 | Metric | Count |
 |--------|------:|
