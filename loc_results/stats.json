@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15",
+  "generated_at": "2026-12-16",
   "total_repositories": 55,
   "total_code_lines": 367980,
   "total_files": 3061,
@@ -193,14 +193,14 @@
     }
   ],
   "contributions": {
-    "prs": 181,
-    "added": 38403,
-    "removed": 3624,
+    "prs": 184,
+    "added": 42380,
+    "removed": 3864,
     "languages": [
       {
         "name": "Python",
-        "added": 15390,
-        "removed": 599
+        "added": 17372,
+        "removed": 687
       },
       {
         "name": "Rust",
@@ -208,14 +208,14 @@
         "removed": 699
       },
       {
+        "name": "TypeScript",
+        "added": 5216,
+        "removed": 592
+      },
+      {
         "name": "Other",
         "added": 4055,
         "removed": 196
-      },
-      {
-        "name": "TypeScript",
-        "added": 3816,
-        "removed": 452
       },
       {
         "name": "Dart",
@@ -228,6 +228,11 @@
         "removed": 15
       },
       {
+        "name": "Go",
+        "added": 1177,
+        "removed": 279
+      },
+      {
         "name": "C",
         "added": 992,
         "removed": 152
@@ -236,11 +241,6 @@
         "name": "C++",
         "added": 850,
         "removed": 59
-      },
-      {
-        "name": "Go",
-        "added": 582,
-        "removed": 267
       },
       {
         "name": "Java",
@@ -320,14 +320,19 @@
         "removed": 541
       },
       {
+        "name": "AmadeusITGroup/ai-primitives-hub",
+        "added": 5406,
+        "removed": 592
+      },
+      {
         "name": "sous-labs/songe",
         "added": 4454,
         "removed": 351
       },
       {
-        "name": "AmadeusITGroup/ai-primitives-hub",
-        "added": 4006,
-        "removed": 452
+        "name": "microsoft/apm",
+        "added": 1982,
+        "removed": 88
       },
       {
         "name": "gutsOfDarkness/crave-delivery",
@@ -343,6 +348,11 @@
         "name": "edgcpp/compiler",
         "added": 1110,
         "removed": 76
+      },
+      {
+        "name": "AmadeusITGroup/gh-app-auth",
+        "added": 595,
+        "removed": 12
       },
       {
         "name": "winsw/winsw",

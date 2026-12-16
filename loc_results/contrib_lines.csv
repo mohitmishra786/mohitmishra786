@@ -9,6 +9,8 @@ AmadeusITGroup/ai-primitives-hub,733,2026-12-08,TypeScript,554,155
 AmadeusITGroup/ai-primitives-hub,741,2026-12-02,TypeScript,169,24
 AmadeusITGroup/ai-primitives-hub,748,2026-12-04,Other,190,0
 AmadeusITGroup/ai-primitives-hub,759,2026-12-09,TypeScript,1096,136
+AmadeusITGroup/ai-primitives-hub,773,2026-12-15,TypeScript,1400,140
+AmadeusITGroup/gh-app-auth,90,2026-12-15,Go,595,12
 EL4CTEO/fast-anything,6,2026-11-22,Python,1,1
 EL4CTEO/fast-anything,6,2026-11-22,Rust,55,9
 EL4CTEO/fast-anything,8,2026-11-22,Rust,3,0
@@ -231,6 +233,7 @@ kirodotdev/KiroCrew,40711,2026-11-27,Python,19,6
 kptdev/kpt,4906,2026-12-04,Go,44,0
 llvm/llvm-project,244494,2026-11-24,C,100,0
 llvm/llvm-project,244494,2026-11-24,C++,21,7
+microsoft/apm,4593,2026-12-15,Python,1982,88
 microsoft/mimalloc,1514,2026-11-21,C,12,0
 microsoft/mimalloc,1514,2026-11-21,C/C++ Header,4,4
 microsoft/mimalloc,1516,2026-11-22,C,6,0

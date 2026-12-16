@@ -158,12 +158,12 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 </p>
 
 <!-- LOC-STATS-START -->
-![Lines of code in my public repos: 367,980](https://img.shields.io/badge/code%20in%20my%20public%20repos-367.98k%20lines-blue) ![Lines added in merged PRs to other projects: 38,403](https://img.shields.io/badge/added%20via%20merged%20PRs%20to%20other%20projects-38.4k%20lines-green)
+![Lines of code in my public repos: 367,980](https://img.shields.io/badge/code%20in%20my%20public%20repos-367.98k%20lines-blue) ![Lines added in merged PRs to other projects: 42,380](https://img.shields.io/badge/added%20via%20merged%20PRs%20to%20other%20projects-42.38k%20lines-green)
 
 <details>
 <summary>Lines-of-code details</summary>
 
-_As of 2026-12-15. Counts own public, non-fork, non-archived repositories (cloc, excluding data/docs formats and vendored/build directories)._
+_As of 2026-12-16. Counts own public, non-fork, non-archived repositories (cloc, excluding data/docs formats and vendored/build directories)._
 
 | Metric | Count |
 |--------|------:|
@@ -220,19 +220,19 @@ _As of 2026-12-15. Counts own public, non-fork, non-archived repositories (cloc,
 | [mohitmishra786/CodeDocGen](https://github.com/mohitmishra786/CodeDocGen) | 6,036 |
 | [mohitmishra786/cpp-proposals-tracker](https://github.com/mohitmishra786/cpp-proposals-tracker) | 5,758 |
 
-**Lines changed in my 181 merged PRs to other people's public repos**: +38,403 / -3,624 _(from the PR file diffs; data, docs, lockfiles and notebooks excluded)_
+**Lines changed in my 184 merged PRs to other people's public repos**: +42,380 / -3,864 _(from the PR file diffs; data, docs, lockfiles and notebooks excluded)_
 
 | Language | Added | Removed |
 |----------|------:|--------:|
-| Python | 15,390 | 599 |
+| Python | 17,372 | 687 |
 | Rust | 7,442 | 699 |
+| TypeScript | 5,216 | 592 |
 | Other | 4,055 | 196 |
-| TypeScript | 3,816 | 452 |
 | Dart | 2,525 | 1,022 |
 | YAML | 1,353 | 15 |
+| Go | 1,177 | 279 |
 | C | 992 | 152 |
 | C++ | 850 | 59 |
-| Go | 582 | 267 |
 | Java | 460 | 9 |
 
 </details>
