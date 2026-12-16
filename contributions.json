@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-16T12:50:20Z",
+  "generated_at": "2026-12-16T18:50:22Z",
   "username": "mohitmishra786",
-  "total_merged_prs": 229,
+  "total_merged_prs": 230,
   "total_repos": 34,
   "repos": [
     {
       "repo": "flutter/flutter",
       "url": "https://github.com/flutter/flutter",
-      "stars": 181631,
+      "stars": 181638,
       "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
       "language": "Dart",
       "merged_prs": 1,
@@ -24,7 +24,7 @@
     {
       "repo": "ggml-org/llama.cpp",
       "url": "https://github.com/ggml-org/llama.cpp",
-      "stars": 139382,
+      "stars": 139422,
       "description": "LLM inference in C/C++",
       "language": "C++",
       "merged_prs": 1,
@@ -41,7 +41,7 @@
     {
       "repo": "llvm/llvm-project",
       "url": "https://github.com/llvm/llvm-project",
-      "stars": 41837,
+      "stars": 41841,
       "description": "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.",
       "language": "LLVM",
       "merged_prs": 1,
@@ -92,7 +92,7 @@
     {
       "repo": "winsw/winsw",
       "url": "https://github.com/winsw/winsw",
-      "stars": 14509,
+      "stars": 14508,
       "description": "A wrapper executable that can run any executable as a Windows service, in a permissive license.",
       "language": "C#",
       "merged_prs": 12,
@@ -126,7 +126,7 @@
     {
       "repo": "youki-dev/youki",
       "url": "https://github.com/youki-dev/youki",
-      "stars": 7752,
+      "stars": 7751,
       "description": "A container runtime written in Rust",
       "language": "Rust",
       "merged_prs": 1,
@@ -143,7 +143,7 @@
     {
       "repo": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "stars": 7665,
+      "stars": 7672,
       "description": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
       "language": "Rust",
       "merged_prs": 46,
@@ -160,7 +160,7 @@
     {
       "repo": "kirodotdev/KiroCrew",
       "url": "https://github.com/kirodotdev/KiroCrew",
-      "stars": 5387,
+      "stars": 5392,
       "description": "A persistent workspace for development work that self-improves and continues beyond one session.",
       "language": "Python",
       "merged_prs": 1,
@@ -177,7 +177,7 @@
     {
       "repo": "microsoft/apm",
       "url": "https://github.com/microsoft/apm",
-      "stars": 4586,
+      "stars": 4589,
       "description": "Agent Package Manager",
       "language": "Python",
       "merged_prs": 1,
@@ -211,7 +211,7 @@
     {
       "repo": "perses/perses",
       "url": "https://github.com/perses/perses",
-      "stars": 2586,
+      "stars": 2587,
       "description": "The CNCF sandbox for observability visualisation. Supports Prometheus, Tempo, Loki, Pyroscope, and more!",
       "language": "Go",
       "merged_prs": 1,
@@ -228,7 +228,7 @@
     {
       "repo": "bootc-dev/bootc",
       "url": "https://github.com/bootc-dev/bootc",
-      "stars": 2412,
+      "stars": 2413,
       "description": "Boot and upgrade via container images",
       "language": "Rust",
       "merged_prs": 2,
@@ -279,7 +279,7 @@
     {
       "repo": "sous-labs/songe",
       "url": "https://github.com/sous-labs/songe",
-      "stars": 1344,
+      "stars": 1343,
       "description": "A training engine for your local model, using your idle compute",
       "language": "Python",
       "merged_prs": 24,
@@ -384,15 +384,15 @@
       "stars": 54,
       "description": "VS Code extension and CLI for managing, sharing, and installing AI primitives (Agents, Skills, Prompts, Instructions, MCP) collections for GitHub Copilot and other AI assistants",
       "language": "TypeScript",
-      "merged_prs": 12,
+      "merged_prs": 13,
       "merged_prs_url": "https://github.com/AmadeusITGroup/ai-primitives-hub/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786",
-      "summary": "fix(cli): install skills and local collections in profile installs, and add --skip-unsupported to profile commands",
+      "summary": "fix(cli): make install --dry-run and status show what is really on disk",
       "featured": false,
       "latest_pr": {
-        "number": 773,
-        "title": "fix(cli): install skills and local collections in profile installs, and add --skip-unsupported to profile commands",
-        "url": "https://github.com/AmadeusITGroup/ai-primitives-hub/pull/773",
-        "merged_at": "2026-12-15"
+        "number": 775,
+        "title": "fix(cli): make install --dry-run and status show what is really on disk",
+        "url": "https://github.com/AmadeusITGroup/ai-primitives-hub/pull/775",
+        "merged_at": "2026-12-16"
       }
     },
     {

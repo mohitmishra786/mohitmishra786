@@ -56,11 +56,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Recently merged PRs
 
 <!-- RECENT-PRS:START -->
+- [AmadeusITGroup/ai-primitives-hub#775](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/775): fix\(cli\): make install --dry-run and status show what is really on disk, merged 2026-12-16
 - [nanomq/nanomq#2503](https://github.com/nanomq/nanomq/pull/2503): \* FIX \[rest\_api\] apply the documented filters to GET /subscriptions, merged 2026-12-16
 - [nanomq/nanomq#2502](https://github.com/nanomq/nanomq/pull/2502): \* FIX \[bridge\] accept an MQTT 5 CONNACK without properties, merged 2026-12-16
 - [microsoft/apm#4593](https://github.com/microsoft/apm/pull/4593): feat\(gemini\): deploy agents to .gemini/agents with validated frontmatter, merged 2026-12-15
 - [AmadeusITGroup/gh-app-auth#90](https://github.com/AmadeusITGroup/gh-app-auth/pull/90): fix\(config\): save the key path when setup falls back to the filesystem, merged 2026-12-15
-- [AmadeusITGroup/ai-primitives-hub#773](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/773): fix\(cli\): install skills and local collections in profile installs, and add…, merged 2026-12-15
 <!-- RECENT-PRS:END -->
 
 <details>
@@ -80,11 +80,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Recently merged into my own repos</b></summary>
 
 <!-- RECENT-OWN-MERGES:START -->
+- [mohitmishra786/neuro-code#296](https://github.com/mohitmishra786/neuro-code/pull/296): Fix CodeQL alerts, update development dependencies and simplify the README, merged 2026-12-16
+- [mohitmishra786/neuro-code#294](https://github.com/mohitmishra786/neuro-code/pull/294): Deliver local Python code intelligence, Git comparison and VS Code integration, merged 2026-12-16
 - [mohitmishra786/neuro-code#293](https://github.com/mohitmishra786/neuro-code/pull/293): Patch dependencies, repair graph updates and enforce full backend checks, merged 2026-12-13
 - [mohitmishra786/portfolio#20](https://github.com/mohitmishra786/portfolio/pull/20): Refresh portfolio design and content, improve both themes, and update dependencies, merged 2026-12-13
 - [mohitmishra786/yt-setup#6](https://github.com/mohitmishra786/yt-setup/pull/6): fix\(upload-video\): allow past dates on uploaded items; caption names for parts 13-14, merged 2026-12-09
-- [implement-from-scratch/website#29](https://github.com/implement-from-scratch/website/pull/29): Add a site icon, and serve it at the paths browsers ask for, merged 2026-12-08
-- [implement-from-scratch/website#27](https://github.com/implement-from-scratch/website/pull/27): Pitch the two practice sites under the home page hero, merged 2026-12-08
 <!-- RECENT-OWN-MERGES:END -->
 
 </details>
@@ -103,11 +103,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Recently closed</b></summary>
 
 <!-- CLOSED-ISSUES:START -->
+- [AmadeusITGroup/ai-primitives-hub#769](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/769): status and doctor don't report installed files that are missing or edited, resolved 2026-12-16
+- [AmadeusITGroup/ai-primitives-hub#768](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/768): install --dry-run reports success when the install would fail on a destination conflict, resolved 2026-12-16
 - [sustainable-computing-io/kepler#2821](https://github.com/sustainable-computing-io/kepler/issues/2821): Negative kube.podInformer.pollInterval passes validation and panics the kubelet pod…, resolved 2026-12-16
 - [AmadeusITGroup/gh-app-auth#88](https://github.com/AmadeusITGroup/gh-app-auth/issues/88): setup fails with 'private\_key\_path is required' when no OS keyring is available, resolved 2026-12-15
 - [AmadeusITGroup/ai-primitives-hub#745](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/745): \[Feature\]: profile activate / profile install --skip-unsupported \(CLI\), resolved 2026-12-15
-- [AmadeusITGroup/ai-primitives-hub#740](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/740): \[Bug\]: CLI install from a \`skills\` source writes no files \(exit 0\) or fails with…, resolved 2026-12-15
-- [AmadeusITGroup/ai-primitives-hub#739](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/739): \[Bug\]: CLI profile install/activate and record replay fail with "failed to fetch bundle…, resolved 2026-12-15
 <!-- CLOSED-ISSUES:END -->
 
 </details>
