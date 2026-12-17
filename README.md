@@ -42,7 +42,7 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 | Repository | What I worked on | Merged PRs | Stars |
 |---|---|---:|---:|
 | [flutter/flutter](https://github.com/flutter/flutter) | \[flutter\_tools\] Find Chromium on Linux when google-chrome is not on the PATH | [1](https://github.com/flutter/flutter/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 181.7k |
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 139.5k |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 139.6k |
 | [llvm/llvm-project](https://github.com/llvm/llvm-project) | \[clang\] Convert to a C23 enum with bool underlying type like bool | [1](https://github.com/llvm/llvm-project/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 41.9k |
 | [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) | Set page title on the build's Recorded Fingerprints page | [1](https://github.com/jenkinsci/jenkins/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 26.9k |
 | [systemd/systemd](https://github.com/systemd/systemd) | man: document all LoadState values | [3](https://github.com/systemd/systemd/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 17.1k |
@@ -56,11 +56,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Recently merged PRs
 
 <!-- RECENT-PRS:START -->
+- [AmadeusITGroup/ai-primitives-hub#730](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/730): fix\(cli\): install awesome-copilot bundles from the source's configured branch, merged 2026-12-17
+- [AmadeusITGroup/ai-primitives-hub#776](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/776): feat: ask once about files in the way of an install, and remember the answer, merged 2026-12-17
 - [AmadeusITGroup/ai-primitives-hub#775](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/775): fix\(cli\): make install --dry-run and status show what is really on disk, merged 2026-12-16
 - [nanomq/nanomq#2503](https://github.com/nanomq/nanomq/pull/2503): \* FIX \[rest\_api\] apply the documented filters to GET /subscriptions, merged 2026-12-16
 - [nanomq/nanomq#2502](https://github.com/nanomq/nanomq/pull/2502): \* FIX \[bridge\] accept an MQTT 5 CONNACK without properties, merged 2026-12-16
-- [microsoft/apm#4593](https://github.com/microsoft/apm/pull/4593): feat\(gemini\): deploy agents to .gemini/agents with validated frontmatter, merged 2026-12-15
-- [AmadeusITGroup/gh-app-auth#90](https://github.com/AmadeusITGroup/gh-app-auth/pull/90): fix\(config\): save the key path when setup falls back to the filesystem, merged 2026-12-15
 <!-- RECENT-PRS:END -->
 
 <details>
@@ -71,7 +71,7 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 - [AmadeusITGroup/ai-primitives-hub#806](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/806): feat\(search\): ranking benchmark, faster queries and keyword ranking v2 \(\#787\), opened 2026-12-12
 - [AmadeusITGroup/ai-primitives-hub#781](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/781): fix: follow-ups to files in the way: recorded skips, skill versions, clearer collision…, opened 2026-12-11
 - [awslabs/aidlc-workflows#4354](https://github.com/awslabs/aidlc-workflows/pull/4354): fix\(config\): adding a harness on a fresh clone combines the .gitignore part another…, opened 2026-12-10
-- [AmadeusITGroup/ai-primitives-hub#776](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/776): feat: ask once about files in the way of an install, and remember the answer, opened 2026-12-10
+- [openai/mcpfs#32](https://github.com/openai/mcpfs/pull/32): Resolve bash for local mounts when /bin/bash is missing, opened 2026-12-06
 <!-- OPEN-PRS:END -->
 
 </details>
@@ -103,11 +103,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Recently closed</b></summary>
 
 <!-- CLOSED-ISSUES:START -->
+- [AmadeusITGroup/ai-primitives-hub#728](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/728): \[Bug\]: install from an \`awesome-copilot\` source ignores \`config.branch\`, resolved 2026-12-17
+- [AmadeusITGroup/ai-primitives-hub#767](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/767): uninstall deletes a file another bundle gave up with --force, leaving that bundle…, resolved 2026-12-17
+- [AmadeusITGroup/ai-primitives-hub#765](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/765): VS Code extension: let the user choose which file to keep when an install finds a…, resolved 2026-12-17
+- [AmadeusITGroup/ai-primitives-hub#764](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/764): VS Code extension: installs replace files in the way without asking, resolved 2026-12-17
 - [AmadeusITGroup/ai-primitives-hub#769](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/769): status and doctor don't report installed files that are missing or edited, resolved 2026-12-16
-- [AmadeusITGroup/ai-primitives-hub#768](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/768): install --dry-run reports success when the install would fail on a destination conflict, resolved 2026-12-16
-- [sustainable-computing-io/kepler#2821](https://github.com/sustainable-computing-io/kepler/issues/2821): Negative kube.podInformer.pollInterval passes validation and panics the kubelet pod…, resolved 2026-12-16
-- [AmadeusITGroup/gh-app-auth#88](https://github.com/AmadeusITGroup/gh-app-auth/issues/88): setup fails with 'private\_key\_path is required' when no OS keyring is available, resolved 2026-12-15
-- [AmadeusITGroup/ai-primitives-hub#745](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/745): \[Feature\]: profile activate / profile install --skip-unsupported \(CLI\), resolved 2026-12-15
 <!-- CLOSED-ISSUES:END -->
 
 </details>
