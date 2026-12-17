@@ -158,35 +158,35 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 </p>
 
 <!-- LOC-STATS-START -->
-![Lines of code in my public repos: 367,980](https://img.shields.io/badge/code%20in%20my%20public%20repos-367.98k%20lines-blue) ![Lines added in merged PRs to other projects: 42,380](https://img.shields.io/badge/added%20via%20merged%20PRs%20to%20other%20projects-42.38k%20lines-green)
+![Lines of code in my public repos: 400,004](https://img.shields.io/badge/code%20in%20my%20public%20repos-400k%20lines-blue) ![Lines added in merged PRs to other projects: 44,138](https://img.shields.io/badge/added%20via%20merged%20PRs%20to%20other%20projects-44.14k%20lines-green)
 
 <details>
 <summary>Lines-of-code details</summary>
 
-_As of 2026-12-16. Counts own public, non-fork, non-archived repositories (cloc, excluding data/docs formats and vendored/build directories)._
+_As of 2026-12-17. Counts own public, non-fork, non-archived repositories (cloc, excluding data/docs formats and vendored/build directories)._
 
 | Metric | Count |
 |--------|------:|
 | Repositories counted | 55 |
 | Empty repositories skipped | 4 |
 | Failed repositories | 0 |
-| Files | 3,061 |
-| Code lines | 367,980 |
-| Comment lines | 46,778 |
-| Blank lines | 72,532 |
+| Files | 3,158 |
+| Code lines | 400,004 |
+| Comment lines | 49,330 |
+| Blank lines | 76,284 |
 
 **Top 15 languages by code lines**
 
 | Language | Files | Code | Comment | Blank |
 |----------|------:|-----:|--------:|------:|
-| Python | 1,006 | 121,655 | 28,190 | 31,873 |
-| TypeScript | 838 | 88,706 | 7,784 | 12,492 |
+| Python | 1,070 | 140,639 | 30,336 | 34,526 |
+| TypeScript | 865 | 99,266 | 8,059 | 13,296 |
 | Go | 212 | 33,909 | 1,168 | 4,674 |
-| CSS | 46 | 29,678 | 612 | 3,597 |
+| CSS | 46 | 30,499 | 616 | 3,728 |
 | C | 234 | 20,466 | 1,683 | 4,487 |
 | YAML | 191 | 16,395 | 906 | 3,046 |
 | Rust | 68 | 15,337 | 1,539 | 1,432 |
-| JavaScript | 105 | 9,410 | 1,101 | 1,369 |
+| JavaScript | 111 | 11,063 | 1,228 | 1,533 |
 | Swift | 51 | 8,251 | 1,938 | 2,347 |
 | HTML | 76 | 7,618 | 61 | 872 |
 | SWIG | 3 | 3,765 | 0 | 3,766 |
@@ -200,6 +200,7 @@ _As of 2026-12-16. Counts own public, non-fork, non-archived repositories (cloc,
 | Repository | Code |
 |------------|-----:|
 | [mohitmishra786/weirling](https://github.com/mohitmishra786/weirling) | 56,938 |
+| [mohitmishra786/neuro-code](https://github.com/mohitmishra786/neuro-code) | 46,659 |
 | [mohitmishra786/matchquill](https://github.com/mohitmishra786/matchquill) | 39,245 |
 | [mohitmishra786/aurora-dev](https://github.com/mohitmishra786/aurora-dev) | 27,636 |
 | [mohitmishra786/mohit-portfolio](https://github.com/mohitmishra786/mohit-portfolio) | 21,802 |
@@ -207,7 +208,6 @@ _As of 2026-12-16. Counts own public, non-fork, non-archived repositories (cloc,
 | [mohitmishra786/confscout](https://github.com/mohitmishra786/confscout) | 17,694 |
 | [mohitmishra786/undertow](https://github.com/mohitmishra786/undertow) | 16,335 |
 | [mohitmishra786/BitsAndBytes](https://github.com/mohitmishra786/BitsAndBytes) | 14,927 |
-| [mohitmishra786/neuro-code](https://github.com/mohitmishra786/neuro-code) | 14,635 |
 | [mohitmishra786/vislab](https://github.com/mohitmishra786/vislab) | 14,257 |
 | [mohitmishra786/writ](https://github.com/mohitmishra786/writ) | 12,933 |
 | [mohitmishra786/yt-setup](https://github.com/mohitmishra786/yt-setup) | 9,667 |
@@ -220,18 +220,18 @@ _As of 2026-12-16. Counts own public, non-fork, non-archived repositories (cloc,
 | [mohitmishra786/CodeDocGen](https://github.com/mohitmishra786/CodeDocGen) | 6,036 |
 | [mohitmishra786/cpp-proposals-tracker](https://github.com/mohitmishra786/cpp-proposals-tracker) | 5,758 |
 
-**Lines changed in my 184 merged PRs to other people's public repos**: +42,380 / -3,864 _(from the PR file diffs; data, docs, lockfiles and notebooks excluded)_
+**Lines changed in my 187 merged PRs to other people's public repos**: +44,138 / -3,948 _(from the PR file diffs; data, docs, lockfiles and notebooks excluded)_
 
 | Language | Added | Removed |
 |----------|------:|--------:|
-| Python | 17,372 | 687 |
+| Python | 17,833 | 687 |
 | Rust | 7,442 | 699 |
-| TypeScript | 5,216 | 592 |
-| Other | 4,055 | 196 |
+| TypeScript | 6,375 | 675 |
+| Other | 4,056 | 197 |
 | Dart | 2,525 | 1,022 |
 | YAML | 1,353 | 15 |
 | Go | 1,177 | 279 |
-| C | 992 | 152 |
+| C | 1,129 | 152 |
 | C++ | 850 | 59 |
 | Java | 460 | 9 |
 

@@ -10,6 +10,7 @@ AmadeusITGroup/ai-primitives-hub,741,2026-12-02,TypeScript,169,24
 AmadeusITGroup/ai-primitives-hub,748,2026-12-04,Other,190,0
 AmadeusITGroup/ai-primitives-hub,759,2026-12-09,TypeScript,1096,136
 AmadeusITGroup/ai-primitives-hub,773,2026-12-15,TypeScript,1400,140
+AmadeusITGroup/ai-primitives-hub,775,2026-12-16,TypeScript,1159,83
 AmadeusITGroup/gh-app-auth,90,2026-12-15,Go,595,12
 EL4CTEO/fast-anything,6,2026-11-22,Python,1,1
 EL4CTEO/fast-anything,6,2026-11-22,Rust,55,9
@@ -242,6 +243,10 @@ microsoft/nvx,1888,2026-11-21,Python,25,3
 nanomq/NanoNNG,1737,2026-12-07,C,165,6
 nanomq/NanoNNG,1739,2026-12-07,C,57,5
 nanomq/NanoNNG,1739,2026-12-07,CMake,2,1
+nanomq/nanomq,2502,2026-12-16,Other,1,1
+nanomq/nanomq,2502,2026-12-16,Python,233,0
+nanomq/nanomq,2503,2026-12-16,C,137,0
+nanomq/nanomq,2503,2026-12-16,Python,228,0
 perses/perses,4784,2026-12-04,Go,99,15
 perses/plugins,952,2026-11-20,Other,2,2
 perses/plugins,954,2026-11-26,Other,9,2

@@ -1,1 +1,1 @@
-![Lines of code in my public repos: 367,980](https://img.shields.io/badge/code%20in%20my%20public%20repos-367.98k%20lines-blue) ![Lines added in merged PRs to other projects: 42,380](https://img.shields.io/badge/added%20via%20merged%20PRs%20to%20other%20projects-42.38k%20lines-green)
+![Lines of code in my public repos: 400,004](https://img.shields.io/badge/code%20in%20my%20public%20repos-400k%20lines-blue) ![Lines added in merged PRs to other projects: 44,138](https://img.shields.io/badge/added%20via%20merged%20PRs%20to%20other%20projects-44.14k%20lines-green)

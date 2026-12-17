@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-16",
+  "generated_at": "2026-12-17",
   "total_repositories": 55,
-  "total_code_lines": 367980,
-  "total_files": 3061,
+  "total_code_lines": 400004,
+  "total_files": 3158,
   "languages": [
     {
       "language": "Python",
-      "files": 1006,
-      "blank": 31873,
-      "comment": 28190,
-      "code": 121655
+      "files": 1070,
+      "blank": 34526,
+      "comment": 30336,
+      "code": 140639
     },
     {
       "language": "TypeScript",
-      "files": 838,
-      "blank": 12492,
-      "comment": 7784,
-      "code": 88706
+      "files": 865,
+      "blank": 13296,
+      "comment": 8059,
+      "code": 99266
     },
     {
       "language": "Go",
@@ -28,9 +28,9 @@
     {
       "language": "CSS",
       "files": 46,
-      "blank": 3597,
-      "comment": 612,
-      "code": 29678
+      "blank": 3728,
+      "comment": 616,
+      "code": 30499
     },
     {
       "language": "C",
@@ -55,10 +55,10 @@
     },
     {
       "language": "JavaScript",
-      "files": 105,
-      "blank": 1369,
-      "comment": 1101,
-      "code": 9410
+      "files": 111,
+      "blank": 1533,
+      "comment": 1228,
+      "code": 11063
     },
     {
       "language": "Swift",
@@ -116,6 +116,10 @@
       "code": 56938
     },
     {
+      "repo": "mohitmishra786/neuro-code",
+      "code": 46659
+    },
+    {
       "repo": "mohitmishra786/matchquill",
       "code": 39245
     },
@@ -142,10 +146,6 @@
     {
       "repo": "mohitmishra786/BitsAndBytes",
       "code": 14927
-    },
-    {
-      "repo": "mohitmishra786/neuro-code",
-      "code": 14635
     },
     {
       "repo": "mohitmishra786/vislab",
@@ -193,13 +193,13 @@
     }
   ],
   "contributions": {
-    "prs": 184,
-    "added": 42380,
-    "removed": 3864,
+    "prs": 187,
+    "added": 44138,
+    "removed": 3948,
     "languages": [
       {
         "name": "Python",
-        "added": 17372,
+        "added": 17833,
         "removed": 687
       },
       {
@@ -209,13 +209,13 @@
       },
       {
         "name": "TypeScript",
-        "added": 5216,
-        "removed": 592
+        "added": 6375,
+        "removed": 675
       },
       {
         "name": "Other",
-        "added": 4055,
-        "removed": 196
+        "added": 4056,
+        "removed": 197
       },
       {
         "name": "Dart",
@@ -234,7 +234,7 @@
       },
       {
         "name": "C",
-        "added": 992,
+        "added": 1129,
         "removed": 152
       },
       {
@@ -321,8 +321,8 @@
       },
       {
         "name": "AmadeusITGroup/ai-primitives-hub",
-        "added": 5406,
-        "removed": 592
+        "added": 6565,
+        "removed": 675
       },
       {
         "name": "sous-labs/songe",
@@ -348,6 +348,11 @@
         "name": "edgcpp/compiler",
         "added": 1110,
         "removed": 76
+      },
+      {
+        "name": "nanomq/nanomq",
+        "added": 599,
+        "removed": 1
       },
       {
         "name": "AmadeusITGroup/gh-app-auth",
