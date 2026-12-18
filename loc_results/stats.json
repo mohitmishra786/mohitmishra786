@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17",
+  "generated_at": "2026-12-18",
   "total_repositories": 55,
   "total_code_lines": 400004,
   "total_files": 3158,
@@ -193,9 +193,9 @@
     }
   ],
   "contributions": {
-    "prs": 187,
-    "added": 44138,
-    "removed": 3948,
+    "prs": 189,
+    "added": 46897,
+    "removed": 4152,
     "languages": [
       {
         "name": "Python",
@@ -203,14 +203,14 @@
         "removed": 687
       },
       {
+        "name": "TypeScript",
+        "added": 9134,
+        "removed": 879
+      },
+      {
         "name": "Rust",
         "added": 7442,
         "removed": 699
-      },
-      {
-        "name": "TypeScript",
-        "added": 6375,
-        "removed": 675
       },
       {
         "name": "Other",
@@ -315,14 +315,14 @@
         "removed": 5
       },
       {
+        "name": "AmadeusITGroup/ai-primitives-hub",
+        "added": 9324,
+        "removed": 879
+      },
+      {
         "name": "EL4CTEO/fast-anything",
         "added": 8031,
         "removed": 541
-      },
-      {
-        "name": "AmadeusITGroup/ai-primitives-hub",
-        "added": 6565,
-        "removed": 675
       },
       {
         "name": "sous-labs/songe",
