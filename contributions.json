@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:50:14Z",
+  "generated_at": "2026-12-18T00:52:50Z",
   "username": "mohitmishra786",
   "total_merged_prs": 232,
   "total_repos": 34,
@@ -7,7 +7,7 @@
     {
       "repo": "flutter/flutter",
       "url": "https://github.com/flutter/flutter",
-      "stars": 181667,
+      "stars": 181673,
       "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
       "language": "Dart",
       "merged_prs": 1,
@@ -24,7 +24,7 @@
     {
       "repo": "ggml-org/llama.cpp",
       "url": "https://github.com/ggml-org/llama.cpp",
-      "stars": 139571,
+      "stars": 139607,
       "description": "LLM inference in C/C++",
       "language": "C++",
       "merged_prs": 1,
@@ -41,7 +41,7 @@
     {
       "repo": "llvm/llvm-project",
       "url": "https://github.com/llvm/llvm-project",
-      "stars": 41856,
+      "stars": 41857,
       "description": "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.",
       "language": "LLVM",
       "merged_prs": 1,
@@ -58,7 +58,7 @@
     {
       "repo": "jenkinsci/jenkins",
       "url": "https://github.com/jenkinsci/jenkins",
-      "stars": 26857,
+      "stars": 26856,
       "description": "Jenkins automation server",
       "language": "Java",
       "merged_prs": 1,
@@ -109,7 +109,7 @@
     {
       "repo": "microsoft/mimalloc",
       "url": "https://github.com/microsoft/mimalloc",
-      "stars": 13642,
+      "stars": 13641,
       "description": "mimalloc is a compact general purpose allocator with excellent performance.",
       "language": "C",
       "merged_prs": 2,
@@ -121,6 +121,23 @@
         "title": "Fix the WASI build and add a WASI CI job",
         "url": "https://github.com/microsoft/mimalloc/pull/1516",
         "merged_at": "2026-11-22"
+      }
+    },
+    {
+      "repo": "EL4CTEO/fast-anything",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "stars": 7782,
+      "description": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+      "language": "Rust",
+      "merged_prs": 46,
+      "merged_prs_url": "https://github.com/EL4CTEO/fast-anything/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786",
+      "summary": "java, kotlin: pass NaN and infinity between the app and the port",
+      "featured": false,
+      "latest_pr": {
+        "number": 162,
+        "title": "java, kotlin: pass NaN and infinity between the app and the port",
+        "url": "https://github.com/EL4CTEO/fast-anything/pull/162",
+        "merged_at": "2026-11-26"
       }
     },
     {
@@ -138,23 +155,6 @@
         "title": "test: re-enable 12 runc compatibility tests that now pass",
         "url": "https://github.com/youki-dev/youki/pull/3964",
         "merged_at": "2026-12-06"
-      }
-    },
-    {
-      "repo": "EL4CTEO/fast-anything",
-      "url": "https://github.com/EL4CTEO/fast-anything",
-      "stars": 7729,
-      "description": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
-      "language": "Rust",
-      "merged_prs": 46,
-      "merged_prs_url": "https://github.com/EL4CTEO/fast-anything/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786",
-      "summary": "java, kotlin: pass NaN and infinity between the app and the port",
-      "featured": false,
-      "latest_pr": {
-        "number": 162,
-        "title": "java, kotlin: pass NaN and infinity between the app and the port",
-        "url": "https://github.com/EL4CTEO/fast-anything/pull/162",
-        "merged_at": "2026-11-26"
       }
     },
     {
@@ -177,7 +177,7 @@
     {
       "repo": "microsoft/apm",
       "url": "https://github.com/microsoft/apm",
-      "stars": 4603,
+      "stars": 4607,
       "description": "Agent Package Manager",
       "language": "Python",
       "merged_prs": 1,
@@ -279,7 +279,7 @@
     {
       "repo": "sous-labs/songe",
       "url": "https://github.com/sous-labs/songe",
-      "stars": 1348,
+      "stars": 1349,
       "description": "A training engine for your local model, using your idle compute",
       "language": "Python",
       "merged_prs": 24,
@@ -347,7 +347,7 @@
     {
       "repo": "iamd3vil/blobasaur",
       "url": "https://github.com/iamd3vil/blobasaur",
-      "stars": 538,
+      "stars": 540,
       "description": "A Blob store based on SQLite compatible with Redis protocol",
       "language": "Rust",
       "merged_prs": 4,
