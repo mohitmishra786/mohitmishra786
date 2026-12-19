@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:50:01Z",
+  "generated_at": "2026-12-19T18:49:54Z",
   "username": "mohitmishra786",
   "total_merged_prs": 232,
   "total_repos": 34,
@@ -7,7 +7,7 @@
     {
       "repo": "flutter/flutter",
       "url": "https://github.com/flutter/flutter",
-      "stars": 181720,
+      "stars": 181727,
       "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
       "language": "Dart",
       "merged_prs": 1,
@@ -24,7 +24,7 @@
     {
       "repo": "ggml-org/llama.cpp",
       "url": "https://github.com/ggml-org/llama.cpp",
-      "stars": 139833,
+      "stars": 139866,
       "description": "LLM inference in C/C++",
       "language": "C++",
       "merged_prs": 1,
@@ -41,7 +41,7 @@
     {
       "repo": "llvm/llvm-project",
       "url": "https://github.com/llvm/llvm-project",
-      "stars": 41881,
+      "stars": 41880,
       "description": "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.",
       "language": "LLVM",
       "merged_prs": 1,
@@ -58,7 +58,7 @@
     {
       "repo": "jenkinsci/jenkins",
       "url": "https://github.com/jenkinsci/jenkins",
-      "stars": 26860,
+      "stars": 26864,
       "description": "Jenkins automation server",
       "language": "Java",
       "merged_prs": 1,
@@ -75,7 +75,7 @@
     {
       "repo": "systemd/systemd",
       "url": "https://github.com/systemd/systemd",
-      "stars": 17136,
+      "stars": 17140,
       "description": "The systemd System and Service Manager ",
       "language": "C",
       "merged_prs": 3,
@@ -126,7 +126,7 @@
     {
       "repo": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "stars": 7924,
+      "stars": 7947,
       "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
       "language": "Rust",
       "merged_prs": 46,
@@ -143,7 +143,7 @@
     {
       "repo": "youki-dev/youki",
       "url": "https://github.com/youki-dev/youki",
-      "stars": 7758,
+      "stars": 7759,
       "description": "A container runtime written in Rust",
       "language": "Rust",
       "merged_prs": 1,
@@ -160,7 +160,7 @@
     {
       "repo": "kirodotdev/KiroCrew",
       "url": "https://github.com/kirodotdev/KiroCrew",
-      "stars": 5422,
+      "stars": 5428,
       "description": "A persistent workspace for development work that self-improves and continues beyond one session.",
       "language": "Python",
       "merged_prs": 1,
@@ -177,7 +177,7 @@
     {
       "repo": "microsoft/apm",
       "url": "https://github.com/microsoft/apm",
-      "stars": 4620,
+      "stars": 4621,
       "description": "Agent Package Manager",
       "language": "Python",
       "merged_prs": 1,
@@ -245,7 +245,7 @@
     {
       "repo": "sched-ext/scx",
       "url": "https://github.com/sched-ext/scx",
-      "stars": 2305,
+      "stars": 2306,
       "description": "sched_ext schedulers and tools",
       "language": "C",
       "merged_prs": 5,
@@ -296,7 +296,7 @@
     {
       "repo": "Seafoam-Labs/Shelly-ALPM",
       "url": "https://github.com/Seafoam-Labs/Shelly-ALPM",
-      "stars": 1329,
+      "stars": 1330,
       "description": "Pacman alternative for ArchLinux, designed with you in mind.",
       "language": "Zig",
       "merged_prs": 5,
