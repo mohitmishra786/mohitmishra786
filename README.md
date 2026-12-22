@@ -56,11 +56,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Recently merged PRs
 
 <!-- RECENT-PRS:START -->
+- [youki-dev/youki#3966](https://github.com/youki-dev/youki/pull/3966): fix\(libcontainer\): inherit the container's process settings in exec, merged 2026-12-21
 - [AmadeusITGroup/ai-primitives-hub#730](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/730): fix\(cli\): install awesome-copilot bundles from the source's configured branch, merged 2026-12-17
 - [AmadeusITGroup/ai-primitives-hub#776](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/776): feat: ask once about files in the way of an install, and remember the answer, merged 2026-12-17
 - [AmadeusITGroup/ai-primitives-hub#775](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/775): fix\(cli\): make install --dry-run and status show what is really on disk, merged 2026-12-16
 - [nanomq/nanomq#2503](https://github.com/nanomq/nanomq/pull/2503): \* FIX \[rest\_api\] apply the documented filters to GET /subscriptions, merged 2026-12-16
-- [nanomq/nanomq#2502](https://github.com/nanomq/nanomq/pull/2502): \* FIX \[bridge\] accept an MQTT 5 CONNACK without properties, merged 2026-12-16
 <!-- RECENT-PRS:END -->
 
 <details>
@@ -103,11 +103,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Recently closed</b></summary>
 
 <!-- CLOSED-ISSUES:START -->
+- [youki-dev/youki#3965](https://github.com/youki-dev/youki/issues/3965): \[Bug\]: youki exec ignores the container's process settings \(user, cwd, umask, rlimits…, resolved 2026-12-21
 - [AmadeusITGroup/ai-primitives-hub#728](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/728): \[Bug\]: install from an \`awesome-copilot\` source ignores \`config.branch\`, resolved 2026-12-17
 - [AmadeusITGroup/ai-primitives-hub#767](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/767): uninstall deletes a file another bundle gave up with --force, leaving that bundle…, resolved 2026-12-17
 - [AmadeusITGroup/ai-primitives-hub#765](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/765): VS Code extension: let the user choose which file to keep when an install finds a…, resolved 2026-12-17
 - [AmadeusITGroup/ai-primitives-hub#764](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/764): VS Code extension: installs replace files in the way without asking, resolved 2026-12-17
-- [AmadeusITGroup/ai-primitives-hub#769](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/769): status and doctor don't report installed files that are missing or edited, resolved 2026-12-16
 <!-- CLOSED-ISSUES:END -->
 
 </details>
