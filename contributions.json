@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T06:51:35Z",
+  "generated_at": "2026-12-22T12:50:25Z",
   "username": "mohitmishra786",
   "total_merged_prs": 233,
   "total_repos": 34,
@@ -7,7 +7,7 @@
     {
       "repo": "flutter/flutter",
       "url": "https://github.com/flutter/flutter",
-      "stars": 181762,
+      "stars": 181768,
       "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
       "language": "Dart",
       "merged_prs": 1,
@@ -24,7 +24,7 @@
     {
       "repo": "ggml-org/llama.cpp",
       "url": "https://github.com/ggml-org/llama.cpp",
-      "stars": 140169,
+      "stars": 140213,
       "description": "LLM inference in C/C++",
       "language": "C++",
       "merged_prs": 1,
@@ -41,7 +41,7 @@
     {
       "repo": "llvm/llvm-project",
       "url": "https://github.com/llvm/llvm-project",
-      "stars": 41914,
+      "stars": 41923,
       "description": "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.",
       "language": "LLVM",
       "merged_prs": 1,
@@ -75,7 +75,7 @@
     {
       "repo": "systemd/systemd",
       "url": "https://github.com/systemd/systemd",
-      "stars": 17161,
+      "stars": 17162,
       "description": "The systemd System and Service Manager ",
       "language": "C",
       "merged_prs": 3,
@@ -92,7 +92,7 @@
     {
       "repo": "winsw/winsw",
       "url": "https://github.com/winsw/winsw",
-      "stars": 14549,
+      "stars": 14552,
       "description": "A wrapper executable that can run any executable as a Windows service, in a permissive license.",
       "language": "C#",
       "merged_prs": 12,
@@ -109,7 +109,7 @@
     {
       "repo": "microsoft/mimalloc",
       "url": "https://github.com/microsoft/mimalloc",
-      "stars": 13654,
+      "stars": 13655,
       "description": "mimalloc is a compact general purpose allocator with excellent performance.",
       "language": "C",
       "merged_prs": 2,
@@ -126,7 +126,7 @@
     {
       "repo": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "stars": 8154,
+      "stars": 8167,
       "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
       "language": "Rust",
       "merged_prs": 46,
@@ -143,7 +143,7 @@
     {
       "repo": "youki-dev/youki",
       "url": "https://github.com/youki-dev/youki",
-      "stars": 7766,
+      "stars": 7769,
       "description": "A container runtime written in Rust",
       "language": "Rust",
       "merged_prs": 2,
@@ -160,7 +160,7 @@
     {
       "repo": "kirodotdev/KiroCrew",
       "url": "https://github.com/kirodotdev/KiroCrew",
-      "stars": 5467,
+      "stars": 5471,
       "description": "A persistent workspace for development work that self-improves and continues beyond one session.",
       "language": "Python",
       "merged_prs": 1,
@@ -177,7 +177,7 @@
     {
       "repo": "microsoft/apm",
       "url": "https://github.com/microsoft/apm",
-      "stars": 4641,
+      "stars": 4643,
       "description": "Agent Package Manager",
       "language": "Python",
       "merged_prs": 1,
@@ -211,7 +211,7 @@
     {
       "repo": "perses/perses",
       "url": "https://github.com/perses/perses",
-      "stars": 2598,
+      "stars": 2599,
       "description": "The CNCF sandbox for observability visualisation. Supports Prometheus, Tempo, Loki, Pyroscope, and more!",
       "language": "Go",
       "merged_prs": 1,
@@ -296,7 +296,7 @@
     {
       "repo": "Seafoam-Labs/Shelly-ALPM",
       "url": "https://github.com/Seafoam-Labs/Shelly-ALPM",
-      "stars": 1337,
+      "stars": 1338,
       "description": "Pacman alternative for ArchLinux, designed with you in mind.",
       "language": "Zig",
       "merged_prs": 5,
@@ -313,7 +313,7 @@
     {
       "repo": "edgcpp/compiler",
       "url": "https://github.com/edgcpp/compiler",
-      "stars": 1076,
+      "stars": 1077,
       "description": "The Open EDG C & C++ Compiler Project",
       "language": "C",
       "merged_prs": 10,
