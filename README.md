@@ -67,11 +67,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Open PRs</b></summary>
 
 <!-- OPEN-PRS:START -->
+- [microsoft/apm#7673](https://github.com/microsoft/apm/pull/7673): feat\(antigravity\): deploy agents to .agents/agents with validated frontmatter, opened 2026-12-22
+- [AmadeusITGroup/ai-primitives-hub#822](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/822): fix\(ci\): stop random test timeouts in the Windows job, opened 2026-12-22
+- [AmadeusITGroup/ai-primitives-hub#820](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/820): fix\(infra\): read every page of GitHub releases and resolve a collection only from its…, opened 2026-12-22
 - [winsw/winsw#1578](https://github.com/winsw/winsw/pull/1578): v2 - Keep the service running when a log file cannot be opened or written, opened 2026-12-13
 - [AmadeusITGroup/ai-primitives-hub#806](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/806): feat\(search\): ranking benchmark, faster queries and keyword ranking v2 \(\#787\), opened 2026-12-12
-- [AmadeusITGroup/ai-primitives-hub#781](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/781): fix: follow-ups to files in the way: recorded skips, skill versions, clearer collision…, opened 2026-12-11
-- [awslabs/aidlc-workflows#4354](https://github.com/awslabs/aidlc-workflows/pull/4354): fix\(config\): adding a harness on a fresh clone combines the .gitignore part another…, opened 2026-12-10
-- [openai/mcpfs#32](https://github.com/openai/mcpfs/pull/32): Resolve bash for local mounts when /bin/bash is missing, opened 2026-12-06
 <!-- OPEN-PRS:END -->
 
 </details>
@@ -92,11 +92,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Issues I've reported
 
 <!-- OPEN-ISSUES:START -->
+- [AmadeusITGroup/ai-primitives-hub#821](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/821): \[Bug\]: Windows CI fails at random because tests exceed the 5 s limit, opened 2026-12-22
+- [AmadeusITGroup/ai-primitives-hub#819](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/819): \[Bug\]: GitHub resolver reads only the 30 newest releases and installs another…, opened 2026-12-22
 - [winsw/winsw#1577](https://github.com/winsw/winsw/issues/1577): Log file errors terminate WinSW and leave the process running, opened 2026-12-13
 - [AmadeusITGroup/ai-primitives-hub#803](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/803): \[Bug\]: An awesome-copilot-plugin source finds no plugins since awesome-copilot moved to…, opened 2026-12-12
 - [AmadeusITGroup/ai-primitives-hub#802](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/802): \[Feature\]: Search index: store embedding vectors compactly, opened 2026-12-11
-- [AmadeusITGroup/ai-primitives-hub#801](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/801): \[Feature\]: Search ranking: commit the gold-set benchmark used for \#787, opened 2026-12-11
-- [AmadeusITGroup/ai-primitives-hub#800](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/800): \[Bug\]: \`index eval\` and \`index bench\` only measure keyword ranking, opened 2026-12-11
 <!-- OPEN-ISSUES:END -->
 
 <details>
