@@ -158,12 +158,12 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 </p>
 
 <!-- LOC-STATS-START -->
-![Lines of code in my public repos: 400,004](https://img.shields.io/badge/code%20in%20my%20public%20repos-400k%20lines-blue) ![Lines added in merged PRs to other projects: 46,897](https://img.shields.io/badge/added%20via%20merged%20PRs%20to%20other%20projects-46.9k%20lines-green)
+![Lines of code in my public repos: 400,004](https://img.shields.io/badge/code%20in%20my%20public%20repos-400k%20lines-blue) ![Lines added in merged PRs to other projects: 47,056](https://img.shields.io/badge/added%20via%20merged%20PRs%20to%20other%20projects-47.06k%20lines-green)
 
 <details>
 <summary>Lines-of-code details</summary>
 
-_As of 2026-12-21. Counts own public, non-fork, non-archived repositories (cloc, excluding data/docs formats and vendored/build directories)._
+_As of 2026-12-22. Counts own public, non-fork, non-archived repositories (cloc, excluding data/docs formats and vendored/build directories)._
 
 | Metric | Count |
 |--------|------:|
@@ -220,14 +220,14 @@ _As of 2026-12-21. Counts own public, non-fork, non-archived repositories (cloc,
 | [mohitmishra786/CodeDocGen](https://github.com/mohitmishra786/CodeDocGen) | 6,036 |
 | [mohitmishra786/cpp-proposals-tracker](https://github.com/mohitmishra786/cpp-proposals-tracker) | 5,758 |
 
-**Lines changed in my 189 merged PRs to other people's public repos**: +46,897 / -4,152 _(from the PR file diffs; data, docs, lockfiles and notebooks excluded)_
+**Lines changed in my 190 merged PRs to other people's public repos**: +47,056 / -4,207 _(from the PR file diffs; data, docs, lockfiles and notebooks excluded)_
 
 | Language | Added | Removed |
 |----------|------:|--------:|
 | Python | 17,833 | 687 |
 | TypeScript | 9,134 | 879 |
-| Rust | 7,442 | 699 |
-| Other | 4,056 | 197 |
+| Rust | 7,597 | 750 |
+| Other | 4,060 | 201 |
 | Dart | 2,525 | 1,022 |
 | YAML | 1,353 | 15 |
 | Go | 1,177 | 279 |

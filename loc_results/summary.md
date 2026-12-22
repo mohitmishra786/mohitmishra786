@@ -1,4 +1,4 @@
-_As of 2026-12-21. Counts own public, non-fork, non-archived repositories (cloc, excluding data/docs formats and vendored/build directories)._
+_As of 2026-12-22. Counts own public, non-fork, non-archived repositories (cloc, excluding data/docs formats and vendored/build directories)._
 
 | Metric | Count |
 |--------|------:|
@@ -55,14 +55,14 @@ _As of 2026-12-21. Counts own public, non-fork, non-archived repositories (cloc,
 | [mohitmishra786/CodeDocGen](https://github.com/mohitmishra786/CodeDocGen) | 6,036 |
 | [mohitmishra786/cpp-proposals-tracker](https://github.com/mohitmishra786/cpp-proposals-tracker) | 5,758 |
 
-**Lines changed in my 189 merged PRs to other people's public repos**: +46,897 / -4,152 _(from the PR file diffs; data, docs, lockfiles and notebooks excluded)_
+**Lines changed in my 190 merged PRs to other people's public repos**: +47,056 / -4,207 _(from the PR file diffs; data, docs, lockfiles and notebooks excluded)_
 
 | Language | Added | Removed |
 |----------|------:|--------:|
 | Python | 17,833 | 687 |
 | TypeScript | 9,134 | 879 |
-| Rust | 7,442 | 699 |
-| Other | 4,056 | 197 |
+| Rust | 7,597 | 750 |
+| Other | 4,060 | 201 |
 | Dart | 2,525 | 1,022 |
 | YAML | 1,353 | 15 |
 | Go | 1,177 | 279 |
