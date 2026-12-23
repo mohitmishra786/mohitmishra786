@@ -42,7 +42,7 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 | Repository | What I worked on | Merged PRs | Stars |
 |---|---|---:|---:|
 | [flutter/flutter](https://github.com/flutter/flutter) | \[flutter\_tools\] Find Chromium on Linux when google-chrome is not on the PATH | [1](https://github.com/flutter/flutter/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 181.8k |
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 140.2k |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 140.3k |
 | [llvm/llvm-project](https://github.com/llvm/llvm-project) | \[clang\] Convert to a C23 enum with bool underlying type like bool | [1](https://github.com/llvm/llvm-project/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 41.9k |
 | [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) | Set page title on the build's Recorded Fingerprints page | [1](https://github.com/jenkinsci/jenkins/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 26.9k |
 | [systemd/systemd](https://github.com/systemd/systemd) | man: document all LoadState values | [3](https://github.com/systemd/systemd/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 17.2k |
@@ -67,11 +67,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Open PRs</b></summary>
 
 <!-- OPEN-PRS:START -->
+- [youki-dev/youki#4025](https://github.com/youki-dev/youki/pull/4025): fix\(libcontainer\): let delete kill a container left outside its cgroup, opened 2026-12-22
+- [youki-dev/youki#4023](https://github.com/youki-dev/youki/pull/4023): fix\(libcgroups\): fail when a rootless container cannot join an existing cgroup, opened 2026-12-22
 - [microsoft/apm#7673](https://github.com/microsoft/apm/pull/7673): feat\(antigravity\): deploy agents to .agents/agents with validated frontmatter, opened 2026-12-22
 - [AmadeusITGroup/ai-primitives-hub#822](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/822): fix\(ci\): stop random test timeouts in the Windows job, opened 2026-12-22
 - [AmadeusITGroup/ai-primitives-hub#820](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/820): fix\(infra\): read every page of GitHub releases and resolve a collection only from its…, opened 2026-12-22
-- [winsw/winsw#1578](https://github.com/winsw/winsw/pull/1578): v2 - Keep the service running when a log file cannot be opened or written, opened 2026-12-13
-- [AmadeusITGroup/ai-primitives-hub#806](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/806): feat\(search\): ranking benchmark, faster queries and keyword ranking v2 \(\#787\), opened 2026-12-12
 <!-- OPEN-PRS:END -->
 
 </details>
@@ -80,11 +80,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Recently merged into my own repos</b></summary>
 
 <!-- RECENT-OWN-MERGES:START -->
+- [mohitmishra786/weirling#415](https://github.com/mohitmishra786/weirling/pull/415): Add digest reading budgets and a single-VPS deployment, merged 2026-12-22
 - [mohitmishra786/neuro-code#296](https://github.com/mohitmishra786/neuro-code/pull/296): Fix CodeQL alerts, update development dependencies and simplify the README, merged 2026-12-16
 - [mohitmishra786/neuro-code#294](https://github.com/mohitmishra786/neuro-code/pull/294): Deliver local Python code intelligence, Git comparison and VS Code integration, merged 2026-12-16
 - [mohitmishra786/neuro-code#293](https://github.com/mohitmishra786/neuro-code/pull/293): Patch dependencies, repair graph updates and enforce full backend checks, merged 2026-12-13
 - [mohitmishra786/portfolio#20](https://github.com/mohitmishra786/portfolio/pull/20): Refresh portfolio design and content, improve both themes, and update dependencies, merged 2026-12-13
-- [mohitmishra786/yt-setup#6](https://github.com/mohitmishra786/yt-setup/pull/6): fix\(upload-video\): allow past dates on uploaded items; caption names for parts 13-14, merged 2026-12-09
 <!-- RECENT-OWN-MERGES:END -->
 
 </details>
@@ -92,11 +92,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Issues I've reported
 
 <!-- OPEN-ISSUES:START -->
+- [microsoft/apm#7676](https://github.com/microsoft/apm/issues/7676): \[FEATURE\] Grok Build target: deploy hooks \(.grok/hooks/\) and MCP servers…, opened 2026-12-22
+- [microsoft/apm#7675](https://github.com/microsoft/apm/issues/7675): \[FEATURE\] Deploy Antigravity rules and hooks at user scope \(\~/.gemini/config\), opened 2026-12-22
+- [youki-dev/youki#4024](https://github.com/youki-dev/youki/issues/4024): \[Bug\]: delete fails for a rootless container that has no cgroup of its own, opened 2026-12-22
+- [youki-dev/youki#4022](https://github.com/youki-dev/youki/issues/4022): \[Bug\]: rootless create succeeds when the container cannot join its existing cgroup, opened 2026-12-22
 - [AmadeusITGroup/ai-primitives-hub#821](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/821): \[Bug\]: Windows CI fails at random because tests exceed the 5 s limit, opened 2026-12-22
-- [AmadeusITGroup/ai-primitives-hub#819](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/819): \[Bug\]: GitHub resolver reads only the 30 newest releases and installs another…, opened 2026-12-22
-- [winsw/winsw#1577](https://github.com/winsw/winsw/issues/1577): Log file errors terminate WinSW and leave the process running, opened 2026-12-13
-- [AmadeusITGroup/ai-primitives-hub#803](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/803): \[Bug\]: An awesome-copilot-plugin source finds no plugins since awesome-copilot moved to…, opened 2026-12-12
-- [AmadeusITGroup/ai-primitives-hub#802](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/802): \[Feature\]: Search index: store embedding vectors compactly, opened 2026-12-11
 <!-- OPEN-ISSUES:END -->
 
 <details>
