@@ -56,22 +56,22 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Recently merged PRs
 
 <!-- RECENT-PRS:START -->
+- [wattlint/watt-sampler#2](https://github.com/wattlint/watt-sampler/pull/2): ci: run weekly and add a manual workflow for real hardware, merged 2026-12-23
+- [wattlint/watt-sampler#1](https://github.com/wattlint/watt-sampler/pull/1): fix: measure energy correctly and refuse to report what was not measured, merged 2026-12-23
 - [youki-dev/youki#3966](https://github.com/youki-dev/youki/pull/3966): fix\(libcontainer\): inherit the container's process settings in exec, merged 2026-12-21
 - [AmadeusITGroup/ai-primitives-hub#730](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/730): fix\(cli\): install awesome-copilot bundles from the source's configured branch, merged 2026-12-17
 - [AmadeusITGroup/ai-primitives-hub#776](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/776): feat: ask once about files in the way of an install, and remember the answer, merged 2026-12-17
-- [AmadeusITGroup/ai-primitives-hub#775](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/775): fix\(cli\): make install --dry-run and status show what is really on disk, merged 2026-12-16
-- [nanomq/nanomq#2503](https://github.com/nanomq/nanomq/pull/2503): \* FIX \[rest\_api\] apply the documented filters to GET /subscriptions, merged 2026-12-16
 <!-- RECENT-PRS:END -->
 
 <details>
 <summary><b>Open PRs</b></summary>
 
 <!-- OPEN-PRS:START -->
+- [Green-Software-Foundation/if#1182](https://github.com/Green-Software-Foundation/if/pull/1182): fix\(util\): run without lsb\_release on linux, opened 2026-12-23
+- [Green-Software-Foundation/if-carmen#32](https://github.com/Green-Software-Foundation/if-carmen/pull/32): fix\(carbon-service\): raise Impact Framework errors from worker threads, opened 2026-12-23
 - [youki-dev/youki#4025](https://github.com/youki-dev/youki/pull/4025): fix\(libcontainer\): let delete kill a container left outside its cgroup, opened 2026-12-22
 - [youki-dev/youki#4023](https://github.com/youki-dev/youki/pull/4023): fix\(libcgroups\): fail when a rootless container cannot join an existing cgroup, opened 2026-12-22
 - [microsoft/apm#7673](https://github.com/microsoft/apm/pull/7673): feat\(antigravity\): deploy agents to .agents/agents with validated frontmatter, opened 2026-12-22
-- [AmadeusITGroup/ai-primitives-hub#822](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/822): fix\(ci\): stop random test timeouts in the Windows job, opened 2026-12-22
-- [AmadeusITGroup/ai-primitives-hub#820](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/820): fix\(infra\): read every page of GitHub releases and resolve a collection only from its…, opened 2026-12-22
 <!-- OPEN-PRS:END -->
 
 </details>
@@ -92,11 +92,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Issues I've reported
 
 <!-- OPEN-ISSUES:START -->
+- [Green-Software-Foundation/if#1181](https://github.com/Green-Software-Foundation/if/issues/1181): if-run crashes on Linux when lsb\_release is not installed, opened 2026-12-23
+- [Green-Software-Foundation/if-carmen#31](https://github.com/Green-Software-Foundation/if-carmen/issues/31): \[BUG\] Reports show 0 emissions and the daemon exits 0 when Impact Framework fails, opened 2026-12-23
 - [microsoft/apm#7676](https://github.com/microsoft/apm/issues/7676): \[FEATURE\] Grok Build target: deploy hooks \(.grok/hooks/\) and MCP servers…, opened 2026-12-22
 - [microsoft/apm#7675](https://github.com/microsoft/apm/issues/7675): \[FEATURE\] Deploy Antigravity rules and hooks at user scope \(\~/.gemini/config\), opened 2026-12-22
 - [youki-dev/youki#4024](https://github.com/youki-dev/youki/issues/4024): \[Bug\]: delete fails for a rootless container that has no cgroup of its own, opened 2026-12-22
-- [youki-dev/youki#4022](https://github.com/youki-dev/youki/issues/4022): \[Bug\]: rootless create succeeds when the container cannot join its existing cgroup, opened 2026-12-22
-- [AmadeusITGroup/ai-primitives-hub#821](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/821): \[Bug\]: Windows CI fails at random because tests exceed the 5 s limit, opened 2026-12-22
 <!-- OPEN-ISSUES:END -->
 
 <details>
