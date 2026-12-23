@@ -41,8 +41,8 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <!-- FEATURED-CONTRIBUTIONS:START -->
 | Repository | What I worked on | Merged PRs | Stars |
 |---|---|---:|---:|
-| [flutter/flutter](https://github.com/flutter/flutter) | \[flutter\_tools\] Find Chromium on Linux when google-chrome is not on the PATH | [1](https://github.com/flutter/flutter/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 181.8k |
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 140.3k |
+| [flutter/flutter](https://github.com/flutter/flutter) | \[flutter\_tools\] Find Chromium on Linux when google-chrome is not on the PATH | [1](https://github.com/flutter/flutter/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 181.7k |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 140.4k |
 | [llvm/llvm-project](https://github.com/llvm/llvm-project) | \[clang\] Convert to a C23 enum with bool underlying type like bool | [1](https://github.com/llvm/llvm-project/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 41.9k |
 | [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) | Set page title on the build's Recorded Fingerprints page | [1](https://github.com/jenkinsci/jenkins/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 26.9k |
 | [systemd/systemd](https://github.com/systemd/systemd) | man: document all LoadState values | [3](https://github.com/systemd/systemd/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 17.2k |
@@ -56,22 +56,22 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Recently merged PRs
 
 <!-- RECENT-PRS:START -->
+- [wattlint/energy-gate#1](https://github.com/wattlint/energy-gate/pull/1): feat: show carbon emissions when the grid intensity is set, merged 2026-12-23
+- [wattlint/watt-sampler#3](https://github.com/wattlint/watt-sampler/pull/3): feat: add a carbon command that follows the SCI specification, merged 2026-12-23
 - [Green-Software-Foundation/if#1182](https://github.com/Green-Software-Foundation/if/pull/1182): fix\(util\): run without lsb\_release on linux, merged 2026-12-23
 - [wattlint/watt-sampler#2](https://github.com/wattlint/watt-sampler/pull/2): ci: run weekly and add a manual workflow for real hardware, merged 2026-12-23
 - [wattlint/watt-sampler#1](https://github.com/wattlint/watt-sampler/pull/1): fix: measure energy correctly and refuse to report what was not measured, merged 2026-12-23
-- [youki-dev/youki#3966](https://github.com/youki-dev/youki/pull/3966): fix\(libcontainer\): inherit the container's process settings in exec, merged 2026-12-21
-- [AmadeusITGroup/ai-primitives-hub#730](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/730): fix\(cli\): install awesome-copilot bundles from the source's configured branch, merged 2026-12-17
 <!-- RECENT-PRS:END -->
 
 <details>
 <summary><b>Open PRs</b></summary>
 
 <!-- OPEN-PRS:START -->
+- [wattlint/watt-sampler#4](https://github.com/wattlint/watt-sampler/pull/4): Add resource metrics, macOS support and a compare command, opened 2026-12-23
 - [Green-Software-Foundation/if-carmen#32](https://github.com/Green-Software-Foundation/if-carmen/pull/32): fix\(carbon-service\): raise Impact Framework errors from worker threads, opened 2026-12-23
 - [youki-dev/youki#4025](https://github.com/youki-dev/youki/pull/4025): fix\(libcontainer\): let delete kill a container left outside its cgroup, opened 2026-12-22
 - [youki-dev/youki#4023](https://github.com/youki-dev/youki/pull/4023): fix\(libcgroups\): fail when a rootless container cannot join an existing cgroup, opened 2026-12-22
 - [microsoft/apm#7673](https://github.com/microsoft/apm/pull/7673): feat\(antigravity\): deploy agents to .agents/agents with validated frontmatter, opened 2026-12-22
-- [AmadeusITGroup/ai-primitives-hub#822](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/822): fix\(ci\): stop random test timeouts in the Windows job, opened 2026-12-22
 <!-- OPEN-PRS:END -->
 
 </details>
@@ -80,11 +80,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Recently merged into my own repos</b></summary>
 
 <!-- RECENT-OWN-MERGES:START -->
+- [mohitmishra786/weirling#416](https://github.com/mohitmishra786/weirling/pull/416): Keep readers' own topics and rank digests against their own pool, merged 2026-12-23
 - [mohitmishra786/weirling#415](https://github.com/mohitmishra786/weirling/pull/415): Add digest reading budgets and a single-VPS deployment, merged 2026-12-22
 - [mohitmishra786/neuro-code#296](https://github.com/mohitmishra786/neuro-code/pull/296): Fix CodeQL alerts, update development dependencies and simplify the README, merged 2026-12-16
 - [mohitmishra786/neuro-code#294](https://github.com/mohitmishra786/neuro-code/pull/294): Deliver local Python code intelligence, Git comparison and VS Code integration, merged 2026-12-16
 - [mohitmishra786/neuro-code#293](https://github.com/mohitmishra786/neuro-code/pull/293): Patch dependencies, repair graph updates and enforce full backend checks, merged 2026-12-13
-- [mohitmishra786/portfolio#20](https://github.com/mohitmishra786/portfolio/pull/20): Refresh portfolio design and content, improve both themes, and update dependencies, merged 2026-12-13
 <!-- RECENT-OWN-MERGES:END -->
 
 </details>

@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-23T12:50:37Z",
+  "generated_at": "2026-12-23T18:50:33Z",
   "username": "mohitmishra786",
-  "total_merged_prs": 236,
-  "total_repos": 36,
+  "total_merged_prs": 238,
+  "total_repos": 37,
   "repos": [
     {
       "repo": "flutter/flutter",
       "url": "https://github.com/flutter/flutter",
-      "stars": 181779,
+      "stars": 181726,
       "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
       "language": "Dart",
       "merged_prs": 1,
@@ -24,7 +24,7 @@
     {
       "repo": "ggml-org/llama.cpp",
       "url": "https://github.com/ggml-org/llama.cpp",
-      "stars": 140345,
+      "stars": 140397,
       "description": "LLM inference in C/C++",
       "language": "C++",
       "merged_prs": 1,
@@ -41,7 +41,7 @@
     {
       "repo": "llvm/llvm-project",
       "url": "https://github.com/llvm/llvm-project",
-      "stars": 41939,
+      "stars": 41946,
       "description": "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.",
       "language": "LLVM",
       "merged_prs": 1,
@@ -58,7 +58,7 @@
     {
       "repo": "jenkinsci/jenkins",
       "url": "https://github.com/jenkinsci/jenkins",
-      "stars": 26866,
+      "stars": 26865,
       "description": "Jenkins automation server",
       "language": "Java",
       "merged_prs": 1,
@@ -92,7 +92,7 @@
     {
       "repo": "winsw/winsw",
       "url": "https://github.com/winsw/winsw",
-      "stars": 14554,
+      "stars": 14555,
       "description": "A wrapper executable that can run any executable as a Windows service, in a permissive license.",
       "language": "C#",
       "merged_prs": 12,
@@ -126,7 +126,7 @@
     {
       "repo": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "stars": 8194,
+      "stars": 8195,
       "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
       "language": "Rust",
       "merged_prs": 46,
@@ -143,7 +143,7 @@
     {
       "repo": "youki-dev/youki",
       "url": "https://github.com/youki-dev/youki",
-      "stars": 7771,
+      "stars": 7770,
       "description": "A container runtime written in Rust",
       "language": "Rust",
       "merged_prs": 2,
@@ -160,7 +160,7 @@
     {
       "repo": "kirodotdev/KiroCrew",
       "url": "https://github.com/kirodotdev/KiroCrew",
-      "stars": 5500,
+      "stars": 5506,
       "description": "A persistent workspace for development work that self-improves and continues beyond one session.",
       "language": "Python",
       "merged_prs": 1,
@@ -228,7 +228,7 @@
     {
       "repo": "bootc-dev/bootc",
       "url": "https://github.com/bootc-dev/bootc",
-      "stars": 2422,
+      "stars": 2424,
       "description": "Boot and upgrade via container images",
       "language": "Rust",
       "merged_prs": 2,
@@ -279,7 +279,7 @@
     {
       "repo": "sous-labs/songe",
       "url": "https://github.com/sous-labs/songe",
-      "stars": 1361,
+      "stars": 1362,
       "description": "A training engine for your local model, using your idle compute",
       "language": "Python",
       "merged_prs": 24,
@@ -313,7 +313,7 @@
     {
       "repo": "edgcpp/compiler",
       "url": "https://github.com/edgcpp/compiler",
-      "stars": 1077,
+      "stars": 1076,
       "description": "The Open EDG C & C++ Compiler Project",
       "language": "C",
       "merged_prs": 10,
@@ -600,19 +600,36 @@
       }
     },
     {
+      "repo": "wattlint/energy-gate",
+      "url": "https://github.com/wattlint/energy-gate",
+      "stars": 0,
+      "description": "GitHub Action that fails a pull request when it uses more energy, measured with hardware counters",
+      "language": "TypeScript",
+      "merged_prs": 1,
+      "merged_prs_url": "https://github.com/wattlint/energy-gate/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786",
+      "summary": "feat: show carbon emissions when the grid intensity is set",
+      "featured": false,
+      "latest_pr": {
+        "number": 1,
+        "title": "feat: show carbon emissions when the grid intensity is set",
+        "url": "https://github.com/wattlint/energy-gate/pull/1",
+        "merged_at": "2026-12-23"
+      }
+    },
+    {
       "repo": "wattlint/watt-sampler",
       "url": "https://github.com/wattlint/watt-sampler",
       "stars": 0,
       "description": "",
       "language": "Rust",
-      "merged_prs": 2,
+      "merged_prs": 3,
       "merged_prs_url": "https://github.com/wattlint/watt-sampler/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786",
-      "summary": "ci: run weekly and add a manual workflow for real hardware",
+      "summary": "feat: add a carbon command that follows the SCI specification",
       "featured": false,
       "latest_pr": {
-        "number": 2,
-        "title": "ci: run weekly and add a manual workflow for real hardware",
-        "url": "https://github.com/wattlint/watt-sampler/pull/2",
+        "number": 3,
+        "title": "feat: add a carbon command that follows the SCI specification",
+        "url": "https://github.com/wattlint/watt-sampler/pull/3",
         "merged_at": "2026-12-23"
       }
     }
