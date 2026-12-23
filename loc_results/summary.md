@@ -1,25 +1,25 @@
-_As of 2026-12-22. Counts own public, non-fork, non-archived repositories (cloc, excluding data/docs formats and vendored/build directories)._
+_As of 2026-12-23. Counts own public, non-fork, non-archived repositories (cloc, excluding data/docs formats and vendored/build directories)._
 
 | Metric | Count |
 |--------|------:|
 | Repositories counted | 55 |
 | Empty repositories skipped | 4 |
 | Failed repositories | 0 |
-| Files | 3,158 |
-| Code lines | 400,004 |
-| Comment lines | 49,330 |
-| Blank lines | 76,284 |
+| Files | 3,163 |
+| Code lines | 400,241 |
+| Comment lines | 49,343 |
+| Blank lines | 76,319 |
 
 **Top 15 languages by code lines**
 
 | Language | Files | Code | Comment | Blank |
 |----------|------:|-----:|--------:|------:|
-| Python | 1,070 | 140,639 | 30,336 | 34,526 |
-| TypeScript | 865 | 99,266 | 8,059 | 13,296 |
+| Python | 1,073 | 140,735 | 30,343 | 34,550 |
+| TypeScript | 866 | 99,360 | 8,061 | 13,306 |
 | Go | 212 | 33,909 | 1,168 | 4,674 |
 | CSS | 46 | 30,499 | 616 | 3,728 |
 | C | 234 | 20,466 | 1,683 | 4,487 |
-| YAML | 191 | 16,395 | 906 | 3,046 |
+| YAML | 192 | 16,441 | 907 | 3,047 |
 | Rust | 68 | 15,337 | 1,539 | 1,432 |
 | JavaScript | 111 | 11,063 | 1,228 | 1,533 |
 | Swift | 51 | 8,251 | 1,938 | 2,347 |
@@ -34,7 +34,7 @@ _As of 2026-12-22. Counts own public, non-fork, non-archived repositories (cloc,
 
 | Repository | Code |
 |------------|-----:|
-| [mohitmishra786/weirling](https://github.com/mohitmishra786/weirling) | 56,938 |
+| [mohitmishra786/weirling](https://github.com/mohitmishra786/weirling) | 57,175 |
 | [mohitmishra786/neuro-code](https://github.com/mohitmishra786/neuro-code) | 46,659 |
 | [mohitmishra786/matchquill](https://github.com/mohitmishra786/matchquill) | 39,245 |
 | [mohitmishra786/aurora-dev](https://github.com/mohitmishra786/aurora-dev) | 27,636 |

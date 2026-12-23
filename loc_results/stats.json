@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-22",
+  "generated_at": "2026-12-23",
   "total_repositories": 55,
-  "total_code_lines": 400004,
-  "total_files": 3158,
+  "total_code_lines": 400241,
+  "total_files": 3163,
   "languages": [
     {
       "language": "Python",
-      "files": 1070,
-      "blank": 34526,
-      "comment": 30336,
-      "code": 140639
+      "files": 1073,
+      "blank": 34550,
+      "comment": 30343,
+      "code": 140735
     },
     {
       "language": "TypeScript",
-      "files": 865,
-      "blank": 13296,
-      "comment": 8059,
-      "code": 99266
+      "files": 866,
+      "blank": 13306,
+      "comment": 8061,
+      "code": 99360
     },
     {
       "language": "Go",
@@ -41,10 +41,10 @@
     },
     {
       "language": "YAML",
-      "files": 191,
-      "blank": 3046,
-      "comment": 906,
-      "code": 16395
+      "files": 192,
+      "blank": 3047,
+      "comment": 907,
+      "code": 16441
     },
     {
       "language": "Rust",
@@ -113,7 +113,7 @@
   "top_repos": [
     {
       "repo": "mohitmishra786/weirling",
-      "code": 56938
+      "code": 57175
     },
     {
       "repo": "mohitmishra786/neuro-code",
