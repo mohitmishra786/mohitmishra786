@@ -56,22 +56,22 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Recently merged PRs
 
 <!-- RECENT-PRS:START -->
-- [wattlint/energy-gate#1](https://github.com/wattlint/energy-gate/pull/1): feat: show carbon emissions when the grid intensity is set, merged 2026-12-23
-- [wattlint/watt-sampler#3](https://github.com/wattlint/watt-sampler/pull/3): feat: add a carbon command that follows the SCI specification, merged 2026-12-23
-- [Green-Software-Foundation/if#1182](https://github.com/Green-Software-Foundation/if/pull/1182): fix\(util\): run without lsb\_release on linux, merged 2026-12-23
-- [wattlint/watt-sampler#2](https://github.com/wattlint/watt-sampler/pull/2): ci: run weekly and add a manual workflow for real hardware, merged 2026-12-23
-- [wattlint/watt-sampler#1](https://github.com/wattlint/watt-sampler/pull/1): fix: measure energy correctly and refuse to report what was not measured, merged 2026-12-23
+- [wattlint/watt-sampler#6](https://github.com/wattlint/watt-sampler/pull/6): build\(deps\): update crates and workflow actions, merged 2026-12-23
+- [wattlint/energy-gate#5](https://github.com/wattlint/energy-gate/pull/5): build\(deps\): update the build tools and release 0.2.1, merged 2026-12-23
+- [wattlint/energy-gate#4](https://github.com/wattlint/energy-gate/pull/4): build\(deps\): update the Actions libraries and vitest, merged 2026-12-23
+- [wattlint/watt-sampler#5](https://github.com/wattlint/watt-sampler/pull/5): docs: fix the security contact and remove the planning notes, merged 2026-12-23
+- [wattlint/energy-gate#2](https://github.com/wattlint/energy-gate/pull/2): Measure both versions in turns, and support runs without energy counters, merged 2026-12-23
 <!-- RECENT-PRS:END -->
 
 <details>
 <summary><b>Open PRs</b></summary>
 
 <!-- OPEN-PRS:START -->
-- [wattlint/watt-sampler#4](https://github.com/wattlint/watt-sampler/pull/4): Add resource metrics, macOS support and a compare command, opened 2026-12-23
 - [Green-Software-Foundation/if-carmen#32](https://github.com/Green-Software-Foundation/if-carmen/pull/32): fix\(carbon-service\): raise Impact Framework errors from worker threads, opened 2026-12-23
 - [youki-dev/youki#4025](https://github.com/youki-dev/youki/pull/4025): fix\(libcontainer\): let delete kill a container left outside its cgroup, opened 2026-12-22
 - [youki-dev/youki#4023](https://github.com/youki-dev/youki/pull/4023): fix\(libcgroups\): fail when a rootless container cannot join an existing cgroup, opened 2026-12-22
 - [microsoft/apm#7673](https://github.com/microsoft/apm/pull/7673): feat\(antigravity\): deploy agents to .agents/agents with validated frontmatter, opened 2026-12-22
+- [AmadeusITGroup/ai-primitives-hub#822](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/822): fix\(ci\): stop random test timeouts in the Windows job, opened 2026-12-22
 <!-- OPEN-PRS:END -->
 
 </details>
@@ -80,11 +80,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Recently merged into my own repos</b></summary>
 
 <!-- RECENT-OWN-MERGES:START -->
-- [mohitmishra786/weirling#416](https://github.com/mohitmishra786/weirling/pull/416): Keep readers' own topics and rank digests against their own pool, merged 2026-12-23
-- [mohitmishra786/weirling#415](https://github.com/mohitmishra786/weirling/pull/415): Add digest reading budgets and a single-VPS deployment, merged 2026-12-22
-- [mohitmishra786/neuro-code#296](https://github.com/mohitmishra786/neuro-code/pull/296): Fix CodeQL alerts, update development dependencies and simplify the README, merged 2026-12-16
-- [mohitmishra786/neuro-code#294](https://github.com/mohitmishra786/neuro-code/pull/294): Deliver local Python code intelligence, Git comparison and VS Code integration, merged 2026-12-16
-- [mohitmishra786/neuro-code#293](https://github.com/mohitmishra786/neuro-code/pull/293): Patch dependencies, repair graph updates and enforce full backend checks, merged 2026-12-13
+- [mohitmishra786/distrolab#31](https://github.com/mohitmishra786/distrolab/pull/31): Add a GitHub Action, merged 2026-12-24
+- [mohitmishra786/tensor-programming#4](https://github.com/mohitmishra786/tensor-programming/pull/4): Chapter 2: tests you can trust, merged 2026-12-24
+- [mohitmishra786/decoding-magic-of-compiler#2](https://github.com/mohitmishra786/decoding-magic-of-compiler/pull/2): Rewrite chapter 1, introduction to compilation, merged 2026-12-23
+- [mohitmishra786/tensor-programming#3](https://github.com/mohitmishra786/tensor-programming/pull/3): Chapter 1: a tensor is a pointer and some integers, merged 2026-12-23
+- [mohitmishra786/distrolab#29](https://github.com/mohitmishra786/distrolab/pull/29): Release the command with GoReleaser, merged 2026-12-23
 <!-- RECENT-OWN-MERGES:END -->
 
 </details>
@@ -92,11 +92,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Issues I've reported
 
 <!-- OPEN-ISSUES:START -->
+- [awslabs/aidlc-workflows#4628](https://github.com/awslabs/aidlc-workflows/issues/4628): \[Feature\]: Configurable knowledge/rule freshness defaults and lazy steering budget…, opened 2026-12-23
 - [Green-Software-Foundation/if-carmen#31](https://github.com/Green-Software-Foundation/if-carmen/issues/31): \[BUG\] Reports show 0 emissions and the daemon exits 0 when Impact Framework fails, opened 2026-12-23
 - [microsoft/apm#7676](https://github.com/microsoft/apm/issues/7676): \[FEATURE\] Grok Build target: deploy hooks \(.grok/hooks/\) and MCP servers…, opened 2026-12-22
 - [microsoft/apm#7675](https://github.com/microsoft/apm/issues/7675): \[FEATURE\] Deploy Antigravity rules and hooks at user scope \(\~/.gemini/config\), opened 2026-12-22
 - [youki-dev/youki#4024](https://github.com/youki-dev/youki/issues/4024): \[Bug\]: delete fails for a rootless container that has no cgroup of its own, opened 2026-12-22
-- [youki-dev/youki#4022](https://github.com/youki-dev/youki/issues/4022): \[Bug\]: rootless create succeeds when the container cannot join its existing cgroup, opened 2026-12-22
 <!-- OPEN-ISSUES:END -->
 
 <details>

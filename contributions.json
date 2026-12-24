@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-23T18:50:33Z",
+  "generated_at": "2026-12-24T00:53:45Z",
   "username": "mohitmishra786",
-  "total_merged_prs": 238,
+  "total_merged_prs": 244,
   "total_repos": 37,
   "repos": [
     {
       "repo": "flutter/flutter",
       "url": "https://github.com/flutter/flutter",
-      "stars": 181726,
+      "stars": 181715,
       "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
       "language": "Dart",
       "merged_prs": 1,
@@ -24,7 +24,7 @@
     {
       "repo": "ggml-org/llama.cpp",
       "url": "https://github.com/ggml-org/llama.cpp",
-      "stars": 140397,
+      "stars": 140421,
       "description": "LLM inference in C/C++",
       "language": "C++",
       "merged_prs": 1,
@@ -41,7 +41,7 @@
     {
       "repo": "llvm/llvm-project",
       "url": "https://github.com/llvm/llvm-project",
-      "stars": 41946,
+      "stars": 41948,
       "description": "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.",
       "language": "LLVM",
       "merged_prs": 1,
@@ -58,7 +58,7 @@
     {
       "repo": "jenkinsci/jenkins",
       "url": "https://github.com/jenkinsci/jenkins",
-      "stars": 26865,
+      "stars": 26864,
       "description": "Jenkins automation server",
       "language": "Java",
       "merged_prs": 1,
@@ -92,7 +92,7 @@
     {
       "repo": "winsw/winsw",
       "url": "https://github.com/winsw/winsw",
-      "stars": 14555,
+      "stars": 14554,
       "description": "A wrapper executable that can run any executable as a Windows service, in a permissive license.",
       "language": "C#",
       "merged_prs": 12,
@@ -126,7 +126,7 @@
     {
       "repo": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "stars": 8195,
+      "stars": 8201,
       "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
       "language": "Rust",
       "merged_prs": 46,
@@ -160,7 +160,7 @@
     {
       "repo": "kirodotdev/KiroCrew",
       "url": "https://github.com/kirodotdev/KiroCrew",
-      "stars": 5506,
+      "stars": 5511,
       "description": "A persistent workspace for development work that self-improves and continues beyond one session.",
       "language": "Python",
       "merged_prs": 1,
@@ -177,7 +177,7 @@
     {
       "repo": "microsoft/apm",
       "url": "https://github.com/microsoft/apm",
-      "stars": 4650,
+      "stars": 4652,
       "description": "Agent Package Manager",
       "language": "Python",
       "merged_prs": 1,
@@ -211,7 +211,7 @@
     {
       "repo": "perses/perses",
       "url": "https://github.com/perses/perses",
-      "stars": 2601,
+      "stars": 2603,
       "description": "The CNCF sandbox for observability visualisation. Supports Prometheus, Tempo, Loki, Pyroscope, and more!",
       "language": "Go",
       "merged_prs": 1,
@@ -228,7 +228,7 @@
     {
       "repo": "bootc-dev/bootc",
       "url": "https://github.com/bootc-dev/bootc",
-      "stars": 2424,
+      "stars": 2427,
       "description": "Boot and upgrade via container images",
       "language": "Rust",
       "merged_prs": 2,
@@ -245,7 +245,7 @@
     {
       "repo": "sched-ext/scx",
       "url": "https://github.com/sched-ext/scx",
-      "stars": 2309,
+      "stars": 2310,
       "description": "sched_ext schedulers and tools",
       "language": "C",
       "merged_prs": 5,
@@ -279,7 +279,7 @@
     {
       "repo": "sous-labs/songe",
       "url": "https://github.com/sous-labs/songe",
-      "stars": 1362,
+      "stars": 1363,
       "description": "A training engine for your local model, using your idle compute",
       "language": "Python",
       "merged_prs": 24,
@@ -296,7 +296,7 @@
     {
       "repo": "Seafoam-Labs/Shelly-ALPM",
       "url": "https://github.com/Seafoam-Labs/Shelly-ALPM",
-      "stars": 1344,
+      "stars": 1345,
       "description": "Pacman alternative for ArchLinux, designed with you in mind.",
       "language": "Zig",
       "merged_prs": 5,
@@ -600,36 +600,36 @@
       }
     },
     {
+      "repo": "wattlint/watt-sampler",
+      "url": "https://github.com/wattlint/watt-sampler",
+      "stars": 0,
+      "description": "Measure the energy and resources any command uses, and find out whether a change made it worse",
+      "language": "Rust",
+      "merged_prs": 6,
+      "merged_prs_url": "https://github.com/wattlint/watt-sampler/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786",
+      "summary": "build(deps): update crates and workflow actions",
+      "featured": false,
+      "latest_pr": {
+        "number": 6,
+        "title": "build(deps): update crates and workflow actions",
+        "url": "https://github.com/wattlint/watt-sampler/pull/6",
+        "merged_at": "2026-12-23"
+      }
+    },
+    {
       "repo": "wattlint/energy-gate",
       "url": "https://github.com/wattlint/energy-gate",
       "stars": 0,
       "description": "GitHub Action that fails a pull request when it uses more energy, measured with hardware counters",
       "language": "TypeScript",
-      "merged_prs": 1,
+      "merged_prs": 4,
       "merged_prs_url": "https://github.com/wattlint/energy-gate/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786",
-      "summary": "feat: show carbon emissions when the grid intensity is set",
+      "summary": "build(deps): update the build tools and release 0.2.1",
       "featured": false,
       "latest_pr": {
-        "number": 1,
-        "title": "feat: show carbon emissions when the grid intensity is set",
-        "url": "https://github.com/wattlint/energy-gate/pull/1",
-        "merged_at": "2026-12-23"
-      }
-    },
-    {
-      "repo": "wattlint/watt-sampler",
-      "url": "https://github.com/wattlint/watt-sampler",
-      "stars": 0,
-      "description": "",
-      "language": "Rust",
-      "merged_prs": 3,
-      "merged_prs_url": "https://github.com/wattlint/watt-sampler/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786",
-      "summary": "feat: add a carbon command that follows the SCI specification",
-      "featured": false,
-      "latest_pr": {
-        "number": 3,
-        "title": "feat: add a carbon command that follows the SCI specification",
-        "url": "https://github.com/wattlint/watt-sampler/pull/3",
+        "number": 5,
+        "title": "build(deps): update the build tools and release 0.2.1",
+        "url": "https://github.com/wattlint/energy-gate/pull/5",
         "merged_at": "2026-12-23"
       }
     }
