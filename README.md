@@ -42,8 +42,8 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 | Repository | What I worked on | Merged PRs | Stars |
 |---|---|---:|---:|
 | [flutter/flutter](https://github.com/flutter/flutter) | \[flutter\_tools\] Find Chromium on Linux when google-chrome is not on the PATH | [1](https://github.com/flutter/flutter/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 181.7k |
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 140.4k |
-| [llvm/llvm-project](https://github.com/llvm/llvm-project) | \[clang\] Convert to a C23 enum with bool underlying type like bool | [1](https://github.com/llvm/llvm-project/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 41.9k |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 140.5k |
+| [llvm/llvm-project](https://github.com/llvm/llvm-project) | \[clang\] Convert to a C23 enum with bool underlying type like bool | [1](https://github.com/llvm/llvm-project/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 42k |
 | [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) | Set page title on the build's Recorded Fingerprints page | [1](https://github.com/jenkinsci/jenkins/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 26.9k |
 | [systemd/systemd](https://github.com/systemd/systemd) | man: document all LoadState values | [3](https://github.com/systemd/systemd/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 17.2k |
 | [sched-ext/scx](https://github.com/sched-ext/scx) | scx\_mlfq fix for RT drain on not-yet-created DSQs; README kernel-config note | [5](https://github.com/sched-ext/scx/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 2.3k |
@@ -67,11 +67,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Open PRs</b></summary>
 
 <!-- OPEN-PRS:START -->
+- [awslabs/aidlc-workflows#4638](https://github.com/awslabs/aidlc-workflows/pull/4638): feat\(doctor\): doctor says how much instruction text each tool puts into every chat, and…, opened 2026-12-24
 - [Green-Software-Foundation/if-carmen#32](https://github.com/Green-Software-Foundation/if-carmen/pull/32): fix\(carbon-service\): raise Impact Framework errors from worker threads, opened 2026-12-23
 - [youki-dev/youki#4025](https://github.com/youki-dev/youki/pull/4025): fix\(libcontainer\): let delete kill a container left outside its cgroup, opened 2026-12-22
 - [youki-dev/youki#4023](https://github.com/youki-dev/youki/pull/4023): fix\(libcgroups\): fail when a rootless container cannot join an existing cgroup, opened 2026-12-22
 - [microsoft/apm#7673](https://github.com/microsoft/apm/pull/7673): feat\(antigravity\): deploy agents to .agents/agents with validated frontmatter, opened 2026-12-22
-- [AmadeusITGroup/ai-primitives-hub#822](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/822): fix\(ci\): stop random test timeouts in the Windows job, opened 2026-12-22
 <!-- OPEN-PRS:END -->
 
 </details>
@@ -80,11 +80,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Recently merged into my own repos</b></summary>
 
 <!-- RECENT-OWN-MERGES:START -->
-- [mohitmishra786/distrolab#31](https://github.com/mohitmishra786/distrolab/pull/31): Add a GitHub Action, merged 2026-12-24
-- [mohitmishra786/tensor-programming#4](https://github.com/mohitmishra786/tensor-programming/pull/4): Chapter 2: tests you can trust, merged 2026-12-24
-- [mohitmishra786/decoding-magic-of-compiler#2](https://github.com/mohitmishra786/decoding-magic-of-compiler/pull/2): Rewrite chapter 1, introduction to compilation, merged 2026-12-23
-- [mohitmishra786/tensor-programming#3](https://github.com/mohitmishra786/tensor-programming/pull/3): Chapter 1: a tensor is a pointer and some integers, merged 2026-12-23
-- [mohitmishra786/distrolab#29](https://github.com/mohitmishra786/distrolab/pull/29): Release the command with GoReleaser, merged 2026-12-23
+- [mohitmishra786/decoding-magic-of-compiler#11](https://github.com/mohitmishra786/decoding-magic-of-compiler/pull/11): Rewrite chapter 10, aliasing, merged 2026-12-24
+- [mohitmishra786/decoding-magic-of-compiler#4](https://github.com/mohitmishra786/decoding-magic-of-compiler/pull/4): Rewrite chapter 9, virtual functions, merged 2026-12-24
+- [mohitmishra786/inside-the-machine#9](https://github.com/mohitmishra786/inside-the-machine/pull/9): Chapter 6: Working with Ghidra, merged 2026-12-24
+- [mohitmishra786/tensor-programming#5](https://github.com/mohitmishra786/tensor-programming/pull/5): Chapter 3: a timer you can trust, merged 2026-12-24
+- [mohitmishra786/distrolab#32](https://github.com/mohitmishra786/distrolab/pull/32): Test the published action, update the progress file, merged 2026-12-24
 <!-- RECENT-OWN-MERGES:END -->
 
 </details>
