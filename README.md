@@ -80,11 +80,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Recently merged into my own repos</b></summary>
 
 <!-- RECENT-OWN-MERGES:START -->
-- [mohitmishra786/decoding-magic-of-compiler#11](https://github.com/mohitmishra786/decoding-magic-of-compiler/pull/11): Rewrite chapter 10, aliasing, merged 2026-12-24
-- [mohitmishra786/decoding-magic-of-compiler#4](https://github.com/mohitmishra786/decoding-magic-of-compiler/pull/4): Rewrite chapter 9, virtual functions, merged 2026-12-24
-- [mohitmishra786/inside-the-machine#9](https://github.com/mohitmishra786/inside-the-machine/pull/9): Chapter 6: Working with Ghidra, merged 2026-12-24
-- [mohitmishra786/tensor-programming#5](https://github.com/mohitmishra786/tensor-programming/pull/5): Chapter 3: a timer you can trust, merged 2026-12-24
-- [mohitmishra786/distrolab#32](https://github.com/mohitmishra786/distrolab/pull/32): Test the published action, update the progress file, merged 2026-12-24
+- [mohitmishra786/inside-the-machine#14](https://github.com/mohitmishra786/inside-the-machine/pull/14): Chapter 10: Optimised and disguised code, merged 2026-12-24
+- [mohitmishra786/decoding-magic-of-compiler#16](https://github.com/mohitmishra786/decoding-magic-of-compiler/pull/16): Add chapter 15, inlining and what it enables, merged 2026-12-24
+- [mohitmishra786/tensor-programming#7](https://github.com/mohitmishra786/tensor-programming/pull/7): Chapter 6: SIMD, one instruction at a time, merged 2026-12-24
+- [mohitmishra786/inside-the-machine#13](https://github.com/mohitmishra786/inside-the-machine/pull/13): Chapter 9: Unknown file formats and protocols, merged 2026-12-24
+- [mohitmishra786/decoding-magic-of-compiler#15](https://github.com/mohitmishra786/decoding-magic-of-compiler/pull/15): Rewrite the appendix as a checked reference, merged 2026-12-24
 <!-- RECENT-OWN-MERGES:END -->
 
 </details>
@@ -92,11 +92,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Issues I've reported
 
 <!-- OPEN-ISSUES:START -->
+- [awslabs/aidlc-workflows#4647](https://github.com/awslabs/aidlc-workflows/issues/4647): \[Bug\]: switching .kiro from kiro-v2 to kiro deletes the team's MCP servers in…, opened 2026-12-24
+- [awslabs/aidlc-workflows#4646](https://github.com/awslabs/aidlc-workflows/issues/4646): \[Bug\]: an invalid .aidlc-source-paths.json is reported only as…, opened 2026-12-24
+- [awslabs/aidlc-workflows#4645](https://github.com/awslabs/aidlc-workflows/issues/4645): \[Bug\]: codekb-scope-diff skips tracked files that .gitignore also matches, so a stale…, opened 2026-12-24
 - [awslabs/aidlc-workflows#4628](https://github.com/awslabs/aidlc-workflows/issues/4628): \[Feature\]: Configurable knowledge/rule freshness defaults and lazy steering budget…, opened 2026-12-23
 - [Green-Software-Foundation/if-carmen#31](https://github.com/Green-Software-Foundation/if-carmen/issues/31): \[BUG\] Reports show 0 emissions and the daemon exits 0 when Impact Framework fails, opened 2026-12-23
-- [microsoft/apm#7676](https://github.com/microsoft/apm/issues/7676): \[FEATURE\] Grok Build target: deploy hooks \(.grok/hooks/\) and MCP servers…, opened 2026-12-22
-- [microsoft/apm#7675](https://github.com/microsoft/apm/issues/7675): \[FEATURE\] Deploy Antigravity rules and hooks at user scope \(\~/.gemini/config\), opened 2026-12-22
-- [youki-dev/youki#4024](https://github.com/youki-dev/youki/issues/4024): \[Bug\]: delete fails for a rootless container that has no cgroup of its own, opened 2026-12-22
 <!-- OPEN-ISSUES:END -->
 
 <details>
