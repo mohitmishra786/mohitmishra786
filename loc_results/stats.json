@@ -1,64 +1,64 @@
 {
-  "generated_at": "2026-12-23",
+  "generated_at": "2026-12-24",
   "total_repositories": 55,
-  "total_code_lines": 400241,
-  "total_files": 3163,
+  "total_code_lines": 416835,
+  "total_files": 3451,
   "languages": [
     {
       "language": "Python",
-      "files": 1073,
-      "blank": 34550,
-      "comment": 30343,
-      "code": 140735
+      "files": 1153,
+      "blank": 35507,
+      "comment": 30939,
+      "code": 145326
     },
     {
       "language": "TypeScript",
-      "files": 866,
-      "blank": 13306,
-      "comment": 8061,
-      "code": 99360
+      "files": 881,
+      "blank": 13397,
+      "comment": 8120,
+      "code": 100223
     },
     {
       "language": "Go",
-      "files": 212,
-      "blank": 4674,
-      "comment": 1168,
-      "code": 33909
+      "files": 244,
+      "blank": 5128,
+      "comment": 1516,
+      "code": 39033
     },
     {
       "language": "CSS",
       "files": 46,
-      "blank": 3728,
-      "comment": 616,
-      "code": 30499
+      "blank": 3729,
+      "comment": 624,
+      "code": 30517
     },
     {
       "language": "C",
-      "files": 234,
-      "blank": 4487,
-      "comment": 1683,
-      "code": 20466
+      "files": 318,
+      "blank": 4822,
+      "comment": 2154,
+      "code": 23474
     },
     {
       "language": "YAML",
-      "files": 192,
-      "blank": 3047,
-      "comment": 907,
-      "code": 16441
+      "files": 206,
+      "blank": 3103,
+      "comment": 939,
+      "code": 17461
     },
     {
       "language": "Rust",
-      "files": 68,
+      "files": 69,
       "blank": 1432,
       "comment": 1539,
-      "code": 15337
+      "code": 15340
     },
     {
       "language": "JavaScript",
-      "files": 111,
-      "blank": 1533,
-      "comment": 1228,
-      "code": 11063
+      "files": 112,
+      "blank": 1546,
+      "comment": 1237,
+      "code": 11139
     },
     {
       "language": "Swift",
@@ -70,9 +70,16 @@
     {
       "language": "HTML",
       "files": 76,
-      "blank": 872,
+      "blank": 876,
       "comment": 61,
-      "code": 7618
+      "code": 7626
+    },
+    {
+      "language": "Bourne Shell",
+      "files": 75,
+      "blank": 840,
+      "comment": 604,
+      "code": 4053
     },
     {
       "language": "SWIG",
@@ -82,13 +89,6 @@
       "code": 3765
     },
     {
-      "language": "Bourne Shell",
-      "files": 48,
-      "blank": 777,
-      "comment": 462,
-      "code": 3206
-    },
-    {
       "language": "Assembly",
       "files": 8,
       "blank": 221,
@@ -96,24 +96,24 @@
       "code": 1677
     },
     {
+      "language": "TOML",
+      "files": 41,
+      "blank": 250,
+      "comment": 168,
+      "code": 1513
+    },
+    {
       "language": "SQL",
       "files": 19,
       "blank": 357,
       "comment": 440,
       "code": 1484
-    },
-    {
-      "language": "SCSS",
-      "files": 10,
-      "blank": 234,
-      "comment": 102,
-      "code": 1093
     }
   ],
   "top_repos": [
     {
       "repo": "mohitmishra786/weirling",
-      "code": 57175
+      "code": 60175
     },
     {
       "repo": "mohitmishra786/neuro-code",
@@ -172,6 +172,10 @@
       "code": 8627
     },
     {
+      "repo": "mohitmishra786/distrolab",
+      "code": 8067
+    },
+    {
       "repo": "mohitmishra786/postgres-hackers-explorer",
       "code": 7630
     },
@@ -186,16 +190,12 @@
     {
       "repo": "mohitmishra786/CodeDocGen",
       "code": 6036
-    },
-    {
-      "repo": "mohitmishra786/cpp-proposals-tracker",
-      "code": 5758
     }
   ],
   "contributions": {
-    "prs": 190,
-    "added": 47056,
-    "removed": 4207,
+    "prs": 200,
+    "added": 51824,
+    "removed": 24538,
     "languages": [
       {
         "name": "Python",
@@ -203,19 +203,19 @@
         "removed": 687
       },
       {
-        "name": "TypeScript",
-        "added": 9134,
-        "removed": 879
+        "name": "Rust",
+        "added": 10737,
+        "removed": 1717
       },
       {
-        "name": "Rust",
-        "added": 7597,
-        "removed": 750
+        "name": "TypeScript",
+        "added": 9599,
+        "removed": 1463
       },
       {
         "name": "Other",
         "added": 4060,
-        "removed": 201
+        "removed": 202
       },
       {
         "name": "Dart",
@@ -224,8 +224,8 @@
       },
       {
         "name": "YAML",
-        "added": 1353,
-        "removed": 15
+        "added": 2447,
+        "removed": 2000
       },
       {
         "name": "Go",
@@ -254,13 +254,18 @@
       },
       {
         "name": "Shell",
-        "added": 164,
+        "added": 193,
         "removed": 2
       },
       {
         "name": "HTML",
         "added": 110,
         "removed": 0
+      },
+      {
+        "name": "JavaScript",
+        "added": 84,
+        "removed": 16815
       },
       {
         "name": "Ruby",
@@ -273,11 +278,6 @@
         "removed": 0
       },
       {
-        "name": "JavaScript",
-        "added": 57,
-        "removed": 28
-      },
-      {
         "name": "C/C++ Header",
         "added": 45,
         "removed": 73
@@ -288,6 +288,11 @@
         "removed": 11
       },
       {
+        "name": "TOML",
+        "added": 20,
+        "removed": 7
+      },
+      {
         "name": "SQL",
         "added": 16,
         "removed": 7
@@ -295,11 +300,6 @@
       {
         "name": "Swift",
         "added": 13,
-        "removed": 0
-      },
-      {
-        "name": "TOML",
-        "added": 7,
         "removed": 0
       },
       {
@@ -330,6 +330,11 @@
         "removed": 351
       },
       {
+        "name": "wattlint/watt-sampler",
+        "added": 3442,
+        "removed": 1370
+      },
+      {
         "name": "microsoft/apm",
         "added": 1982,
         "removed": 88
@@ -343,6 +348,11 @@
         "name": "iamd3vil/blobasaur",
         "added": 1387,
         "removed": 276
+      },
+      {
+        "name": "wattlint/energy-gate",
+        "added": 1310,
+        "removed": 18960
       },
       {
         "name": "edgcpp/compiler",
@@ -448,6 +458,11 @@
         "name": "kirodotdev/KiroCrew",
         "added": 19,
         "removed": 6
+      },
+      {
+        "name": "Green-Software-Foundation/if",
+        "added": 16,
+        "removed": 1
       },
       {
         "name": "jenkinsci/jenkins",

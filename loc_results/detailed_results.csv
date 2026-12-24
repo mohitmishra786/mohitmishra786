@@ -62,19 +62,37 @@ mohitmishra786/decoding-magic-of-compiler,HTML,4,26,0,126
 mohitmishra786/decoding-magic-of-compiler,YAML,3,16,8,97
 mohitmishra786/decoding-magic-of-compiler,Bourne Shell,2,21,22,68
 mohitmishra786/decoding-magic-of-compiler,Ruby,1,10,6,22
+mohitmishra786/distrolab,Go,32,454,348,5124
+mohitmishra786/distrolab,Bourne Shell,11,132,108,764
+mohitmishra786/distrolab,YAML,8,59,11,653
+mohitmishra786/distrolab,TypeScript,9,110,64,602
+mohitmishra786/distrolab,C,32,142,76,506
+mohitmishra786/distrolab,TOML,1,16,16,232
+mohitmishra786/distrolab,make,1,23,9,87
+mohitmishra786/distrolab,JavaScript,1,13,9,76
+mohitmishra786/distrolab,C/C++ Header,3,8,4,18
+mohitmishra786/distrolab,Rust,1,0,0,3
+mohitmishra786/distrolab,C++,1,1,0,2
 mohitmishra786/exploring-os,CSS,1,28,8,150
 mohitmishra786/exploring-os,HTML,7,13,3,132
 mohitmishra786/exploring-os,C,5,23,7,98
 mohitmishra786/exploring-os,YAML,1,4,3,22
 mohitmishra786/exploring-os,JavaScript,1,3,0,13
 mohitmishra786/exploring-os,make,1,6,7,8
-mohitmishra786/homebrew-tap,Ruby,2,12,6,94
+mohitmishra786/homebrew-tap,Ruby,3,18,9,135
+mohitmishra786/inside-the-machine,Python,47,415,288,1882
+mohitmishra786/inside-the-machine,C,19,116,69,728
+mohitmishra786/inside-the-machine,YAML,6,34,21,418
 mohitmishra786/inside-the-machine,HTML,7,28,0,257
+mohitmishra786/inside-the-machine,TOML,9,54,14,213
 mohitmishra786/inside-the-machine,SCSS,4,37,13,171
-mohitmishra786/inside-the-machine,YAML,2,18,12,97
+mohitmishra786/inside-the-machine,Bourne Shell,7,14,18,87
+mohitmishra786/inside-the-machine,C/C++ Header,2,22,3,67
+mohitmishra786/inside-the-machine,make,1,10,9,33
 mohitmishra786/inside-the-machine,Ruby,1,6,7,30
-mohitmishra786/inside-the-machine,Bourne Shell,1,8,6,14
+mohitmishra786/inside-the-machine,Dockerfile,1,1,8,28
 mohitmishra786/inside-the-machine,JavaScript,1,5,4,13
+mohitmishra786/inside-the-machine,Typst,1,0,1,3
 mohitmishra786/just-some-comparisions,Bourne Shell,1,12,4,83
 mohitmishra786/just-some-comparisions,Python,2,15,5,59
 mohitmishra786/just-some-comparisions,Java,1,4,1,26
@@ -91,12 +109,6 @@ mohitmishra786/KernelKafe,CSS,2,49,3,251
 mohitmishra786/KernelKafe,HTML,3,11,0,227
 mohitmishra786/kernelkafe-privacy,YAML,1,0,0,2
 mohitmishra786/LFN-Thoth-Mentorship,Jupyter Notebook,2,0,2,0
-mohitmishra786/linux-distro-setup-in-mac,TypeScript,9,110,64,602
-mohitmishra786/linux-distro-setup-in-mac,Bourne Shell,8,108,84,550
-mohitmishra786/linux-distro-setup-in-mac,C,25,135,69,480
-mohitmishra786/linux-distro-setup-in-mac,YAML,2,19,0,198
-mohitmishra786/linux-distro-setup-in-mac,make,1,23,9,87
-mohitmishra786/linux-distro-setup-in-mac,C/C++ Header,2,8,4,16
 mohitmishra786/low-level-dev-skills,CSS,1,120,6,654
 mohitmishra786/low-level-dev-skills,JavaScript,1,32,27,513
 mohitmishra786/low-level-dev-skills,HTML,1,15,0,190
@@ -203,11 +215,18 @@ mohitmishra786/strict,TOML,1,13,0,126
 mohitmishra786/strict,Go,1,18,1,87
 mohitmishra786/strict,Rust,1,12,0,74
 mohitmishra786/strict,TypeScript,1,9,0,51
+mohitmishra786/tensor-programming,C,58,212,395,2254
+mohitmishra786/tensor-programming,Python,23,143,90,833
+mohitmishra786/tensor-programming,Bourne Shell,16,23,86,371
+mohitmishra786/tensor-programming,YAML,6,16,19,345
 mohitmishra786/tensor-programming,CSS,2,50,14,332
+mohitmishra786/tensor-programming,C/C++ Header,9,74,83,282
 mohitmishra786/tensor-programming,SCSS,1,48,10,195
 mohitmishra786/tensor-programming,HTML,4,14,0,151
-mohitmishra786/tensor-programming,YAML,2,16,9,108
-mohitmishra786/tensor-programming,Bourne Shell,2,16,12,39
+mohitmishra786/tensor-programming,make,4,23,23,105
+mohitmishra786/tensor-programming,TOML,1,3,0,13
+mohitmishra786/tensor-programming,Lua,1,0,1,9
+mohitmishra786/tensor-programming,Typst,1,1,5,6
 mohitmishra786/TheCoreDump,C,4,94,20,450
 mohitmishra786/TheCoreDump,YAML,6,58,126,264
 mohitmishra786/TheCoreDump,HTML,4,38,16,259
@@ -231,13 +250,13 @@ mohitmishra786/vislab,Astro,6,17,4,372
 mohitmishra786/vislab,HTML,6,6,1,145
 mohitmishra786/vislab,CSS,2,2,0,22
 mohitmishra786/vislab,Ruby,1,2,0,10
-mohitmishra786/weirling,Python,415,9575,4655,41890
-mohitmishra786/weirling,TypeScript,146,1005,695,11759
-mohitmishra786/weirling,YAML,26,125,216,1557
-mohitmishra786/weirling,CSS,2,61,95,721
+mohitmishra786/weirling,Python,425,9974,4873,43766
+mohitmishra786/weirling,TypeScript,161,1096,754,12622
+mohitmishra786/weirling,YAML,26,125,218,1564
+mohitmishra786/weirling,CSS,2,62,103,739
+mohitmishra786/weirling,Bourne Shell,13,60,95,471
 mohitmishra786/weirling,JavaScript,8,45,64,423
-mohitmishra786/weirling,HTML,4,62,0,343
-mohitmishra786/weirling,Bourne Shell,9,34,63,243
+mohitmishra786/weirling,HTML,4,66,0,351
 mohitmishra786/weirling,Dockerfile,4,18,22,98
 mohitmishra786/weirling,TOML,3,18,28,69
 mohitmishra786/weirling,make,1,20,8,40
