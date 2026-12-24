@@ -67,11 +67,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Open PRs</b></summary>
 
 <!-- OPEN-PRS:START -->
+- [awslabs/aidlc-workflows#4650](https://github.com/awslabs/aidlc-workflows/pull/4650): fix\(codekb\): an edit to a tracked file that .gitignore also matches makes the CodeKB…, opened 2026-12-24
+- [awslabs/aidlc-workflows#4649](https://github.com/awslabs/aidlc-workflows/pull/4649): fix\(source\): a .aidlc-source-paths.json that cannot be used is said in the refusal and…, opened 2026-12-24
+- [awslabs/aidlc-workflows#4648](https://github.com/awslabs/aidlc-workflows/pull/4648): fix\(config\): switching .kiro from kiro-v2 to kiro keeps the team's MCP servers \(\#4647\), opened 2026-12-24
 - [awslabs/aidlc-workflows#4638](https://github.com/awslabs/aidlc-workflows/pull/4638): feat\(doctor\): doctor says how much instruction text each tool puts into every chat, and…, opened 2026-12-24
 - [Green-Software-Foundation/if-carmen#32](https://github.com/Green-Software-Foundation/if-carmen/pull/32): fix\(carbon-service\): raise Impact Framework errors from worker threads, opened 2026-12-23
-- [youki-dev/youki#4025](https://github.com/youki-dev/youki/pull/4025): fix\(libcontainer\): let delete kill a container left outside its cgroup, opened 2026-12-22
-- [youki-dev/youki#4023](https://github.com/youki-dev/youki/pull/4023): fix\(libcgroups\): fail when a rootless container cannot join an existing cgroup, opened 2026-12-22
-- [microsoft/apm#7673](https://github.com/microsoft/apm/pull/7673): feat\(antigravity\): deploy agents to .agents/agents with validated frontmatter, opened 2026-12-22
 <!-- OPEN-PRS:END -->
 
 </details>
@@ -80,11 +80,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Recently merged into my own repos</b></summary>
 
 <!-- RECENT-OWN-MERGES:START -->
-- [mohitmishra786/inside-the-machine#14](https://github.com/mohitmishra786/inside-the-machine/pull/14): Chapter 10: Optimised and disguised code, merged 2026-12-24
-- [mohitmishra786/decoding-magic-of-compiler#16](https://github.com/mohitmishra786/decoding-magic-of-compiler/pull/16): Add chapter 15, inlining and what it enables, merged 2026-12-24
-- [mohitmishra786/tensor-programming#7](https://github.com/mohitmishra786/tensor-programming/pull/7): Chapter 6: SIMD, one instruction at a time, merged 2026-12-24
-- [mohitmishra786/inside-the-machine#13](https://github.com/mohitmishra786/inside-the-machine/pull/13): Chapter 9: Unknown file formats and protocols, merged 2026-12-24
-- [mohitmishra786/decoding-magic-of-compiler#15](https://github.com/mohitmishra786/decoding-magic-of-compiler/pull/15): Rewrite the appendix as a checked reference, merged 2026-12-24
+- [mohitmishra786/understandingCompiler#4](https://github.com/mohitmishra786/understandingCompiler/pull/4): Chapter 3: connecting source code to assembly, merged 2026-12-24
+- [mohitmishra786/understandingCompiler#3](https://github.com/mohitmishra786/understandingCompiler/pull/3): Chapter 2: the toolkit, merged 2026-12-24
+- [mohitmishra786/understandingCompiler#2](https://github.com/mohitmishra786/understandingCompiler/pull/2): Chapter 1: how the processor works, merged 2026-12-24
+- [mohitmishra786/understandingCompiler#1](https://github.com/mohitmishra786/understandingCompiler/pull/1): Set up the new book, merged 2026-12-24
+- [mohitmishra786/tensor-programming#16](https://github.com/mohitmishra786/tensor-programming/pull/16): Chapter 13: a model that writes, merged 2026-12-24
 <!-- RECENT-OWN-MERGES:END -->
 
 </details>
