@@ -56,11 +56,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Recently merged PRs
 
 <!-- RECENT-PRS:START -->
+- [awslabs/aidlc-workflows#4648](https://github.com/awslabs/aidlc-workflows/pull/4648): fix\(config\): switching .kiro from kiro-v2 to kiro keeps the team's MCP servers \(\#4647\), merged 2026-12-25
 - [wattlint/watt-sampler#6](https://github.com/wattlint/watt-sampler/pull/6): build\(deps\): update crates and workflow actions, merged 2026-12-23
 - [wattlint/energy-gate#5](https://github.com/wattlint/energy-gate/pull/5): build\(deps\): update the build tools and release 0.2.1, merged 2026-12-23
 - [wattlint/energy-gate#4](https://github.com/wattlint/energy-gate/pull/4): build\(deps\): update the Actions libraries and vitest, merged 2026-12-23
 - [wattlint/watt-sampler#5](https://github.com/wattlint/watt-sampler/pull/5): docs: fix the security contact and remove the planning notes, merged 2026-12-23
-- [wattlint/energy-gate#2](https://github.com/wattlint/energy-gate/pull/2): Measure both versions in turns, and support runs without energy counters, merged 2026-12-23
 <!-- RECENT-PRS:END -->
 
 <details>
@@ -69,9 +69,9 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <!-- OPEN-PRS:START -->
 - [awslabs/aidlc-workflows#4650](https://github.com/awslabs/aidlc-workflows/pull/4650): fix\(codekb\): an edit to a tracked file that .gitignore also matches makes the CodeKB…, opened 2026-12-24
 - [awslabs/aidlc-workflows#4649](https://github.com/awslabs/aidlc-workflows/pull/4649): fix\(source\): a .aidlc-source-paths.json that cannot be used is named in plain words…, opened 2026-12-24
-- [awslabs/aidlc-workflows#4648](https://github.com/awslabs/aidlc-workflows/pull/4648): fix\(config\): switching .kiro from kiro-v2 to kiro keeps the team's MCP servers \(\#4647\), opened 2026-12-24
 - [awslabs/aidlc-workflows#4638](https://github.com/awslabs/aidlc-workflows/pull/4638): feat\(doctor\): doctor says how much instruction text each tool puts into every chat, and…, opened 2026-12-24
 - [Green-Software-Foundation/if-carmen#32](https://github.com/Green-Software-Foundation/if-carmen/pull/32): fix\(carbon-service\): raise Impact Framework errors from worker threads, opened 2026-12-23
+- [youki-dev/youki#4025](https://github.com/youki-dev/youki/pull/4025): fix\(libcontainer\): let delete kill a container left outside its cgroup, opened 2026-12-22
 <!-- OPEN-PRS:END -->
 
 </details>
@@ -80,11 +80,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Recently merged into my own repos</b></summary>
 
 <!-- RECENT-OWN-MERGES:START -->
+- [mohitmishra786/understandingCompiler#21](https://github.com/mohitmishra786/understandingCompiler/pull/21): Chapter 15: Compiler flags, merged 2026-12-25
+- [mohitmishra786/fearless-tensors#2](https://github.com/mohitmishra786/fearless-tensors/pull/2): Chapter 1: a tensor is a slice and some integers, merged 2026-12-25
+- [mohitmishra786/understandingCompiler#20](https://github.com/mohitmishra786/understandingCompiler/pull/20): Chapter 14: Link-time and profile-guided optimization, merged 2026-12-25
+- [mohitmishra786/fearless-tensors#1](https://github.com/mohitmishra786/fearless-tensors/pull/1): Setup: workspace, tools and one example, merged 2026-12-25
 - [mohitmishra786/understandingCompiler#19](https://github.com/mohitmishra786/understandingCompiler/pull/19): Chapter 13: Atomics and memory ordering, merged 2026-12-24
-- [mohitmishra786/understandingCompiler#16](https://github.com/mohitmishra786/understandingCompiler/pull/16): Chapter 12: Undefined behavior, merged 2026-12-24
-- [mohitmishra786/understandingCompiler#17](https://github.com/mohitmishra786/understandingCompiler/pull/17): Read parts 3 and 4 again, merged 2026-12-24
-- [mohitmishra786/understandingCompiler#15](https://github.com/mohitmishra786/understandingCompiler/pull/15): Chapter 11: Vectorization, merged 2026-12-24
-- [mohitmishra786/understandingCompiler#14](https://github.com/mohitmishra786/understandingCompiler/pull/14): Chapter 10: branches, merged 2026-12-24
 <!-- RECENT-OWN-MERGES:END -->
 
 </details>
@@ -92,22 +92,22 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Issues I've reported
 
 <!-- OPEN-ISSUES:START -->
-- [awslabs/aidlc-workflows#4647](https://github.com/awslabs/aidlc-workflows/issues/4647): \[Bug\]: switching .kiro from kiro-v2 to kiro deletes the team's MCP servers in…, opened 2026-12-24
 - [awslabs/aidlc-workflows#4646](https://github.com/awslabs/aidlc-workflows/issues/4646): \[Bug\]: an invalid .aidlc-source-paths.json is reported only as…, opened 2026-12-24
 - [awslabs/aidlc-workflows#4645](https://github.com/awslabs/aidlc-workflows/issues/4645): \[Bug\]: codekb-scope-diff skips tracked files that .gitignore also matches, so a stale…, opened 2026-12-24
 - [awslabs/aidlc-workflows#4628](https://github.com/awslabs/aidlc-workflows/issues/4628): \[Feature\]: Configurable knowledge/rule freshness defaults and lazy steering budget…, opened 2026-12-23
 - [Green-Software-Foundation/if-carmen#31](https://github.com/Green-Software-Foundation/if-carmen/issues/31): \[BUG\] Reports show 0 emissions and the daemon exits 0 when Impact Framework fails, opened 2026-12-23
+- [microsoft/apm#7676](https://github.com/microsoft/apm/issues/7676): \[FEATURE\] Grok Build target: deploy hooks \(.grok/hooks/\) and MCP servers…, opened 2026-12-22
 <!-- OPEN-ISSUES:END -->
 
 <details>
 <summary><b>Recently closed</b></summary>
 
 <!-- CLOSED-ISSUES:START -->
+- [awslabs/aidlc-workflows#4647](https://github.com/awslabs/aidlc-workflows/issues/4647): \[Bug\]: switching .kiro from kiro-v2 to kiro deletes the team's MCP servers in…, resolved 2026-12-25
 - [Green-Software-Foundation/if#1181](https://github.com/Green-Software-Foundation/if/issues/1181): if-run crashes on Linux when lsb\_release is not installed, resolved 2026-12-23
 - [youki-dev/youki#3965](https://github.com/youki-dev/youki/issues/3965): \[Bug\]: youki exec ignores the container's process settings \(user, cwd, umask, rlimits…, resolved 2026-12-21
 - [AmadeusITGroup/ai-primitives-hub#728](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/728): \[Bug\]: install from an \`awesome-copilot\` source ignores \`config.branch\`, resolved 2026-12-17
 - [AmadeusITGroup/ai-primitives-hub#767](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/767): uninstall deletes a file another bundle gave up with --force, leaving that bundle…, resolved 2026-12-17
-- [AmadeusITGroup/ai-primitives-hub#765](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/765): VS Code extension: let the user choose which file to keep when an install finds a…, resolved 2026-12-17
 <!-- CLOSED-ISSUES:END -->
 
 </details>
