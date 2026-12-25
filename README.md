@@ -41,8 +41,8 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <!-- FEATURED-CONTRIBUTIONS:START -->
 | Repository | What I worked on | Merged PRs | Stars |
 |---|---|---:|---:|
-| [flutter/flutter](https://github.com/flutter/flutter) | \[flutter\_tools\] Find Chromium on Linux when google-chrome is not on the PATH | [1](https://github.com/flutter/flutter/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 181.7k |
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 140.5k |
+| [flutter/flutter](https://github.com/flutter/flutter) | \[flutter\_tools\] Find Chromium on Linux when google-chrome is not on the PATH | [1](https://github.com/flutter/flutter/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 181.8k |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 140.6k |
 | [llvm/llvm-project](https://github.com/llvm/llvm-project) | \[clang\] Convert to a C23 enum with bool underlying type like bool | [1](https://github.com/llvm/llvm-project/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 42k |
 | [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) | Set page title on the build's Recorded Fingerprints page | [1](https://github.com/jenkinsci/jenkins/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 26.9k |
 | [systemd/systemd](https://github.com/systemd/systemd) | man: document all LoadState values | [3](https://github.com/systemd/systemd/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 17.2k |
@@ -68,7 +68,7 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 
 <!-- OPEN-PRS:START -->
 - [awslabs/aidlc-workflows#4650](https://github.com/awslabs/aidlc-workflows/pull/4650): fix\(codekb\): an edit to a tracked file that .gitignore also matches makes the CodeKB…, opened 2026-12-24
-- [awslabs/aidlc-workflows#4649](https://github.com/awslabs/aidlc-workflows/pull/4649): fix\(source\): a .aidlc-source-paths.json that cannot be used is said in the refusal and…, opened 2026-12-24
+- [awslabs/aidlc-workflows#4649](https://github.com/awslabs/aidlc-workflows/pull/4649): fix\(source\): a .aidlc-source-paths.json that cannot be used is named in plain words…, opened 2026-12-24
 - [awslabs/aidlc-workflows#4648](https://github.com/awslabs/aidlc-workflows/pull/4648): fix\(config\): switching .kiro from kiro-v2 to kiro keeps the team's MCP servers \(\#4647\), opened 2026-12-24
 - [awslabs/aidlc-workflows#4638](https://github.com/awslabs/aidlc-workflows/pull/4638): feat\(doctor\): doctor says how much instruction text each tool puts into every chat, and…, opened 2026-12-24
 - [Green-Software-Foundation/if-carmen#32](https://github.com/Green-Software-Foundation/if-carmen/pull/32): fix\(carbon-service\): raise Impact Framework errors from worker threads, opened 2026-12-23
@@ -80,11 +80,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Recently merged into my own repos</b></summary>
 
 <!-- RECENT-OWN-MERGES:START -->
-- [mohitmishra786/understandingCompiler#4](https://github.com/mohitmishra786/understandingCompiler/pull/4): Chapter 3: connecting source code to assembly, merged 2026-12-24
-- [mohitmishra786/understandingCompiler#3](https://github.com/mohitmishra786/understandingCompiler/pull/3): Chapter 2: the toolkit, merged 2026-12-24
-- [mohitmishra786/understandingCompiler#2](https://github.com/mohitmishra786/understandingCompiler/pull/2): Chapter 1: how the processor works, merged 2026-12-24
-- [mohitmishra786/understandingCompiler#1](https://github.com/mohitmishra786/understandingCompiler/pull/1): Set up the new book, merged 2026-12-24
-- [mohitmishra786/tensor-programming#16](https://github.com/mohitmishra786/tensor-programming/pull/16): Chapter 13: a model that writes, merged 2026-12-24
+- [mohitmishra786/understandingCompiler#19](https://github.com/mohitmishra786/understandingCompiler/pull/19): Chapter 13: Atomics and memory ordering, merged 2026-12-24
+- [mohitmishra786/understandingCompiler#16](https://github.com/mohitmishra786/understandingCompiler/pull/16): Chapter 12: Undefined behavior, merged 2026-12-24
+- [mohitmishra786/understandingCompiler#17](https://github.com/mohitmishra786/understandingCompiler/pull/17): Read parts 3 and 4 again, merged 2026-12-24
+- [mohitmishra786/understandingCompiler#15](https://github.com/mohitmishra786/understandingCompiler/pull/15): Chapter 11: Vectorization, merged 2026-12-24
+- [mohitmishra786/understandingCompiler#14](https://github.com/mohitmishra786/understandingCompiler/pull/14): Chapter 10: branches, merged 2026-12-24
 <!-- RECENT-OWN-MERGES:END -->
 
 </details>
