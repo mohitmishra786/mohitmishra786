@@ -56,22 +56,27 @@ mohitmishra786/cpp-proposals-tracker,CSS,1,61,0,261
 mohitmishra786/cpp-proposals-tracker,SQL,1,25,37,213
 mohitmishra786/cpp-proposals-tracker,YAML,1,10,0,87
 mohitmishra786/cpp-proposals-tracker,JavaScript,3,6,2,25
-mohitmishra786/decoding-magic-of-compiler,CSS,1,41,7,187
-mohitmishra786/decoding-magic-of-compiler,SCSS,1,41,7,187
-mohitmishra786/decoding-magic-of-compiler,HTML,4,26,0,126
-mohitmishra786/decoding-magic-of-compiler,YAML,3,16,8,97
-mohitmishra786/decoding-magic-of-compiler,Bourne Shell,2,21,22,68
-mohitmishra786/decoding-magic-of-compiler,Ruby,1,10,6,22
-mohitmishra786/distrolab,Go,32,454,348,5124
-mohitmishra786/distrolab,Bourne Shell,11,132,108,764
-mohitmishra786/distrolab,YAML,8,59,11,653
-mohitmishra786/distrolab,TypeScript,9,110,64,602
-mohitmishra786/distrolab,C,32,142,76,506
-mohitmishra786/distrolab,TOML,1,16,16,232
-mohitmishra786/distrolab,make,1,23,9,87
-mohitmishra786/distrolab,JavaScript,1,13,9,76
+mohitmishra786/decoding-magic-of-compiler-code,Assembly,1074,0,2219,25235
+mohitmishra786/decoding-magic-of-compiler-code,C,419,731,1221,7666
+mohitmishra786/decoding-magic-of-compiler-code,TOML,1,591,33,4102
+mohitmishra786/decoding-magic-of-compiler-code,Rust,39,57,145,572
+mohitmishra786/decoding-magic-of-compiler-code,Python,5,80,57,536
+mohitmishra786/decoding-magic-of-compiler-code,Go,20,93,67,476
+mohitmishra786/decoding-magic-of-compiler-code,Bourne Shell,35,6,49,465
+mohitmishra786/decoding-magic-of-compiler-code,C++,19,73,64,445
+mohitmishra786/decoding-magic-of-compiler-code,C/C++ Header,10,32,41,284
+mohitmishra786/decoding-magic-of-compiler-code,YAML,2,2,1,71
+mohitmishra786/decoding-magic-of-compiler-code,Dockerfile,1,2,2,32
+mohitmishra786/decoding-magic-of-compiler-code,make,1,10,7,25
+mohitmishra786/distrolab,Go,34,460,357,5208
+mohitmishra786/distrolab,TypeScript,12,123,146,1117
+mohitmishra786/distrolab,YAML,10,62,22,734
+mohitmishra786/distrolab,C,36,146,77,531
+mohitmishra786/distrolab,Bourne Shell,4,26,27,233
+mohitmishra786/distrolab,TOML,2,16,16,233
+mohitmishra786/distrolab,JavaScript,5,23,16,158
 mohitmishra786/distrolab,C/C++ Header,3,8,4,18
-mohitmishra786/distrolab,Rust,1,0,0,3
+mohitmishra786/distrolab,Rust,2,0,0,7
 mohitmishra786/distrolab,C++,1,1,0,2
 mohitmishra786/exploring-os,CSS,1,28,8,150
 mohitmishra786/exploring-os,HTML,7,13,3,132
@@ -80,19 +85,22 @@ mohitmishra786/exploring-os,YAML,1,4,3,22
 mohitmishra786/exploring-os,JavaScript,1,3,0,13
 mohitmishra786/exploring-os,make,1,6,7,8
 mohitmishra786/homebrew-tap,Ruby,3,18,9,135
-mohitmishra786/inside-the-machine,Python,47,415,288,1882
-mohitmishra786/inside-the-machine,C,19,116,69,728
-mohitmishra786/inside-the-machine,YAML,6,34,21,418
-mohitmishra786/inside-the-machine,HTML,7,28,0,257
-mohitmishra786/inside-the-machine,TOML,9,54,14,213
-mohitmishra786/inside-the-machine,SCSS,4,37,13,171
-mohitmishra786/inside-the-machine,Bourne Shell,7,14,18,87
-mohitmishra786/inside-the-machine,C/C++ Header,2,22,3,67
-mohitmishra786/inside-the-machine,make,1,10,9,33
-mohitmishra786/inside-the-machine,Ruby,1,6,7,30
-mohitmishra786/inside-the-machine,Dockerfile,1,1,8,28
-mohitmishra786/inside-the-machine,JavaScript,1,5,4,13
-mohitmishra786/inside-the-machine,Typst,1,0,1,3
+mohitmishra786/inside-the-machine,Python,150,1578,1033,5350
+mohitmishra786/inside-the-machine,C,75,545,356,3162
+mohitmishra786/inside-the-machine,TOML,42,212,52,677
+mohitmishra786/inside-the-machine,YAML,3,18,10,268
+mohitmishra786/inside-the-machine,C/C++ Header,14,48,37,237
+mohitmishra786/inside-the-machine,Dockerfile,1,14,24,123
+mohitmishra786/inside-the-machine,Java,3,10,19,112
+mohitmishra786/inside-the-machine,C++,2,16,7,87
+mohitmishra786/inside-the-machine,Go,3,15,18,76
+mohitmishra786/inside-the-machine,Rust,2,10,6,73
+mohitmishra786/inside-the-machine,Bourne Shell,15,3,18,69
+mohitmishra786/inside-the-machine,make,1,8,9,26
+mohitmishra786/inside-the-machine,Linker Script,2,0,2,23
+mohitmishra786/inside-the-machine,JavaScript,1,2,3,16
+mohitmishra786/inside-the-machine,HTML,1,0,0,5
+mohitmishra786/inside-the-machine,INI,1,0,0,4
 mohitmishra786/just-some-comparisions,Bourne Shell,1,12,4,83
 mohitmishra786/just-some-comparisions,Python,2,15,5,59
 mohitmishra786/just-some-comparisions,Java,1,4,1,26
@@ -215,18 +223,13 @@ mohitmishra786/strict,TOML,1,13,0,126
 mohitmishra786/strict,Go,1,18,1,87
 mohitmishra786/strict,Rust,1,12,0,74
 mohitmishra786/strict,TypeScript,1,9,0,51
-mohitmishra786/tensor-programming,C,58,212,395,2254
-mohitmishra786/tensor-programming,Python,23,143,90,833
-mohitmishra786/tensor-programming,Bourne Shell,16,23,86,371
-mohitmishra786/tensor-programming,YAML,6,16,19,345
-mohitmishra786/tensor-programming,CSS,2,50,14,332
-mohitmishra786/tensor-programming,C/C++ Header,9,74,83,282
-mohitmishra786/tensor-programming,SCSS,1,48,10,195
-mohitmishra786/tensor-programming,HTML,4,14,0,151
-mohitmishra786/tensor-programming,make,4,23,23,105
-mohitmishra786/tensor-programming,TOML,1,3,0,13
-mohitmishra786/tensor-programming,Lua,1,0,1,9
-mohitmishra786/tensor-programming,Typst,1,1,5,6
+mohitmishra786/tensor-programming,C,287,1115,1854,13195
+mohitmishra786/tensor-programming,C/C++ Header,47,307,416,1354
+mohitmishra786/tensor-programming,Bourne Shell,43,30,204,995
+mohitmishra786/tensor-programming,make,17,63,63,348
+mohitmishra786/tensor-programming,YAML,3,0,11,214
+mohitmishra786/tensor-programming,Python,1,14,10,55
+mohitmishra786/tensor-programming,Linker Script,1,0,2,17
 mohitmishra786/TheCoreDump,C,4,94,20,450
 mohitmishra786/TheCoreDump,YAML,6,58,126,264
 mohitmishra786/TheCoreDump,HTML,4,38,16,259
@@ -234,8 +237,28 @@ mohitmishra786/TheCoreDump,JavaScript,1,15,8,138
 mohitmishra786/TheCoreDump,Bourne Shell,3,26,18,117
 mohitmishra786/TheCoreDump,INI,1,4,0,15
 mohitmishra786/TheCoreDump,Ruby,1,4,2,8
+mohitmishra786/understandingCompiler,Assembly,931,0,2055,13598
+mohitmishra786/understandingCompiler,C,518,785,1215,8240
+mohitmishra786/understandingCompiler,TOML,3,479,28,3659
+mohitmishra786/understandingCompiler,Python,109,482,223,2996
+mohitmishra786/understandingCompiler,Go,38,187,126,836
+mohitmishra786/understandingCompiler,Rust,68,84,137,747
+mohitmishra786/understandingCompiler,C++,44,98,101,570
+mohitmishra786/understandingCompiler,Bourne Shell,21,1,39,336
+mohitmishra786/understandingCompiler,C/C++ Header,25,36,50,335
+mohitmishra786/understandingCompiler,YAML,5,6,5,308
+mohitmishra786/understandingCompiler,Zig,36,28,60,288
+mohitmishra786/understandingCompiler,Typst,1,21,15,204
+mohitmishra786/understandingCompiler,Dockerfile,3,2,6,79
+mohitmishra786/understandingCompiler,CUDA,2,8,5,78
+mohitmishra786/understandingCompiler,CSS,1,9,8,58
+mohitmishra786/understandingCompiler,make,2,26,12,56
+mohitmishra786/understandingCompiler,C#,1,5,5,37
+mohitmishra786/understandingCompiler,MSBuild script,1,0,0,9
 mohitmishra786/UnderTheHood,HTML,1,59,2,684
-mohitmishra786/underTheHoodOfExecutables,HTML,1,33,2,257
+mohitmishra786/underTheHoodOfExecutables,HTML,1,34,2,261
+mohitmishra786/underTheHoodOfExecutables,YAML,1,5,3,67
+mohitmishra786/underTheHoodOfExecutables,Bourne Shell,1,13,10,32
 mohitmishra786/underTheHoodOfExecutables,C,2,4,1,18
 mohitmishra786/undertow,Rust,65,1416,1538,15233
 mohitmishra786/undertow,YAML,14,40,29,629

@@ -1,64 +1,78 @@
 {
-  "generated_at": "2026-12-24",
-  "total_repositories": 55,
-  "total_code_lines": 416835,
-  "total_files": 3451,
+  "generated_at": "2026-12-25",
+  "total_repositories": 56,
+  "total_code_lines": 506428,
+  "total_files": 7368,
   "languages": [
     {
       "language": "Python",
-      "files": 1153,
-      "blank": 35507,
-      "comment": 30939,
-      "code": 145326
+      "files": 1348,
+      "blank": 37103,
+      "comment": 31884,
+      "code": 151548
     },
     {
       "language": "TypeScript",
-      "files": 881,
-      "blank": 13397,
-      "comment": 8120,
-      "code": 100223
-    },
-    {
-      "language": "Go",
-      "files": 244,
-      "blank": 5128,
-      "comment": 1516,
-      "code": 39033
-    },
-    {
-      "language": "CSS",
-      "files": 46,
-      "blank": 3729,
-      "comment": 624,
-      "code": 30517
+      "files": 884,
+      "blank": 13410,
+      "comment": 8202,
+      "code": 100738
     },
     {
       "language": "C",
-      "files": 318,
-      "blank": 4822,
-      "comment": 2154,
-      "code": 23474
+      "files": 1544,
+      "blank": 7674,
+      "comment": 6337,
+      "code": 52780
+    },
+    {
+      "language": "Assembly",
+      "files": 2013,
+      "blank": 221,
+      "comment": 4423,
+      "code": 40510
+    },
+    {
+      "language": "Go",
+      "files": 307,
+      "blank": 5429,
+      "comment": 1736,
+      "code": 40505
+    },
+    {
+      "language": "CSS",
+      "files": 44,
+      "blank": 3647,
+      "comment": 611,
+      "code": 30056
     },
     {
       "language": "YAML",
-      "files": 206,
-      "blank": 3103,
-      "comment": 939,
-      "code": 17461
+      "files": 207,
+      "blank": 3071,
+      "comment": 932,
+      "code": 17610
     },
     {
       "language": "Rust",
-      "files": 69,
-      "blank": 1432,
-      "comment": 1539,
-      "code": 15340
+      "files": 179,
+      "blank": 1583,
+      "comment": 1827,
+      "code": 16736
     },
     {
       "language": "JavaScript",
-      "files": 112,
-      "blank": 1546,
-      "comment": 1237,
-      "code": 11139
+      "files": 116,
+      "blank": 1553,
+      "comment": 1243,
+      "code": 11224
+    },
+    {
+      "language": "TOML",
+      "files": 78,
+      "blank": 1475,
+      "comment": 267,
+      "code": 9726
     },
     {
       "language": "Swift",
@@ -69,17 +83,17 @@
     },
     {
       "language": "HTML",
-      "files": 76,
-      "blank": 876,
+      "files": 62,
+      "blank": 809,
       "comment": 61,
-      "code": 7626
+      "code": 7101
     },
     {
       "language": "Bourne Shell",
-      "files": 75,
-      "blank": 840,
-      "comment": 604,
-      "code": 4053
+      "files": 158,
+      "blank": 729,
+      "comment": 717,
+      "code": 4893
     },
     {
       "language": "SWIG",
@@ -89,25 +103,11 @@
       "code": 3765
     },
     {
-      "language": "Assembly",
-      "files": 8,
-      "blank": 221,
-      "comment": 149,
-      "code": 1677
-    },
-    {
-      "language": "TOML",
-      "files": 41,
-      "blank": 250,
-      "comment": 168,
-      "code": 1513
-    },
-    {
-      "language": "SQL",
-      "files": 19,
-      "blank": 357,
-      "comment": 440,
-      "code": 1484
+      "language": "C/C++ Header",
+      "files": 116,
+      "blank": 493,
+      "comment": 562,
+      "code": 2509
     }
   ],
   "top_repos": [
@@ -120,8 +120,16 @@
       "code": 46659
     },
     {
+      "repo": "mohitmishra786/decoding-magic-of-compiler-code",
+      "code": 39909
+    },
+    {
       "repo": "mohitmishra786/matchquill",
       "code": 39245
+    },
+    {
+      "repo": "mohitmishra786/understandingCompiler",
+      "code": 32434
     },
     {
       "repo": "mohitmishra786/aurora-dev",
@@ -144,6 +152,10 @@
       "code": 16335
     },
     {
+      "repo": "mohitmishra786/tensor-programming",
+      "code": 16178
+    },
+    {
       "repo": "mohitmishra786/BitsAndBytes",
       "code": 14927
     },
@@ -154,6 +166,10 @@
     {
       "repo": "mohitmishra786/writ",
       "code": 12933
+    },
+    {
+      "repo": "mohitmishra786/inside-the-machine",
+      "code": 10308
     },
     {
       "repo": "mohitmishra786/yt-setup",
@@ -173,23 +189,7 @@
     },
     {
       "repo": "mohitmishra786/distrolab",
-      "code": 8067
-    },
-    {
-      "repo": "mohitmishra786/postgres-hackers-explorer",
-      "code": 7630
-    },
-    {
-      "repo": "mohitmishra786/repo2video",
-      "code": 6997
-    },
-    {
-      "repo": "mohitmishra786/never",
-      "code": 6610
-    },
-    {
-      "repo": "mohitmishra786/CodeDocGen",
-      "code": 6036
+      "code": 8241
     }
   ],
   "contributions": {
