@@ -80,11 +80,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Recently merged into my own repos</b></summary>
 
 <!-- RECENT-OWN-MERGES:START -->
-- [mohitmishra786/fearless-tensors#13](https://github.com/mohitmishra786/fearless-tensors/pull/13): Chapter 10: Threads that cannot race, merged 2026-12-25
-- [mohitmishra786/fearless-tensors#12](https://github.com/mohitmishra786/fearless-tensors/pull/12): Review of part 2, merged 2026-12-25
-- [mohitmishra786/fearless-tensors#11](https://github.com/mohitmishra786/fearless-tensors/pull/11): Chapter 9: the micro-kernel, merged 2026-12-25
-- [mohitmishra786/understandingCompiler-book#30](https://github.com/mohitmishra786/understandingCompiler-book/pull/30): A PDF and a Word file for each chapter, merged 2026-12-25
-- [mohitmishra786/fearless-tensors#10](https://github.com/mohitmishra786/fearless-tensors/pull/10): Chapter 8: SIMD without fear, merged 2026-12-25
+- [mohitmishra786/fearless-tensors#27](https://github.com/mohitmishra786/fearless-tensors/pull/27): Appendix D: Every unsafe block, merged 2026-12-25
+- [mohitmishra786/fearless-tensors#26](https://github.com/mohitmishra786/fearless-tensors/pull/26): Appendix B: Wider vectors and nightly Rust, merged 2026-12-25
+- [mohitmishra786/fearless-tensors#25](https://github.com/mohitmishra786/fearless-tensors/pull/25): Appendix A: in the browser, merged 2026-12-25
+- [mohitmishra786/fearless-tensors#24](https://github.com/mohitmishra786/fearless-tensors/pull/24): Appendix C: training a small network, merged 2026-12-25
+- [mohitmishra786/fearless-tensors#23](https://github.com/mohitmishra786/fearless-tensors/pull/23): Review part 4, merged 2026-12-25
 <!-- RECENT-OWN-MERGES:END -->
 
 </details>
