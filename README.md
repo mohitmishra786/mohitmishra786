@@ -42,7 +42,7 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 | Repository | What I worked on | Merged PRs | Stars |
 |---|---|---:|---:|
 | [flutter/flutter](https://github.com/flutter/flutter) | \[flutter\_tools\] Find Chromium on Linux when google-chrome is not on the PATH | [1](https://github.com/flutter/flutter/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 181.8k |
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 140.6k |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 140.7k |
 | [llvm/llvm-project](https://github.com/llvm/llvm-project) | \[clang\] Convert to a C23 enum with bool underlying type like bool | [1](https://github.com/llvm/llvm-project/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 42k |
 | [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) | Set page title on the build's Recorded Fingerprints page | [1](https://github.com/jenkinsci/jenkins/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 26.9k |
 | [systemd/systemd](https://github.com/systemd/systemd) | man: document all LoadState values | [3](https://github.com/systemd/systemd/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 17.2k |
@@ -80,11 +80,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Recently merged into my own repos</b></summary>
 
 <!-- RECENT-OWN-MERGES:START -->
-- [mohitmishra786/understandingCompiler#21](https://github.com/mohitmishra786/understandingCompiler/pull/21): Chapter 15: Compiler flags, merged 2026-12-25
-- [mohitmishra786/fearless-tensors#2](https://github.com/mohitmishra786/fearless-tensors/pull/2): Chapter 1: a tensor is a slice and some integers, merged 2026-12-25
-- [mohitmishra786/understandingCompiler#20](https://github.com/mohitmishra786/understandingCompiler/pull/20): Chapter 14: Link-time and profile-guided optimization, merged 2026-12-25
-- [mohitmishra786/fearless-tensors#1](https://github.com/mohitmishra786/fearless-tensors/pull/1): Setup: workspace, tools and one example, merged 2026-12-25
-- [mohitmishra786/understandingCompiler#19](https://github.com/mohitmishra786/understandingCompiler/pull/19): Chapter 13: Atomics and memory ordering, merged 2026-12-24
+- [mohitmishra786/fearless-tensors#13](https://github.com/mohitmishra786/fearless-tensors/pull/13): Chapter 10: Threads that cannot race, merged 2026-12-25
+- [mohitmishra786/fearless-tensors#12](https://github.com/mohitmishra786/fearless-tensors/pull/12): Review of part 2, merged 2026-12-25
+- [mohitmishra786/fearless-tensors#11](https://github.com/mohitmishra786/fearless-tensors/pull/11): Chapter 9: the micro-kernel, merged 2026-12-25
+- [mohitmishra786/understandingCompiler-book#30](https://github.com/mohitmishra786/understandingCompiler-book/pull/30): A PDF and a Word file for each chapter, merged 2026-12-25
+- [mohitmishra786/fearless-tensors#10](https://github.com/mohitmishra786/fearless-tensors/pull/10): Chapter 8: SIMD without fear, merged 2026-12-25
 <!-- RECENT-OWN-MERGES:END -->
 
 </details>
