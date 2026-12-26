@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-26T00:53:47Z",
+  "generated_at": "2026-12-26T06:50:30Z",
   "username": "mohitmishra786",
-  "total_merged_prs": 246,
+  "total_merged_prs": 247,
   "total_repos": 38,
   "repos": [
     {
       "repo": "flutter/flutter",
       "url": "https://github.com/flutter/flutter",
-      "stars": 181787,
+      "stars": 181802,
       "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
       "language": "Dart",
       "merged_prs": 1,
@@ -24,7 +24,7 @@
     {
       "repo": "ggml-org/llama.cpp",
       "url": "https://github.com/ggml-org/llama.cpp",
-      "stars": 140704,
+      "stars": 140734,
       "description": "LLM inference in C/C++",
       "language": "C++",
       "merged_prs": 1,
@@ -41,7 +41,7 @@
     {
       "repo": "llvm/llvm-project",
       "url": "https://github.com/llvm/llvm-project",
-      "stars": 41981,
+      "stars": 41989,
       "description": "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.",
       "language": "LLVM",
       "merged_prs": 1,
@@ -58,7 +58,7 @@
     {
       "repo": "jenkinsci/jenkins",
       "url": "https://github.com/jenkinsci/jenkins",
-      "stars": 26866,
+      "stars": 26867,
       "description": "Jenkins automation server",
       "language": "Java",
       "merged_prs": 1,
@@ -75,7 +75,7 @@
     {
       "repo": "systemd/systemd",
       "url": "https://github.com/systemd/systemd",
-      "stars": 17175,
+      "stars": 17177,
       "description": "The systemd System and Service Manager ",
       "language": "C",
       "merged_prs": 3,
@@ -92,7 +92,7 @@
     {
       "repo": "winsw/winsw",
       "url": "https://github.com/winsw/winsw",
-      "stars": 14556,
+      "stars": 14557,
       "description": "A wrapper executable that can run any executable as a Windows service, in a permissive license.",
       "language": "C#",
       "merged_prs": 12,
@@ -109,7 +109,7 @@
     {
       "repo": "microsoft/mimalloc",
       "url": "https://github.com/microsoft/mimalloc",
-      "stars": 13658,
+      "stars": 13659,
       "description": "mimalloc is a compact general purpose allocator with excellent performance.",
       "language": "C",
       "merged_prs": 2,
@@ -126,7 +126,7 @@
     {
       "repo": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "stars": 8293,
+      "stars": 8296,
       "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
       "language": "Rust",
       "merged_prs": 46,
@@ -160,24 +160,24 @@
     {
       "repo": "awslabs/aidlc-workflows",
       "url": "https://github.com/awslabs/aidlc-workflows",
-      "stars": 7438,
+      "stars": 7465,
       "description": "AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents",
       "language": "TypeScript",
-      "merged_prs": 1,
+      "merged_prs": 2,
       "merged_prs_url": "https://github.com/awslabs/aidlc-workflows/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786",
-      "summary": "fix(config): switching .kiro from kiro-v2 to kiro keeps the team's MCP servers (#4647)",
+      "summary": "fix(source): a .aidlc-source-paths.json that cannot be used is named in plain words (#4646)",
       "featured": false,
       "latest_pr": {
-        "number": 4648,
-        "title": "fix(config): switching .kiro from kiro-v2 to kiro keeps the team's MCP servers (#4647)",
-        "url": "https://github.com/awslabs/aidlc-workflows/pull/4648",
-        "merged_at": "2026-12-25"
+        "number": 4649,
+        "title": "fix(source): a .aidlc-source-paths.json that cannot be used is named in plain words (#4646)",
+        "url": "https://github.com/awslabs/aidlc-workflows/pull/4649",
+        "merged_at": "2026-12-26"
       }
     },
     {
       "repo": "kirodotdev/KiroCrew",
       "url": "https://github.com/kirodotdev/KiroCrew",
-      "stars": 5541,
+      "stars": 5544,
       "description": "A persistent workspace for development work that self-improves and continues beyond one session.",
       "language": "Python",
       "merged_prs": 1,
@@ -228,7 +228,7 @@
     {
       "repo": "perses/perses",
       "url": "https://github.com/perses/perses",
-      "stars": 2610,
+      "stars": 2611,
       "description": "The CNCF sandbox for observability visualisation. Supports Prometheus, Tempo, Loki, Pyroscope, and more!",
       "language": "Go",
       "merged_prs": 1,
