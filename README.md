@@ -56,11 +56,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Recently merged PRs
 
 <!-- RECENT-PRS:START -->
+- [wattlint/watt-sampler#7](https://github.com/wattlint/watt-sampler/pull/7): ci: fix flaky macOS tests and a clippy error, merged 2026-12-25
 - [awslabs/aidlc-workflows#4648](https://github.com/awslabs/aidlc-workflows/pull/4648): fix\(config\): switching .kiro from kiro-v2 to kiro keeps the team's MCP servers \(\#4647\), merged 2026-12-25
 - [wattlint/watt-sampler#6](https://github.com/wattlint/watt-sampler/pull/6): build\(deps\): update crates and workflow actions, merged 2026-12-23
 - [wattlint/energy-gate#5](https://github.com/wattlint/energy-gate/pull/5): build\(deps\): update the build tools and release 0.2.1, merged 2026-12-23
 - [wattlint/energy-gate#4](https://github.com/wattlint/energy-gate/pull/4): build\(deps\): update the Actions libraries and vitest, merged 2026-12-23
-- [wattlint/watt-sampler#5](https://github.com/wattlint/watt-sampler/pull/5): docs: fix the security contact and remove the planning notes, merged 2026-12-23
 <!-- RECENT-PRS:END -->
 
 <details>
@@ -80,11 +80,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Recently merged into my own repos</b></summary>
 
 <!-- RECENT-OWN-MERGES:START -->
-- [mohitmishra786/fearless-tensors#27](https://github.com/mohitmishra786/fearless-tensors/pull/27): Appendix D: Every unsafe block, merged 2026-12-25
-- [mohitmishra786/fearless-tensors#26](https://github.com/mohitmishra786/fearless-tensors/pull/26): Appendix B: Wider vectors and nightly Rust, merged 2026-12-25
-- [mohitmishra786/fearless-tensors#25](https://github.com/mohitmishra786/fearless-tensors/pull/25): Appendix A: in the browser, merged 2026-12-25
-- [mohitmishra786/fearless-tensors#24](https://github.com/mohitmishra786/fearless-tensors/pull/24): Appendix C: training a small network, merged 2026-12-25
-- [mohitmishra786/fearless-tensors#23](https://github.com/mohitmishra786/fearless-tensors/pull/23): Review part 4, merged 2026-12-25
+- [mohitmishra786/understandingCompiler#1](https://github.com/mohitmishra786/understandingCompiler/pull/1): Add three examples, and Compiler Explorer links for the exercises, merged 2026-12-25
+- [mohitmishra786/distrolab#34](https://github.com/mohitmishra786/distrolab/pull/34): Use distrolab 1.1.1 in the action and the extension, merged 2026-12-24
+- [mohitmishra786/underTheHoodOfExecutables#3](https://github.com/mohitmishra786/underTheHoodOfExecutables/pull/3): Add an appendix about the differences between distributions, merged 2026-12-24
+- [mohitmishra786/distrolab#33](https://github.com/mohitmishra786/distrolab/pull/33): Test the extension from the Marketplace, merged 2026-12-24
+- [mohitmishra786/distrolab#32](https://github.com/mohitmishra786/distrolab/pull/32): Test the published action, update the progress file, merged 2026-12-24
 <!-- RECENT-OWN-MERGES:END -->
 
 </details>
