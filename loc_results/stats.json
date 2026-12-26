@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-25",
-  "total_repositories": 56,
-  "total_code_lines": 506428,
-  "total_files": 7368,
+  "generated_at": "2026-12-26",
+  "total_repositories": 58,
+  "total_code_lines": 555565,
+  "total_files": 8408,
   "languages": [
     {
       "language": "Python",
-      "files": 1348,
-      "blank": 37103,
-      "comment": 31884,
-      "code": 151548
+      "files": 1298,
+      "blank": 38985,
+      "comment": 34746,
+      "code": 171399
     },
     {
       "language": "TypeScript",
@@ -20,59 +20,59 @@
     },
     {
       "language": "C",
-      "files": 1544,
-      "blank": 7674,
-      "comment": 6337,
-      "code": 52780
+      "files": 1756,
+      "blank": 8039,
+      "comment": 6825,
+      "code": 56554
     },
     {
       "language": "Assembly",
-      "files": 2013,
+      "files": 2181,
       "blank": 221,
-      "comment": 4423,
-      "code": 40510
+      "comment": 4776,
+      "code": 44147
     },
     {
       "language": "Go",
-      "files": 307,
-      "blank": 5429,
-      "comment": 1736,
-      "code": 40505
-    },
-    {
-      "language": "CSS",
-      "files": 44,
-      "blank": 3647,
-      "comment": 611,
-      "code": 30056
-    },
-    {
-      "language": "YAML",
-      "files": 207,
-      "blank": 3071,
-      "comment": 932,
-      "code": 17610
+      "files": 320,
+      "blank": 5483,
+      "comment": 1761,
+      "code": 40789
     },
     {
       "language": "Rust",
-      "files": 179,
-      "blank": 1583,
-      "comment": 1827,
-      "code": 16736
+      "files": 636,
+      "blank": 3452,
+      "comment": 5615,
+      "code": 33224
     },
     {
-      "language": "JavaScript",
-      "files": 116,
-      "blank": 1553,
-      "comment": 1243,
-      "code": 11224
+      "language": "CSS",
+      "files": 43,
+      "blank": 3638,
+      "comment": 603,
+      "code": 29998
+    },
+    {
+      "language": "YAML",
+      "files": 211,
+      "blank": 3072,
+      "comment": 959,
+      "code": 17949
     },
     {
       "language": "TOML",
-      "files": 78,
-      "blank": 1475,
-      "comment": 267,
-      "code": 9726
+      "files": 127,
+      "blank": 1805,
+      "comment": 292,
+      "code": 11695
+    },
+    {
+      "language": "JavaScript",
+      "files": 122,
+      "blank": 1567,
+      "comment": 1272,
+      "code": 11333
     },
     {
       "language": "Swift",
@@ -83,17 +83,17 @@
     },
     {
       "language": "HTML",
-      "files": 62,
-      "blank": 809,
+      "files": 63,
+      "blank": 812,
       "comment": 61,
-      "code": 7101
+      "code": 7158
     },
     {
       "language": "Bourne Shell",
-      "files": 158,
-      "blank": 729,
-      "comment": 717,
-      "code": 4893
+      "files": 258,
+      "blank": 750,
+      "comment": 894,
+      "code": 6277
     },
     {
       "language": "SWIG",
@@ -104,10 +104,10 @@
     },
     {
       "language": "C/C++ Header",
-      "files": 116,
-      "blank": 493,
-      "comment": 562,
-      "code": 2509
+      "files": 142,
+      "blank": 511,
+      "comment": 609,
+      "code": 2692
     }
   ],
   "top_repos": [
@@ -120,6 +120,10 @@
       "code": 46659
     },
     {
+      "repo": "mohitmishra786/understandingCompiler",
+      "code": 40497
+    },
+    {
       "repo": "mohitmishra786/decoding-magic-of-compiler-code",
       "code": 39909
     },
@@ -128,16 +132,20 @@
       "code": 39245
     },
     {
-      "repo": "mohitmishra786/understandingCompiler",
-      "code": 32434
-    },
-    {
       "repo": "mohitmishra786/aurora-dev",
       "code": 27636
     },
     {
+      "repo": "mohitmishra786/notectomy",
+      "code": 22013
+    },
+    {
       "repo": "mohitmishra786/mohit-portfolio",
       "code": 21802
+    },
+    {
+      "repo": "mohitmishra786/fearless-tensors",
+      "code": 19061
     },
     {
       "repo": "mohitmishra786/mdmend",
@@ -182,20 +190,12 @@
     {
       "repo": "mohitmishra786/agentop",
       "code": 8738
-    },
-    {
-      "repo": "mohitmishra786/myJourneyOfBuildingOS",
-      "code": 8627
-    },
-    {
-      "repo": "mohitmishra786/distrolab",
-      "code": 8241
     }
   ],
   "contributions": {
-    "prs": 200,
-    "added": 51824,
-    "removed": 24538,
+    "prs": 202,
+    "added": 51956,
+    "removed": 24543,
     "languages": [
       {
         "name": "Python",
@@ -204,12 +204,12 @@
       },
       {
         "name": "Rust",
-        "added": 10737,
-        "removed": 1717
+        "added": 10746,
+        "removed": 1719
       },
       {
         "name": "TypeScript",
-        "added": 9599,
+        "added": 9709,
         "removed": 1463
       },
       {
@@ -224,8 +224,8 @@
       },
       {
         "name": "YAML",
-        "added": 2447,
-        "removed": 2000
+        "added": 2460,
+        "removed": 2003
       },
       {
         "name": "Go",
@@ -331,8 +331,8 @@
       },
       {
         "name": "wattlint/watt-sampler",
-        "added": 3442,
-        "removed": 1370
+        "added": 3464,
+        "removed": 1375
       },
       {
         "name": "microsoft/apm",
@@ -418,6 +418,11 @@
         "name": "systemd/systemd",
         "added": 114,
         "removed": 36
+      },
+      {
+        "name": "awslabs/aidlc-workflows",
+        "added": 110,
+        "removed": 0
       },
       {
         "name": "perses/perses",

@@ -84,6 +84,16 @@ mohitmishra786/exploring-os,C,5,23,7,98
 mohitmishra786/exploring-os,YAML,1,4,3,22
 mohitmishra786/exploring-os,JavaScript,1,3,0,13
 mohitmishra786/exploring-os,make,1,6,7,8
+mohitmishra786/fearless-tensors,Rust,443,1852,3766,16335
+mohitmishra786/fearless-tensors,TOML,50,250,36,1045
+mohitmishra786/fearless-tensors,Python,11,117,83,665
+mohitmishra786/fearless-tensors,Bourne Shell,20,10,78,410
+mohitmishra786/fearless-tensors,YAML,4,0,25,365
+mohitmishra786/fearless-tensors,JavaScript,4,9,22,72
+mohitmishra786/fearless-tensors,C,2,3,7,58
+mohitmishra786/fearless-tensors,HTML,1,3,0,57
+mohitmishra786/fearless-tensors,make,1,14,14,38
+mohitmishra786/fearless-tensors,C/C++ Header,1,6,11,16
 mohitmishra786/homebrew-tap,Ruby,3,18,9,135
 mohitmishra786/inside-the-machine,Python,150,1578,1033,5350
 mohitmishra786/inside-the-machine,C,75,545,356,3162
@@ -187,6 +197,11 @@ mohitmishra786/never,YAML,4,52,25,179
 mohitmishra786/never,Bourne Shell,1,38,34,143
 mohitmishra786/never,JavaScript,2,13,13,72
 mohitmishra786/never,Ruby,1,3,0,15
+mohitmishra786/notectomy,Python,35,2070,2878,21110
+mohitmishra786/notectomy,TeX,20,103,2,815
+mohitmishra786/notectomy,Bourne Shell,2,3,3,35
+mohitmishra786/notectomy,TOML,1,4,0,34
+mohitmishra786/notectomy,YAML,1,1,0,19
 mohitmishra786/portfolio,TypeScript,57,304,73,3593
 mohitmishra786/portfolio,CSS,1,12,0,147
 mohitmishra786/portfolio,YAML,1,3,21,65
@@ -237,23 +252,25 @@ mohitmishra786/TheCoreDump,JavaScript,1,15,8,138
 mohitmishra786/TheCoreDump,Bourne Shell,3,26,18,117
 mohitmishra786/TheCoreDump,INI,1,4,0,15
 mohitmishra786/TheCoreDump,Ruby,1,4,2,8
-mohitmishra786/understandingCompiler,Assembly,931,0,2055,13598
-mohitmishra786/understandingCompiler,C,518,785,1215,8240
-mohitmishra786/understandingCompiler,TOML,3,479,28,3659
-mohitmishra786/understandingCompiler,Python,109,482,223,2996
-mohitmishra786/understandingCompiler,Go,38,187,126,836
-mohitmishra786/understandingCompiler,Rust,68,84,137,747
-mohitmishra786/understandingCompiler,C++,44,98,101,570
-mohitmishra786/understandingCompiler,Bourne Shell,21,1,39,336
-mohitmishra786/understandingCompiler,C/C++ Header,25,36,50,335
-mohitmishra786/understandingCompiler,YAML,5,6,5,308
-mohitmishra786/understandingCompiler,Zig,36,28,60,288
-mohitmishra786/understandingCompiler,Typst,1,21,15,204
-mohitmishra786/understandingCompiler,Dockerfile,3,2,6,79
+mohitmishra786/understandingCompiler,Assembly,1099,0,2408,17235
+mohitmishra786/understandingCompiler,C,728,1147,1696,11956
+mohitmishra786/understandingCompiler,TOML,1,555,17,4549
+mohitmishra786/understandingCompiler,Bourne Shell,99,9,135,1275
+mohitmishra786/understandingCompiler,Go,51,241,151,1120
+mohitmishra786/understandingCompiler,Python,13,177,124,1072
+mohitmishra786/understandingCompiler,Rust,82,101,159,900
+mohitmishra786/understandingCompiler,C++,57,128,121,757
+mohitmishra786/understandingCompiler,C/C++ Header,50,48,86,502
+mohitmishra786/understandingCompiler,Zig,46,38,71,367
+mohitmishra786/understandingCompiler,YAML,4,6,7,263
+mohitmishra786/understandingCompiler,awk,9,0,22,149
 mohitmishra786/understandingCompiler,CUDA,2,8,5,78
-mohitmishra786/understandingCompiler,CSS,1,9,8,58
-mohitmishra786/understandingCompiler,make,2,26,12,56
-mohitmishra786/understandingCompiler,C#,1,5,5,37
+mohitmishra786/understandingCompiler,C#,2,9,10,71
+mohitmishra786/understandingCompiler,Java,2,8,10,60
+mohitmishra786/understandingCompiler,Dockerfile,2,3,5,56
+mohitmishra786/understandingCompiler,JavaScript,2,5,7,37
+mohitmishra786/understandingCompiler,make,2,11,5,31
+mohitmishra786/understandingCompiler,LLVM IR,1,1,2,10
 mohitmishra786/understandingCompiler,MSBuild script,1,0,0,9
 mohitmishra786/UnderTheHood,HTML,1,59,2,684
 mohitmishra786/underTheHoodOfExecutables,HTML,1,34,2,261

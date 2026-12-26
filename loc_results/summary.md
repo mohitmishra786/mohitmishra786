@@ -1,34 +1,34 @@
-_As of 2026-12-25. Counts own public, non-fork, non-archived repositories (cloc, excluding data/docs formats and vendored/build directories)._
+_As of 2026-12-26. Counts own public, non-fork, non-archived repositories (cloc, excluding data/docs formats and vendored/build directories)._
 
 | Metric | Count |
 |--------|------:|
-| Repositories counted | 56 |
+| Repositories counted | 58 |
 | Empty repositories skipped | 4 |
 | Failed repositories | 0 |
-| Files | 7,368 |
-| Code lines | 506,428 |
-| Comment lines | 62,126 |
-| Blank lines | 84,868 |
+| Files | 8,408 |
+| Code lines | 555,565 |
+| Comment lines | 70,002 |
+| Blank lines | 89,551 |
 
 **Top 15 languages by code lines**
 
 | Language | Files | Code | Comment | Blank |
 |----------|------:|-----:|--------:|------:|
-| Python | 1,348 | 151,548 | 31,884 | 37,103 |
+| Python | 1,298 | 171,399 | 34,746 | 38,985 |
 | TypeScript | 884 | 100,738 | 8,202 | 13,410 |
-| C | 1,544 | 52,780 | 6,337 | 7,674 |
-| Assembly | 2,013 | 40,510 | 4,423 | 221 |
-| Go | 307 | 40,505 | 1,736 | 5,429 |
-| CSS | 44 | 30,056 | 611 | 3,647 |
-| YAML | 207 | 17,610 | 932 | 3,071 |
-| Rust | 179 | 16,736 | 1,827 | 1,583 |
-| JavaScript | 116 | 11,224 | 1,243 | 1,553 |
-| TOML | 78 | 9,726 | 267 | 1,475 |
+| C | 1,756 | 56,554 | 6,825 | 8,039 |
+| Assembly | 2,181 | 44,147 | 4,776 | 221 |
+| Go | 320 | 40,789 | 1,761 | 5,483 |
+| Rust | 636 | 33,224 | 5,615 | 3,452 |
+| CSS | 43 | 29,998 | 603 | 3,638 |
+| YAML | 211 | 17,949 | 959 | 3,072 |
+| TOML | 127 | 11,695 | 292 | 1,805 |
+| JavaScript | 122 | 11,333 | 1,272 | 1,567 |
 | Swift | 51 | 8,251 | 1,938 | 2,347 |
-| HTML | 62 | 7,101 | 61 | 809 |
-| Bourne Shell | 158 | 4,893 | 717 | 729 |
+| HTML | 63 | 7,158 | 61 | 812 |
+| Bourne Shell | 258 | 6,277 | 894 | 750 |
 | SWIG | 3 | 3,765 | 0 | 3,766 |
-| C/C++ Header | 116 | 2,509 | 562 | 493 |
+| C/C++ Header | 142 | 2,692 | 609 | 511 |
 
 **Top 20 repositories by code lines**
 
@@ -36,11 +36,13 @@ _As of 2026-12-25. Counts own public, non-fork, non-archived repositories (cloc,
 |------------|-----:|
 | [mohitmishra786/weirling](https://github.com/mohitmishra786/weirling) | 60,175 |
 | [mohitmishra786/neuro-code](https://github.com/mohitmishra786/neuro-code) | 46,659 |
+| [mohitmishra786/understandingCompiler](https://github.com/mohitmishra786/understandingCompiler) | 40,497 |
 | [mohitmishra786/decoding-magic-of-compiler-code](https://github.com/mohitmishra786/decoding-magic-of-compiler-code) | 39,909 |
 | [mohitmishra786/matchquill](https://github.com/mohitmishra786/matchquill) | 39,245 |
-| [mohitmishra786/understandingCompiler](https://github.com/mohitmishra786/understandingCompiler) | 32,434 |
 | [mohitmishra786/aurora-dev](https://github.com/mohitmishra786/aurora-dev) | 27,636 |
+| [mohitmishra786/notectomy](https://github.com/mohitmishra786/notectomy) | 22,013 |
 | [mohitmishra786/mohit-portfolio](https://github.com/mohitmishra786/mohit-portfolio) | 21,802 |
+| [mohitmishra786/fearless-tensors](https://github.com/mohitmishra786/fearless-tensors) | 19,061 |
 | [mohitmishra786/mdmend](https://github.com/mohitmishra786/mdmend) | 18,223 |
 | [mohitmishra786/confscout](https://github.com/mohitmishra786/confscout) | 17,694 |
 | [mohitmishra786/undertow](https://github.com/mohitmishra786/undertow) | 16,335 |
@@ -52,19 +54,17 @@ _As of 2026-12-25. Counts own public, non-fork, non-archived repositories (cloc,
 | [mohitmishra786/yt-setup](https://github.com/mohitmishra786/yt-setup) | 9,667 |
 | [mohitmishra786/control](https://github.com/mohitmishra786/control) | 8,818 |
 | [mohitmishra786/agentop](https://github.com/mohitmishra786/agentop) | 8,738 |
-| [mohitmishra786/myJourneyOfBuildingOS](https://github.com/mohitmishra786/myJourneyOfBuildingOS) | 8,627 |
-| [mohitmishra786/distrolab](https://github.com/mohitmishra786/distrolab) | 8,241 |
 
-**Lines changed in my 200 merged PRs to other people's public repos**: +51,824 / -24,538 _(from the PR file diffs; data, docs, lockfiles and notebooks excluded)_
+**Lines changed in my 202 merged PRs to other people's public repos**: +51,956 / -24,543 _(from the PR file diffs; data, docs, lockfiles and notebooks excluded)_
 
 | Language | Added | Removed |
 |----------|------:|--------:|
 | Python | 17,833 | 687 |
-| Rust | 10,737 | 1,717 |
-| TypeScript | 9,599 | 1,463 |
+| Rust | 10,746 | 1,719 |
+| TypeScript | 9,709 | 1,463 |
 | Other | 4,060 | 202 |
 | Dart | 2,525 | 1,022 |
-| YAML | 2,447 | 2,000 |
+| YAML | 2,460 | 2,003 |
 | Go | 1,177 | 279 |
 | C | 1,129 | 152 |
 | C++ | 850 | 59 |
