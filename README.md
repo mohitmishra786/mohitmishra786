@@ -42,7 +42,7 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 | Repository | What I worked on | Merged PRs | Stars |
 |---|---|---:|---:|
 | [flutter/flutter](https://github.com/flutter/flutter) | \[flutter\_tools\] Find Chromium on Linux when google-chrome is not on the PATH | [1](https://github.com/flutter/flutter/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 181.8k |
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 140.7k |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 140.8k |
 | [llvm/llvm-project](https://github.com/llvm/llvm-project) | \[clang\] Convert to a C23 enum with bool underlying type like bool | [1](https://github.com/llvm/llvm-project/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 42k |
 | [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) | Set page title on the build's Recorded Fingerprints page | [1](https://github.com/jenkinsci/jenkins/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 26.9k |
 | [systemd/systemd](https://github.com/systemd/systemd) | man: document all LoadState values | [3](https://github.com/systemd/systemd/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 17.2k |
@@ -56,22 +56,22 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Recently merged PRs
 
 <!-- RECENT-PRS:START -->
+- [awslabs/aidlc-workflows#4650](https://github.com/awslabs/aidlc-workflows/pull/4650): fix\(codekb\): an edit to a tracked file that .gitignore also matches makes the CodeKB…, merged 2026-12-26
 - [awslabs/aidlc-workflows#4649](https://github.com/awslabs/aidlc-workflows/pull/4649): fix\(source\): a .aidlc-source-paths.json that cannot be used is named in plain words…, merged 2026-12-26
 - [wattlint/watt-sampler#7](https://github.com/wattlint/watt-sampler/pull/7): ci: fix flaky macOS tests and a clippy error, merged 2026-12-25
 - [awslabs/aidlc-workflows#4648](https://github.com/awslabs/aidlc-workflows/pull/4648): fix\(config\): switching .kiro from kiro-v2 to kiro keeps the team's MCP servers \(\#4647\), merged 2026-12-25
 - [wattlint/watt-sampler#6](https://github.com/wattlint/watt-sampler/pull/6): build\(deps\): update crates and workflow actions, merged 2026-12-23
-- [wattlint/energy-gate#5](https://github.com/wattlint/energy-gate/pull/5): build\(deps\): update the build tools and release 0.2.1, merged 2026-12-23
 <!-- RECENT-PRS:END -->
 
 <details>
 <summary><b>Open PRs</b></summary>
 
 <!-- OPEN-PRS:START -->
-- [awslabs/aidlc-workflows#4650](https://github.com/awslabs/aidlc-workflows/pull/4650): fix\(codekb\): an edit to a tracked file that .gitignore also matches makes the CodeKB…, opened 2026-12-24
 - [awslabs/aidlc-workflows#4638](https://github.com/awslabs/aidlc-workflows/pull/4638): feat\(doctor\): doctor says how much instruction text each tool puts into every chat, and…, opened 2026-12-24
 - [Green-Software-Foundation/if-carmen#32](https://github.com/Green-Software-Foundation/if-carmen/pull/32): fix\(carbon-service\): raise Impact Framework errors from worker threads, opened 2026-12-23
 - [youki-dev/youki#4025](https://github.com/youki-dev/youki/pull/4025): fix\(libcontainer\): let delete kill a container left outside its cgroup, opened 2026-12-22
 - [youki-dev/youki#4023](https://github.com/youki-dev/youki/pull/4023): fix\(libcgroups\): fail when a rootless container cannot join an existing cgroup, opened 2026-12-22
+- [microsoft/apm#7673](https://github.com/microsoft/apm/pull/7673): feat\(antigravity\): deploy agents to .agents/agents with validated frontmatter, opened 2026-12-22
 <!-- OPEN-PRS:END -->
 
 </details>
@@ -92,22 +92,22 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Issues I've reported
 
 <!-- OPEN-ISSUES:START -->
-- [awslabs/aidlc-workflows#4645](https://github.com/awslabs/aidlc-workflows/issues/4645): \[Bug\]: codekb-scope-diff skips tracked files that .gitignore also matches, so a stale…, opened 2026-12-24
 - [awslabs/aidlc-workflows#4628](https://github.com/awslabs/aidlc-workflows/issues/4628): \[Feature\]: Configurable knowledge/rule freshness defaults and lazy steering budget…, opened 2026-12-23
 - [Green-Software-Foundation/if-carmen#31](https://github.com/Green-Software-Foundation/if-carmen/issues/31): \[BUG\] Reports show 0 emissions and the daemon exits 0 when Impact Framework fails, opened 2026-12-23
 - [microsoft/apm#7676](https://github.com/microsoft/apm/issues/7676): \[FEATURE\] Grok Build target: deploy hooks \(.grok/hooks/\) and MCP servers…, opened 2026-12-22
 - [microsoft/apm#7675](https://github.com/microsoft/apm/issues/7675): \[FEATURE\] Deploy Antigravity rules and hooks at user scope \(\~/.gemini/config\), opened 2026-12-22
+- [youki-dev/youki#4024](https://github.com/youki-dev/youki/issues/4024): \[Bug\]: delete fails for a rootless container that has no cgroup of its own, opened 2026-12-22
 <!-- OPEN-ISSUES:END -->
 
 <details>
 <summary><b>Recently closed</b></summary>
 
 <!-- CLOSED-ISSUES:START -->
+- [awslabs/aidlc-workflows#4645](https://github.com/awslabs/aidlc-workflows/issues/4645): \[Bug\]: codekb-scope-diff skips tracked files that .gitignore also matches, so a stale…, resolved 2026-12-26
 - [awslabs/aidlc-workflows#4646](https://github.com/awslabs/aidlc-workflows/issues/4646): \[Bug\]: an invalid .aidlc-source-paths.json is reported only as…, resolved 2026-12-26
 - [awslabs/aidlc-workflows#4647](https://github.com/awslabs/aidlc-workflows/issues/4647): \[Bug\]: switching .kiro from kiro-v2 to kiro deletes the team's MCP servers in…, resolved 2026-12-25
 - [Green-Software-Foundation/if#1181](https://github.com/Green-Software-Foundation/if/issues/1181): if-run crashes on Linux when lsb\_release is not installed, resolved 2026-12-23
 - [youki-dev/youki#3965](https://github.com/youki-dev/youki/issues/3965): \[Bug\]: youki exec ignores the container's process settings \(user, cwd, umask, rlimits…, resolved 2026-12-21
-- [AmadeusITGroup/ai-primitives-hub#728](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/728): \[Bug\]: install from an \`awesome-copilot\` source ignores \`config.branch\`, resolved 2026-12-17
 <!-- CLOSED-ISSUES:END -->
 
 </details>
