@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:50:13Z",
+  "generated_at": "2026-12-26T18:50:01Z",
   "username": "mohitmishra786",
   "total_merged_prs": 248,
   "total_repos": 38,
@@ -7,7 +7,7 @@
     {
       "repo": "flutter/flutter",
       "url": "https://github.com/flutter/flutter",
-      "stars": 181817,
+      "stars": 181832,
       "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
       "language": "Dart",
       "merged_prs": 1,
@@ -24,7 +24,7 @@
     {
       "repo": "ggml-org/llama.cpp",
       "url": "https://github.com/ggml-org/llama.cpp",
-      "stars": 140772,
+      "stars": 140820,
       "description": "LLM inference in C/C++",
       "language": "C++",
       "merged_prs": 1,
@@ -109,7 +109,7 @@
     {
       "repo": "microsoft/mimalloc",
       "url": "https://github.com/microsoft/mimalloc",
-      "stars": 13659,
+      "stars": 13660,
       "description": "mimalloc is a compact general purpose allocator with excellent performance.",
       "language": "C",
       "merged_prs": 2,
@@ -126,7 +126,7 @@
     {
       "repo": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "stars": 8306,
+      "stars": 8317,
       "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
       "language": "Rust",
       "merged_prs": 46,
@@ -143,7 +143,7 @@
     {
       "repo": "youki-dev/youki",
       "url": "https://github.com/youki-dev/youki",
-      "stars": 7774,
+      "stars": 7775,
       "description": "A container runtime written in Rust",
       "language": "Rust",
       "merged_prs": 2,
@@ -160,7 +160,7 @@
     {
       "repo": "awslabs/aidlc-workflows",
       "url": "https://github.com/awslabs/aidlc-workflows",
-      "stars": 7481,
+      "stars": 7492,
       "description": "AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents",
       "language": "TypeScript",
       "merged_prs": 3,
@@ -177,7 +177,7 @@
     {
       "repo": "kirodotdev/KiroCrew",
       "url": "https://github.com/kirodotdev/KiroCrew",
-      "stars": 5545,
+      "stars": 5548,
       "description": "A persistent workspace for development work that self-improves and continues beyond one session.",
       "language": "Python",
       "merged_prs": 1,
@@ -262,7 +262,7 @@
     {
       "repo": "sched-ext/scx",
       "url": "https://github.com/sched-ext/scx",
-      "stars": 2313,
+      "stars": 2314,
       "description": "sched_ext schedulers and tools",
       "language": "C",
       "merged_prs": 5,
