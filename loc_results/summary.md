@@ -1,14 +1,14 @@
-_As of 2026-12-26. Counts own public, non-fork, non-archived repositories (cloc, excluding data/docs formats and vendored/build directories)._
+_As of 2026-12-27. Counts own public, non-fork, non-archived repositories (cloc, excluding data/docs formats and vendored/build directories)._
 
 | Metric | Count |
 |--------|------:|
-| Repositories counted | 58 |
+| Repositories counted | 59 |
 | Empty repositories skipped | 4 |
 | Failed repositories | 0 |
-| Files | 8,408 |
-| Code lines | 555,565 |
-| Comment lines | 70,002 |
-| Blank lines | 89,551 |
+| Files | 8,442 |
+| Code lines | 556,377 |
+| Comment lines | 70,238 |
+| Blank lines | 89,703 |
 
 **Top 15 languages by code lines**
 
@@ -19,10 +19,10 @@ _As of 2026-12-26. Counts own public, non-fork, non-archived repositories (cloc,
 | C | 1,756 | 56,554 | 6,825 | 8,039 |
 | Assembly | 2,181 | 44,147 | 4,776 | 221 |
 | Go | 320 | 40,789 | 1,761 | 5,483 |
-| Rust | 636 | 33,224 | 5,615 | 3,452 |
+| Rust | 660 | 33,824 | 5,849 | 3,574 |
 | CSS | 43 | 29,998 | 603 | 3,638 |
-| YAML | 211 | 17,949 | 959 | 3,072 |
-| TOML | 127 | 11,695 | 292 | 1,805 |
+| YAML | 213 | 18,031 | 959 | 3,082 |
+| TOML | 135 | 11,825 | 294 | 1,825 |
 | JavaScript | 122 | 11,333 | 1,272 | 1,567 |
 | Swift | 51 | 8,251 | 1,938 | 2,347 |
 | HTML | 63 | 7,158 | 61 | 812 |
@@ -55,13 +55,13 @@ _As of 2026-12-26. Counts own public, non-fork, non-archived repositories (cloc,
 | [mohitmishra786/control](https://github.com/mohitmishra786/control) | 8,818 |
 | [mohitmishra786/agentop](https://github.com/mohitmishra786/agentop) | 8,738 |
 
-**Lines changed in my 202 merged PRs to other people's public repos**: +51,956 / -24,543 _(from the PR file diffs; data, docs, lockfiles and notebooks excluded)_
+**Lines changed in my 204 merged PRs to other people's public repos**: +52,296 / -24,603 _(from the PR file diffs; data, docs, lockfiles and notebooks excluded)_
 
 | Language | Added | Removed |
 |----------|------:|--------:|
 | Python | 17,833 | 687 |
 | Rust | 10,746 | 1,719 |
-| TypeScript | 9,709 | 1,463 |
+| TypeScript | 10,049 | 1,523 |
 | Other | 4,060 | 202 |
 | Dart | 2,525 | 1,022 |
 | YAML | 2,460 | 2,003 |

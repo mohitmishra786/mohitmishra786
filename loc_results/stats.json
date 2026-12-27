@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26",
-  "total_repositories": 58,
-  "total_code_lines": 555565,
-  "total_files": 8408,
+  "generated_at": "2026-12-27",
+  "total_repositories": 59,
+  "total_code_lines": 556377,
+  "total_files": 8442,
   "languages": [
     {
       "language": "Python",
@@ -41,10 +41,10 @@
     },
     {
       "language": "Rust",
-      "files": 636,
-      "blank": 3452,
-      "comment": 5615,
-      "code": 33224
+      "files": 660,
+      "blank": 3574,
+      "comment": 5849,
+      "code": 33824
     },
     {
       "language": "CSS",
@@ -55,17 +55,17 @@
     },
     {
       "language": "YAML",
-      "files": 211,
-      "blank": 3072,
+      "files": 213,
+      "blank": 3082,
       "comment": 959,
-      "code": 17949
+      "code": 18031
     },
     {
       "language": "TOML",
-      "files": 127,
-      "blank": 1805,
-      "comment": 292,
-      "code": 11695
+      "files": 135,
+      "blank": 1825,
+      "comment": 294,
+      "code": 11825
     },
     {
       "language": "JavaScript",
@@ -193,9 +193,9 @@
     }
   ],
   "contributions": {
-    "prs": 202,
-    "added": 51956,
-    "removed": 24543,
+    "prs": 204,
+    "added": 52296,
+    "removed": 24603,
     "languages": [
       {
         "name": "Python",
@@ -209,8 +209,8 @@
       },
       {
         "name": "TypeScript",
-        "added": 9709,
-        "removed": 1463
+        "added": 10049,
+        "removed": 1523
       },
       {
         "name": "Other",
@@ -380,6 +380,11 @@
         "removed": 175
       },
       {
+        "name": "awslabs/aidlc-workflows",
+        "added": 450,
+        "removed": 60
+      },
+      {
         "name": "Seafoam-Labs/Shelly-ALPM",
         "added": 355,
         "removed": 22
@@ -418,11 +423,6 @@
         "name": "systemd/systemd",
         "added": 114,
         "removed": 36
-      },
-      {
-        "name": "awslabs/aidlc-workflows",
-        "added": 110,
-        "removed": 0
       },
       {
         "name": "perses/perses",
