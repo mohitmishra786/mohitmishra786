@@ -41,8 +41,8 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <!-- FEATURED-CONTRIBUTIONS:START -->
 | Repository | What I worked on | Merged PRs | Stars |
 |---|---|---:|---:|
-| [flutter/flutter](https://github.com/flutter/flutter) | \[flutter\_tools\] Find Chromium on Linux when google-chrome is not on the PATH | [1](https://github.com/flutter/flutter/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 181.8k |
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 140.8k |
+| [flutter/flutter](https://github.com/flutter/flutter) | \[flutter\_tools\] Find Chromium on Linux when google-chrome is not on the PATH | [1](https://github.com/flutter/flutter/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 181.9k |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 140.9k |
 | [llvm/llvm-project](https://github.com/llvm/llvm-project) | \[clang\] Convert to a C23 enum with bool underlying type like bool | [1](https://github.com/llvm/llvm-project/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 42k |
 | [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) | Set page title on the build's Recorded Fingerprints page | [1](https://github.com/jenkinsci/jenkins/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 26.9k |
 | [systemd/systemd](https://github.com/systemd/systemd) | man: document all LoadState values | [3](https://github.com/systemd/systemd/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 17.2k |
@@ -67,11 +67,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Open PRs</b></summary>
 
 <!-- OPEN-PRS:START -->
-- [awslabs/aidlc-workflows#4638](https://github.com/awslabs/aidlc-workflows/pull/4638): feat\(doctor\): doctor says how much instruction text each tool puts into every chat, and…, opened 2026-12-24
+- [awslabs/aidlc-workflows#4701](https://github.com/awslabs/aidlc-workflows/pull/4701): feat\(doctor\): doctor says how much instruction text each tool puts into every chat, and…, opened 2026-12-26
+- [awslabs/aidlc-workflows#4700](https://github.com/awslabs/aidlc-workflows/pull/4700): fix\(config\): adding a harness on a fresh clone combines the .gitignore part another…, opened 2026-12-26
 - [Green-Software-Foundation/if-carmen#32](https://github.com/Green-Software-Foundation/if-carmen/pull/32): fix\(carbon-service\): raise Impact Framework errors from worker threads, opened 2026-12-23
 - [youki-dev/youki#4025](https://github.com/youki-dev/youki/pull/4025): fix\(libcontainer\): let delete kill a container left outside its cgroup, opened 2026-12-22
 - [youki-dev/youki#4023](https://github.com/youki-dev/youki/pull/4023): fix\(libcgroups\): fail when a rootless container cannot join an existing cgroup, opened 2026-12-22
-- [microsoft/apm#7673](https://github.com/microsoft/apm/pull/7673): feat\(antigravity\): deploy agents to .agents/agents with validated frontmatter, opened 2026-12-22
 <!-- OPEN-PRS:END -->
 
 </details>
