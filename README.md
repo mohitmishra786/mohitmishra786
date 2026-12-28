@@ -42,7 +42,7 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 | Repository | What I worked on | Merged PRs | Stars |
 |---|---|---:|---:|
 | [flutter/flutter](https://github.com/flutter/flutter) | \[flutter\_tools\] Find Chromium on Linux when google-chrome is not on the PATH | [1](https://github.com/flutter/flutter/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 181.9k |
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 141k |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 141.1k |
 | [llvm/llvm-project](https://github.com/llvm/llvm-project) | \[clang\] Convert to a C23 enum with bool underlying type like bool | [1](https://github.com/llvm/llvm-project/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 42k |
 | [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) | Set page title on the build's Recorded Fingerprints page | [1](https://github.com/jenkinsci/jenkins/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 26.9k |
 | [systemd/systemd](https://github.com/systemd/systemd) | man: document all LoadState values | [3](https://github.com/systemd/systemd/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 17.2k |
@@ -80,11 +80,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Recently merged into my own repos</b></summary>
 
 <!-- RECENT-OWN-MERGES:START -->
+- [mohitmishra786/memcage#3](https://github.com/mohitmishra786/memcage/pull/3): Library interfaces for multi-threaded callers, and release checksums \(0.1.1\), merged 2026-12-28
 - [mohitmishra786/memcage#2](https://github.com/mohitmishra786/memcage/pull/2): Set the workspace version to 0.1.0, merged 2026-12-27
 - [mohitmishra786/memcage#1](https://github.com/mohitmishra786/memcage/pull/1): Implement the sandbox, leases, watchdog, caches, microVM backend, and CLI, merged 2026-12-27
 - [mohitmishra786/understandingCompiler#1](https://github.com/mohitmishra786/understandingCompiler/pull/1): Add three examples, and Compiler Explorer links for the exercises, merged 2026-12-25
 - [mohitmishra786/distrolab#34](https://github.com/mohitmishra786/distrolab/pull/34): Use distrolab 1.1.1 in the action and the extension, merged 2026-12-24
-- [mohitmishra786/underTheHoodOfExecutables#3](https://github.com/mohitmishra786/underTheHoodOfExecutables/pull/3): Add an appendix about the differences between distributions, merged 2026-12-24
 <!-- RECENT-OWN-MERGES:END -->
 
 </details>
