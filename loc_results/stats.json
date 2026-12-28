@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27",
-  "total_repositories": 59,
-  "total_code_lines": 556377,
-  "total_files": 8442,
+  "generated_at": "2026-12-28",
+  "total_repositories": 60,
+  "total_code_lines": 573265,
+  "total_files": 8534,
   "languages": [
     {
       "language": "Python",
@@ -26,6 +26,13 @@
       "code": 56554
     },
     {
+      "language": "Rust",
+      "files": 727,
+      "blank": 4452,
+      "comment": 7068,
+      "code": 50101
+    },
+    {
       "language": "Assembly",
       "files": 2181,
       "blank": 221,
@@ -40,13 +47,6 @@
       "code": 40789
     },
     {
-      "language": "Rust",
-      "files": 660,
-      "blank": 3574,
-      "comment": 5849,
-      "code": 33824
-    },
-    {
       "language": "CSS",
       "files": 43,
       "blank": 3638,
@@ -55,24 +55,24 @@
     },
     {
       "language": "YAML",
-      "files": 213,
-      "blank": 3082,
+      "files": 215,
+      "blank": 3093,
       "comment": 959,
-      "code": 18031
+      "code": 18131
     },
     {
       "language": "TOML",
-      "files": 135,
-      "blank": 1825,
-      "comment": 294,
-      "code": 11825
+      "files": 148,
+      "blank": 1857,
+      "comment": 300,
+      "code": 12140
     },
     {
       "language": "JavaScript",
-      "files": 122,
+      "files": 126,
       "blank": 1567,
       "comment": 1272,
-      "code": 11333
+      "code": 11395
     },
     {
       "language": "Swift",
@@ -83,17 +83,17 @@
     },
     {
       "language": "HTML",
-      "files": 63,
+      "files": 64,
       "blank": 812,
       "comment": 61,
-      "code": 7158
+      "code": 7217
     },
     {
       "language": "Bourne Shell",
-      "files": 258,
-      "blank": 750,
-      "comment": 894,
-      "code": 6277
+      "files": 259,
+      "blank": 753,
+      "comment": 900,
+      "code": 6298
     },
     {
       "language": "SWIG",
@@ -184,12 +184,12 @@
       "code": 9667
     },
     {
-      "repo": "mohitmishra786/control",
-      "code": 8818
+      "repo": "mohitmishra786/agenthub",
+      "code": 9495
     },
     {
-      "repo": "mohitmishra786/agentop",
-      "code": 8738
+      "repo": "mohitmishra786/control",
+      "code": 8818
     }
   ],
   "contributions": {
