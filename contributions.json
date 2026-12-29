@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-29T01:05:50Z",
+  "generated_at": "2026-12-29T06:52:19Z",
   "username": "mohitmishra786",
-  "total_merged_prs": 248,
+  "total_merged_prs": 249,
   "total_repos": 38,
   "repos": [
     {
       "repo": "flutter/flutter",
       "url": "https://github.com/flutter/flutter",
-      "stars": 181906,
+      "stars": 181909,
       "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
       "language": "Dart",
       "merged_prs": 1,
@@ -24,7 +24,7 @@
     {
       "repo": "ggml-org/llama.cpp",
       "url": "https://github.com/ggml-org/llama.cpp",
-      "stars": 141100,
+      "stars": 141119,
       "description": "LLM inference in C/C++",
       "language": "C++",
       "merged_prs": 1,
@@ -41,7 +41,7 @@
     {
       "repo": "llvm/llvm-project",
       "url": "https://github.com/llvm/llvm-project",
-      "stars": 42022,
+      "stars": 42023,
       "description": "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.",
       "language": "LLVM",
       "merged_prs": 1,
@@ -58,7 +58,7 @@
     {
       "repo": "jenkinsci/jenkins",
       "url": "https://github.com/jenkinsci/jenkins",
-      "stars": 26877,
+      "stars": 26879,
       "description": "Jenkins automation server",
       "language": "Java",
       "merged_prs": 1,
@@ -75,7 +75,7 @@
     {
       "repo": "systemd/systemd",
       "url": "https://github.com/systemd/systemd",
-      "stars": 17186,
+      "stars": 17185,
       "description": "The systemd System and Service Manager ",
       "language": "C",
       "merged_prs": 3,
@@ -92,7 +92,7 @@
     {
       "repo": "winsw/winsw",
       "url": "https://github.com/winsw/winsw",
-      "stars": 14558,
+      "stars": 14556,
       "description": "A wrapper executable that can run any executable as a Windows service, in a permissive license.",
       "language": "C#",
       "merged_prs": 12,
@@ -109,7 +109,7 @@
     {
       "repo": "microsoft/mimalloc",
       "url": "https://github.com/microsoft/mimalloc",
-      "stars": 13674,
+      "stars": 13676,
       "description": "mimalloc is a compact general purpose allocator with excellent performance.",
       "language": "C",
       "merged_prs": 2,
@@ -126,7 +126,7 @@
     {
       "repo": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "stars": 8406,
+      "stars": 8418,
       "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
       "language": "Rust",
       "merged_prs": 46,
@@ -146,21 +146,21 @@
       "stars": 7780,
       "description": "A container runtime written in Rust",
       "language": "Rust",
-      "merged_prs": 2,
+      "merged_prs": 3,
       "merged_prs_url": "https://github.com/youki-dev/youki/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786",
-      "summary": "fix(libcontainer): inherit the container's process settings in exec",
+      "summary": "fix(libcgroups): fail when a rootless container cannot join an existing cgroup",
       "featured": false,
       "latest_pr": {
-        "number": 3966,
-        "title": "fix(libcontainer): inherit the container's process settings in exec",
-        "url": "https://github.com/youki-dev/youki/pull/3966",
-        "merged_at": "2026-12-21"
+        "number": 4023,
+        "title": "fix(libcgroups): fail when a rootless container cannot join an existing cgroup",
+        "url": "https://github.com/youki-dev/youki/pull/4023",
+        "merged_at": "2026-12-29"
       }
     },
     {
       "repo": "awslabs/aidlc-workflows",
       "url": "https://github.com/awslabs/aidlc-workflows",
-      "stars": 7581,
+      "stars": 7591,
       "description": "AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents",
       "language": "TypeScript",
       "merged_prs": 3,
@@ -177,7 +177,7 @@
     {
       "repo": "kirodotdev/KiroCrew",
       "url": "https://github.com/kirodotdev/KiroCrew",
-      "stars": 5575,
+      "stars": 5578,
       "description": "A persistent workspace for development work that self-improves and continues beyond one session.",
       "language": "Python",
       "merged_prs": 1,
@@ -194,7 +194,7 @@
     {
       "repo": "microsoft/apm",
       "url": "https://github.com/microsoft/apm",
-      "stars": 4670,
+      "stars": 4669,
       "description": "Agent Package Manager",
       "language": "Python",
       "merged_prs": 1,
@@ -211,7 +211,7 @@
     {
       "repo": "nanomq/nanomq",
       "url": "https://github.com/nanomq/nanomq",
-      "stars": 2680,
+      "stars": 2681,
       "description": "An ultra-lightweight and blazing-fast Messaging  Bus/MQTT Broker for Edge & SDV",
       "language": "C",
       "merged_prs": 2,
@@ -245,7 +245,7 @@
     {
       "repo": "bootc-dev/bootc",
       "url": "https://github.com/bootc-dev/bootc",
-      "stars": 2432,
+      "stars": 2433,
       "description": "Boot and upgrade via container images",
       "language": "Rust",
       "merged_prs": 2,
@@ -262,7 +262,7 @@
     {
       "repo": "sched-ext/scx",
       "url": "https://github.com/sched-ext/scx",
-      "stars": 2314,
+      "stars": 2315,
       "description": "sched_ext schedulers and tools",
       "language": "C",
       "merged_prs": 5,
@@ -296,7 +296,7 @@
     {
       "repo": "sous-labs/songe",
       "url": "https://github.com/sous-labs/songe",
-      "stars": 1371,
+      "stars": 1372,
       "description": "A training engine for your local model, using your idle compute",
       "language": "Python",
       "merged_prs": 24,
@@ -313,7 +313,7 @@
     {
       "repo": "Seafoam-Labs/Shelly-ALPM",
       "url": "https://github.com/Seafoam-Labs/Shelly-ALPM",
-      "stars": 1346,
+      "stars": 1347,
       "description": "Pacman alternative for ArchLinux, designed with you in mind.",
       "language": "Zig",
       "merged_prs": 5,
@@ -364,7 +364,7 @@
     {
       "repo": "iamd3vil/blobasaur",
       "url": "https://github.com/iamd3vil/blobasaur",
-      "stars": 545,
+      "stars": 544,
       "description": "A Blob store based on SQLite compatible with Redis protocol",
       "language": "Rust",
       "merged_prs": 4,

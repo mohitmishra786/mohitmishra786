@@ -56,11 +56,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Recently merged PRs
 
 <!-- RECENT-PRS:START -->
+- [youki-dev/youki#4023](https://github.com/youki-dev/youki/pull/4023): fix\(libcgroups\): fail when a rootless container cannot join an existing cgroup, merged 2026-12-29
 - [awslabs/aidlc-workflows#4650](https://github.com/awslabs/aidlc-workflows/pull/4650): fix\(codekb\): an edit to a tracked file that .gitignore also matches makes the CodeKB…, merged 2026-12-26
 - [awslabs/aidlc-workflows#4649](https://github.com/awslabs/aidlc-workflows/pull/4649): fix\(source\): a .aidlc-source-paths.json that cannot be used is named in plain words…, merged 2026-12-26
 - [wattlint/watt-sampler#7](https://github.com/wattlint/watt-sampler/pull/7): ci: fix flaky macOS tests and a clippy error, merged 2026-12-25
 - [awslabs/aidlc-workflows#4648](https://github.com/awslabs/aidlc-workflows/pull/4648): fix\(config\): switching .kiro from kiro-v2 to kiro keeps the team's MCP servers \(\#4647\), merged 2026-12-25
-- [wattlint/watt-sampler#6](https://github.com/wattlint/watt-sampler/pull/6): build\(deps\): update crates and workflow actions, merged 2026-12-23
 <!-- RECENT-PRS:END -->
 
 <details>
@@ -71,7 +71,7 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 - [awslabs/aidlc-workflows#4700](https://github.com/awslabs/aidlc-workflows/pull/4700): fix\(config\): adding a harness on a fresh clone combines the .gitignore part another…, opened 2026-12-26
 - [Green-Software-Foundation/if-carmen#32](https://github.com/Green-Software-Foundation/if-carmen/pull/32): fix\(carbon-service\): raise Impact Framework errors from worker threads, opened 2026-12-23
 - [youki-dev/youki#4025](https://github.com/youki-dev/youki/pull/4025): fix\(libcontainer\): let delete kill a container left outside its cgroup, opened 2026-12-22
-- [youki-dev/youki#4023](https://github.com/youki-dev/youki/pull/4023): fix\(libcgroups\): fail when a rootless container cannot join an existing cgroup, opened 2026-12-22
+- [microsoft/apm#7673](https://github.com/microsoft/apm/pull/7673): feat\(antigravity\): deploy agents to .agents/agents with validated frontmatter, opened 2026-12-22
 <!-- OPEN-PRS:END -->
 
 </details>
@@ -103,11 +103,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Recently closed</b></summary>
 
 <!-- CLOSED-ISSUES:START -->
+- [youki-dev/youki#4022](https://github.com/youki-dev/youki/issues/4022): \[Bug\]: rootless create succeeds when the container cannot join its existing cgroup, resolved 2026-12-29
 - [awslabs/aidlc-workflows#4645](https://github.com/awslabs/aidlc-workflows/issues/4645): \[Bug\]: codekb-scope-diff skips tracked files that .gitignore also matches, so a stale…, resolved 2026-12-26
 - [awslabs/aidlc-workflows#4646](https://github.com/awslabs/aidlc-workflows/issues/4646): \[Bug\]: an invalid .aidlc-source-paths.json is reported only as…, resolved 2026-12-26
 - [awslabs/aidlc-workflows#4647](https://github.com/awslabs/aidlc-workflows/issues/4647): \[Bug\]: switching .kiro from kiro-v2 to kiro deletes the team's MCP servers in…, resolved 2026-12-25
 - [Green-Software-Foundation/if#1181](https://github.com/Green-Software-Foundation/if/issues/1181): if-run crashes on Linux when lsb\_release is not installed, resolved 2026-12-23
-- [youki-dev/youki#3965](https://github.com/youki-dev/youki/issues/3965): \[Bug\]: youki exec ignores the container's process settings \(user, cwd, umask, rlimits…, resolved 2026-12-21
 <!-- CLOSED-ISSUES:END -->
 
 </details>
