@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-28",
+  "generated_at": "2026-12-29",
   "total_repositories": 60,
-  "total_code_lines": 573265,
-  "total_files": 8534,
+  "total_code_lines": 621039,
+  "total_files": 8681,
   "languages": [
     {
       "language": "Python",
-      "files": 1298,
-      "blank": 38985,
-      "comment": 34746,
-      "code": 171399
+      "files": 1432,
+      "blank": 44720,
+      "comment": 38287,
+      "code": 215909
     },
     {
       "language": "TypeScript",
@@ -27,10 +27,10 @@
     },
     {
       "language": "Rust",
-      "files": 727,
-      "blank": 4452,
-      "comment": 7068,
-      "code": 50101
+      "files": 736,
+      "blank": 4672,
+      "comment": 7467,
+      "code": 53135
     },
     {
       "language": "Assembly",
@@ -55,17 +55,17 @@
     },
     {
       "language": "YAML",
-      "files": 215,
+      "files": 217,
       "blank": 3093,
-      "comment": 959,
-      "code": 18131
+      "comment": 961,
+      "code": 18156
     },
     {
       "language": "TOML",
       "files": 148,
-      "blank": 1857,
-      "comment": 300,
-      "code": 12140
+      "blank": 1858,
+      "comment": 301,
+      "code": 12147
     },
     {
       "language": "JavaScript",
@@ -112,6 +112,10 @@
   ],
   "top_repos": [
     {
+      "repo": "mohitmishra786/notectomy",
+      "code": 66634
+    },
+    {
       "repo": "mohitmishra786/weirling",
       "code": 60175
     },
@@ -134,10 +138,6 @@
     {
       "repo": "mohitmishra786/aurora-dev",
       "code": 27636
-    },
-    {
-      "repo": "mohitmishra786/notectomy",
-      "code": 22013
     },
     {
       "repo": "mohitmishra786/mohit-portfolio",
@@ -176,20 +176,20 @@
       "code": 12933
     },
     {
+      "repo": "mohitmishra786/agenthub",
+      "code": 10790
+    },
+    {
       "repo": "mohitmishra786/inside-the-machine",
       "code": 10308
     },
     {
+      "repo": "mohitmishra786/memcage",
+      "code": 10063
+    },
+    {
       "repo": "mohitmishra786/yt-setup",
       "code": 9667
-    },
-    {
-      "repo": "mohitmishra786/agenthub",
-      "code": 9495
-    },
-    {
-      "repo": "mohitmishra786/control",
-      "code": 8818
     }
   ],
   "contributions": {
