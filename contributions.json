@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T06:52:19Z",
+  "generated_at": "2026-12-29T12:50:14Z",
   "username": "mohitmishra786",
   "total_merged_prs": 249,
   "total_repos": 38,
@@ -7,7 +7,7 @@
     {
       "repo": "flutter/flutter",
       "url": "https://github.com/flutter/flutter",
-      "stars": 181909,
+      "stars": 181910,
       "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
       "language": "Dart",
       "merged_prs": 1,
@@ -24,7 +24,7 @@
     {
       "repo": "ggml-org/llama.cpp",
       "url": "https://github.com/ggml-org/llama.cpp",
-      "stars": 141119,
+      "stars": 141151,
       "description": "LLM inference in C/C++",
       "language": "C++",
       "merged_prs": 1,
@@ -41,7 +41,7 @@
     {
       "repo": "llvm/llvm-project",
       "url": "https://github.com/llvm/llvm-project",
-      "stars": 42023,
+      "stars": 42026,
       "description": "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.",
       "language": "LLVM",
       "merged_prs": 1,
@@ -58,7 +58,7 @@
     {
       "repo": "jenkinsci/jenkins",
       "url": "https://github.com/jenkinsci/jenkins",
-      "stars": 26879,
+      "stars": 26881,
       "description": "Jenkins automation server",
       "language": "Java",
       "merged_prs": 1,
@@ -75,7 +75,7 @@
     {
       "repo": "systemd/systemd",
       "url": "https://github.com/systemd/systemd",
-      "stars": 17185,
+      "stars": 17186,
       "description": "The systemd System and Service Manager ",
       "language": "C",
       "merged_prs": 3,
@@ -92,7 +92,7 @@
     {
       "repo": "winsw/winsw",
       "url": "https://github.com/winsw/winsw",
-      "stars": 14556,
+      "stars": 14557,
       "description": "A wrapper executable that can run any executable as a Windows service, in a permissive license.",
       "language": "C#",
       "merged_prs": 12,
@@ -109,7 +109,7 @@
     {
       "repo": "microsoft/mimalloc",
       "url": "https://github.com/microsoft/mimalloc",
-      "stars": 13676,
+      "stars": 13677,
       "description": "mimalloc is a compact general purpose allocator with excellent performance.",
       "language": "C",
       "merged_prs": 2,
@@ -126,7 +126,7 @@
     {
       "repo": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "stars": 8418,
+      "stars": 8430,
       "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
       "language": "Rust",
       "merged_prs": 46,
@@ -143,7 +143,7 @@
     {
       "repo": "youki-dev/youki",
       "url": "https://github.com/youki-dev/youki",
-      "stars": 7780,
+      "stars": 7781,
       "description": "A container runtime written in Rust",
       "language": "Rust",
       "merged_prs": 3,
@@ -160,7 +160,7 @@
     {
       "repo": "awslabs/aidlc-workflows",
       "url": "https://github.com/awslabs/aidlc-workflows",
-      "stars": 7591,
+      "stars": 7596,
       "description": "AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents",
       "language": "TypeScript",
       "merged_prs": 3,
@@ -177,7 +177,7 @@
     {
       "repo": "kirodotdev/KiroCrew",
       "url": "https://github.com/kirodotdev/KiroCrew",
-      "stars": 5578,
+      "stars": 5582,
       "description": "A persistent workspace for development work that self-improves and continues beyond one session.",
       "language": "Python",
       "merged_prs": 1,
@@ -194,7 +194,7 @@
     {
       "repo": "microsoft/apm",
       "url": "https://github.com/microsoft/apm",
-      "stars": 4669,
+      "stars": 4672,
       "description": "Agent Package Manager",
       "language": "Python",
       "merged_prs": 1,
@@ -228,7 +228,7 @@
     {
       "repo": "perses/perses",
       "url": "https://github.com/perses/perses",
-      "stars": 2612,
+      "stars": 2611,
       "description": "The CNCF sandbox for observability visualisation. Supports Prometheus, Tempo, Loki, Pyroscope, and more!",
       "language": "Go",
       "merged_prs": 1,
