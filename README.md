@@ -56,11 +56,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Recently merged PRs
 
 <!-- RECENT-PRS:START -->
+- [awslabs/aidlc-workflows#4700](https://github.com/awslabs/aidlc-workflows/pull/4700): fix\(config\): adding a harness on a fresh clone combines the .gitignore part another…, merged 2026-12-29
 - [youki-dev/youki#4023](https://github.com/youki-dev/youki/pull/4023): fix\(libcgroups\): fail when a rootless container cannot join an existing cgroup, merged 2026-12-29
 - [awslabs/aidlc-workflows#4650](https://github.com/awslabs/aidlc-workflows/pull/4650): fix\(codekb\): an edit to a tracked file that .gitignore also matches makes the CodeKB…, merged 2026-12-26
 - [awslabs/aidlc-workflows#4649](https://github.com/awslabs/aidlc-workflows/pull/4649): fix\(source\): a .aidlc-source-paths.json that cannot be used is named in plain words…, merged 2026-12-26
 - [wattlint/watt-sampler#7](https://github.com/wattlint/watt-sampler/pull/7): ci: fix flaky macOS tests and a clippy error, merged 2026-12-25
-- [awslabs/aidlc-workflows#4648](https://github.com/awslabs/aidlc-workflows/pull/4648): fix\(config\): switching .kiro from kiro-v2 to kiro keeps the team's MCP servers \(\#4647\), merged 2026-12-25
 <!-- RECENT-PRS:END -->
 
 <details>
@@ -68,10 +68,10 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 
 <!-- OPEN-PRS:START -->
 - [awslabs/aidlc-workflows#4701](https://github.com/awslabs/aidlc-workflows/pull/4701): feat\(doctor\): doctor says how much instruction text each tool puts into every chat, and…, opened 2026-12-26
-- [awslabs/aidlc-workflows#4700](https://github.com/awslabs/aidlc-workflows/pull/4700): fix\(config\): adding a harness on a fresh clone combines the .gitignore part another…, opened 2026-12-26
 - [Green-Software-Foundation/if-carmen#32](https://github.com/Green-Software-Foundation/if-carmen/pull/32): fix\(carbon-service\): raise Impact Framework errors from worker threads, opened 2026-12-23
 - [youki-dev/youki#4025](https://github.com/youki-dev/youki/pull/4025): fix\(libcontainer\): let delete kill a container left outside its cgroup, opened 2026-12-22
 - [microsoft/apm#7673](https://github.com/microsoft/apm/pull/7673): feat\(antigravity\): deploy agents to .agents/agents with validated frontmatter, opened 2026-12-22
+- [AmadeusITGroup/ai-primitives-hub#822](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/822): fix\(ci\): stop random test timeouts in the Windows job, opened 2026-12-22
 <!-- OPEN-PRS:END -->
 
 </details>
@@ -103,11 +103,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Recently closed</b></summary>
 
 <!-- CLOSED-ISSUES:START -->
+- [awslabs/aidlc-workflows#4352](https://github.com/awslabs/aidlc-workflows/issues/4352): \[Bug\]: Adding a second harness on a fresh clone fails with "managed block has no…, resolved 2026-12-29
 - [youki-dev/youki#4022](https://github.com/youki-dev/youki/issues/4022): \[Bug\]: rootless create succeeds when the container cannot join its existing cgroup, resolved 2026-12-29
 - [awslabs/aidlc-workflows#4645](https://github.com/awslabs/aidlc-workflows/issues/4645): \[Bug\]: codekb-scope-diff skips tracked files that .gitignore also matches, so a stale…, resolved 2026-12-26
 - [awslabs/aidlc-workflows#4646](https://github.com/awslabs/aidlc-workflows/issues/4646): \[Bug\]: an invalid .aidlc-source-paths.json is reported only as…, resolved 2026-12-26
 - [awslabs/aidlc-workflows#4647](https://github.com/awslabs/aidlc-workflows/issues/4647): \[Bug\]: switching .kiro from kiro-v2 to kiro deletes the team's MCP servers in…, resolved 2026-12-25
-- [Green-Software-Foundation/if#1181](https://github.com/Green-Software-Foundation/if/issues/1181): if-run crashes on Linux when lsb\_release is not installed, resolved 2026-12-23
 <!-- CLOSED-ISSUES:END -->
 
 </details>
@@ -116,11 +116,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Open in my own repos</b></summary>
 
 <!-- OWN-OPEN-ISSUES:START -->
+- [mohitmishra786/agenthub#1](https://github.com/mohitmishra786/agenthub/issues/1): feat\(handoff\): Zero-LLM, target-agnostic handoff engine with rate-limit rescue and…, opened 2026-12-29
 - [mohitmishra786/mimalloc#5](https://github.com/mohitmishra786/mimalloc/issues/5): Docs: deprecated option name in readme, size option units, aligned\_at offset limit…, opened 2026-11-21
 - [mohitmishra786/mimalloc#4](https://github.com/mohitmishra786/mimalloc/issues/4): test-api realloc-shrink-huge fails with MIMALLOC\_PURGE\_DELAY=-1, opened 2026-11-21
 - [mohitmishra786/mimalloc#3](https://github.com/mohitmishra786/mimalloc/issues/3): MI\_TRACK=VALGRIND: false invalid free in Debug builds, intermittent invalid read in…, opened 2026-11-21
 - [mohitmishra786/low-level-dev-skills#36](https://github.com/mohitmishra786/low-level-dev-skills/issues/36): Coverage follow-up: Intel PT/record-replay, CXL, gccrs, opened 2026-11-20
-- [mohitmishra786/portfolio#17](https://github.com/mohitmishra786/portfolio/issues/17): Update project links from deleted forks to upstream OmdenaAI repos, opened 2026-10-25
 <!-- OWN-OPEN-ISSUES:END -->
 
 </details>
