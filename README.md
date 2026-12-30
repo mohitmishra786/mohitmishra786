@@ -80,11 +80,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Recently merged into my own repos</b></summary>
 
 <!-- RECENT-OWN-MERGES:START -->
+- [mohitmishra786/first-principles#4](https://github.com/mohitmishra786/first-principles/pull/4): Make CI catch broken links, ignored compilers and vanished tests, merged 2026-12-30
+- [mohitmishra786/first-principles#3](https://github.com/mohitmishra786/first-principles/pull/3): Challenge every lesson with a plausible wrong answer, merged 2026-12-30
+- [mohitmishra786/first-principles#2](https://github.com/mohitmishra786/first-principles/pull/2): Document contribution and maintenance process, merged 2026-12-30
+- [mohitmishra786/first-principles#1](https://github.com/mohitmishra786/first-principles/pull/1): Check standalone skill contents and preserve the MIT notice, merged 2026-12-30
 - [mohitmishra786/memcage#3](https://github.com/mohitmishra786/memcage/pull/3): Library interfaces for multi-threaded callers, and release checksums \(0.1.1\), merged 2026-12-28
-- [mohitmishra786/memcage#2](https://github.com/mohitmishra786/memcage/pull/2): Set the workspace version to 0.1.0, merged 2026-12-27
-- [mohitmishra786/memcage#1](https://github.com/mohitmishra786/memcage/pull/1): Implement the sandbox, leases, watchdog, caches, microVM backend, and CLI, merged 2026-12-27
-- [mohitmishra786/understandingCompiler#1](https://github.com/mohitmishra786/understandingCompiler/pull/1): Add three examples, and Compiler Explorer links for the exercises, merged 2026-12-25
-- [mohitmishra786/distrolab#34](https://github.com/mohitmishra786/distrolab/pull/34): Use distrolab 1.1.1 in the action and the extension, merged 2026-12-24
 <!-- RECENT-OWN-MERGES:END -->
 
 </details>
