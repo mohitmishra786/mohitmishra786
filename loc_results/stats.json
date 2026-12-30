@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-29",
-  "total_repositories": 60,
-  "total_code_lines": 621039,
-  "total_files": 8681,
+  "generated_at": "2026-12-30",
+  "total_repositories": 59,
+  "total_code_lines": 578234,
+  "total_files": 8541,
   "languages": [
     {
       "language": "Python",
-      "files": 1432,
-      "blank": 44720,
-      "comment": 38287,
-      "code": 215909
+      "files": 1264,
+      "blank": 36933,
+      "comment": 31879,
+      "code": 150457
     },
     {
       "language": "TypeScript",
@@ -19,18 +19,18 @@
       "code": 100738
     },
     {
+      "language": "Rust",
+      "files": 785,
+      "blank": 4943,
+      "comment": 8928,
+      "code": 76668
+    },
+    {
       "language": "C",
       "files": 1756,
       "blank": 8039,
       "comment": 6825,
       "code": 56554
-    },
-    {
-      "language": "Rust",
-      "files": 736,
-      "blank": 4672,
-      "comment": 7467,
-      "code": 53135
     },
     {
       "language": "Assembly",
@@ -55,24 +55,24 @@
     },
     {
       "language": "YAML",
-      "files": 217,
-      "blank": 3093,
+      "files": 214,
+      "blank": 3092,
       "comment": 961,
-      "code": 18156
+      "code": 18134
     },
     {
       "language": "TOML",
-      "files": 148,
-      "blank": 1858,
-      "comment": 301,
-      "code": 12147
+      "files": 149,
+      "blank": 1859,
+      "comment": 303,
+      "code": 12187
     },
     {
       "language": "JavaScript",
-      "files": 126,
+      "files": 127,
       "blank": 1567,
-      "comment": 1272,
-      "code": 11395
+      "comment": 1276,
+      "code": 11444
     },
     {
       "language": "Swift",
@@ -90,10 +90,10 @@
     },
     {
       "language": "Bourne Shell",
-      "files": 259,
-      "blank": 753,
-      "comment": 900,
-      "code": 6298
+      "files": 257,
+      "blank": 750,
+      "comment": 897,
+      "code": 6263
     },
     {
       "language": "SWIG",
@@ -111,10 +111,6 @@
     }
   ],
   "top_repos": [
-    {
-      "repo": "mohitmishra786/notectomy",
-      "code": 66634
-    },
     {
       "repo": "mohitmishra786/weirling",
       "code": 60175
@@ -134,6 +130,10 @@
     {
       "repo": "mohitmishra786/matchquill",
       "code": 39245
+    },
+    {
+      "repo": "mohitmishra786/agenthub",
+      "code": 34619
     },
     {
       "repo": "mohitmishra786/aurora-dev",
@@ -176,10 +176,6 @@
       "code": 12933
     },
     {
-      "repo": "mohitmishra786/agenthub",
-      "code": 10790
-    },
-    {
       "repo": "mohitmishra786/inside-the-machine",
       "code": 10308
     },
@@ -190,12 +186,16 @@
     {
       "repo": "mohitmishra786/yt-setup",
       "code": 9667
+    },
+    {
+      "repo": "mohitmishra786/control",
+      "code": 8818
     }
   ],
   "contributions": {
-    "prs": 204,
-    "added": 52296,
-    "removed": 24603,
+    "prs": 206,
+    "added": 52566,
+    "removed": 24634,
     "languages": [
       {
         "name": "Python",
@@ -204,13 +204,13 @@
       },
       {
         "name": "Rust",
-        "added": 10746,
-        "removed": 1719
+        "added": 10795,
+        "removed": 1735
       },
       {
         "name": "TypeScript",
-        "added": 10049,
-        "removed": 1523
+        "added": 10270,
+        "removed": 1538
       },
       {
         "name": "Other",
@@ -360,6 +360,11 @@
         "removed": 76
       },
       {
+        "name": "awslabs/aidlc-workflows",
+        "added": 671,
+        "removed": 75
+      },
+      {
         "name": "nanomq/nanomq",
         "added": 599,
         "removed": 1
@@ -380,11 +385,6 @@
         "removed": 175
       },
       {
-        "name": "awslabs/aidlc-workflows",
-        "added": 450,
-        "removed": 60
-      },
-      {
         "name": "Seafoam-Labs/Shelly-ALPM",
         "added": 355,
         "removed": 22
@@ -400,14 +400,14 @@
         "removed": 12
       },
       {
+        "name": "youki-dev/youki",
+        "added": 220,
+        "removed": 83
+      },
+      {
         "name": "OmdenaAI/omdena-colombia-career-recommender-system",
         "added": 199,
         "removed": 1
-      },
-      {
-        "name": "youki-dev/youki",
-        "added": 171,
-        "removed": 67
       },
       {
         "name": "OmdenaAI/lagos-chapter-water-availability",

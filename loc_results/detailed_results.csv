@@ -1,10 +1,10 @@
 Repository,Language,Files,Blank,Comment,Code
-mohitmishra786/agenthub,Rust,49,145,180,10111
-mohitmishra786/agenthub,TOML,13,26,8,302
-mohitmishra786/agenthub,YAML,2,11,0,109
-mohitmishra786/agenthub,Python,1,9,7,80
-mohitmishra786/agenthub,SQL,5,0,4,67
-mohitmishra786/agenthub,JavaScript,4,0,0,62
+mohitmishra786/agenthub,Rust,98,416,1641,33644
+mohitmishra786/agenthub,TOML,15,31,10,376
+mohitmishra786/agenthub,Python,1,18,11,168
+mohitmishra786/agenthub,SQL,8,0,24,149
+mohitmishra786/agenthub,YAML,2,11,0,112
+mohitmishra786/agenthub,JavaScript,5,0,4,111
 mohitmishra786/agenthub,HTML,1,0,0,59
 mohitmishra786/agentop,Go,71,1266,463,8040
 mohitmishra786/agentop,YAML,11,55,5,497
@@ -208,11 +208,6 @@ mohitmishra786/never,YAML,4,52,25,179
 mohitmishra786/never,Bourne Shell,1,38,34,143
 mohitmishra786/never,JavaScript,2,13,13,72
 mohitmishra786/never,Ruby,1,3,0,15
-mohitmishra786/notectomy,Python,168,7796,6412,65540
-mohitmishra786/notectomy,TeX,21,137,48,1000
-mohitmishra786/notectomy,Bourne Shell,2,3,3,35
-mohitmishra786/notectomy,TOML,1,4,0,34
-mohitmishra786/notectomy,YAML,3,1,0,25
 mohitmishra786/portfolio,TypeScript,57,304,73,3593
 mohitmishra786/portfolio,CSS,1,12,0,147
 mohitmishra786/portfolio,YAML,1,3,21,65
