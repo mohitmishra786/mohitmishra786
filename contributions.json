@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:52:04Z",
+  "generated_at": "2026-12-30T12:50:16Z",
   "username": "mohitmishra786",
   "total_merged_prs": 250,
   "total_repos": 38,
@@ -7,7 +7,7 @@
     {
       "repo": "flutter/flutter",
       "url": "https://github.com/flutter/flutter",
-      "stars": 181917,
+      "stars": 181920,
       "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
       "language": "Dart",
       "merged_prs": 1,
@@ -24,7 +24,7 @@
     {
       "repo": "ggml-org/llama.cpp",
       "url": "https://github.com/ggml-org/llama.cpp",
-      "stars": 141240,
+      "stars": 141273,
       "description": "LLM inference in C/C++",
       "language": "C++",
       "merged_prs": 1,
@@ -41,7 +41,7 @@
     {
       "repo": "llvm/llvm-project",
       "url": "https://github.com/llvm/llvm-project",
-      "stars": 42027,
+      "stars": 42028,
       "description": "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.",
       "language": "LLVM",
       "merged_prs": 1,
@@ -58,7 +58,7 @@
     {
       "repo": "jenkinsci/jenkins",
       "url": "https://github.com/jenkinsci/jenkins",
-      "stars": 26879,
+      "stars": 26880,
       "description": "Jenkins automation server",
       "language": "Java",
       "merged_prs": 1,
@@ -92,7 +92,7 @@
     {
       "repo": "winsw/winsw",
       "url": "https://github.com/winsw/winsw",
-      "stars": 14558,
+      "stars": 14559,
       "description": "A wrapper executable that can run any executable as a Windows service, in a permissive license.",
       "language": "C#",
       "merged_prs": 12,
@@ -126,7 +126,7 @@
     {
       "repo": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "stars": 8597,
+      "stars": 8647,
       "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
       "language": "Rust",
       "merged_prs": 46,
@@ -143,7 +143,7 @@
     {
       "repo": "youki-dev/youki",
       "url": "https://github.com/youki-dev/youki",
-      "stars": 7782,
+      "stars": 7781,
       "description": "A container runtime written in Rust",
       "language": "Rust",
       "merged_prs": 3,
@@ -160,7 +160,7 @@
     {
       "repo": "awslabs/aidlc-workflows",
       "url": "https://github.com/awslabs/aidlc-workflows",
-      "stars": 7618,
+      "stars": 7628,
       "description": "AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents",
       "language": "TypeScript",
       "merged_prs": 4,
@@ -177,7 +177,7 @@
     {
       "repo": "kirodotdev/KiroCrew",
       "url": "https://github.com/kirodotdev/KiroCrew",
-      "stars": 5586,
+      "stars": 5587,
       "description": "A persistent workspace for development work that self-improves and continues beyond one session.",
       "language": "Python",
       "merged_prs": 1,
@@ -211,7 +211,7 @@
     {
       "repo": "nanomq/nanomq",
       "url": "https://github.com/nanomq/nanomq",
-      "stars": 2681,
+      "stars": 2682,
       "description": "An ultra-lightweight and blazing-fast Messaging  Bus/MQTT Broker for Edge & SDV",
       "language": "C",
       "merged_prs": 2,
@@ -228,7 +228,7 @@
     {
       "repo": "perses/perses",
       "url": "https://github.com/perses/perses",
-      "stars": 2612,
+      "stars": 2613,
       "description": "The CNCF sandbox for observability visualisation. Supports Prometheus, Tempo, Loki, Pyroscope, and more!",
       "language": "Go",
       "merged_prs": 1,
@@ -313,7 +313,7 @@
     {
       "repo": "Seafoam-Labs/Shelly-ALPM",
       "url": "https://github.com/Seafoam-Labs/Shelly-ALPM",
-      "stars": 1348,
+      "stars": 1347,
       "description": "Pacman alternative for ArchLinux, designed with you in mind.",
       "language": "Zig",
       "merged_prs": 5,
@@ -330,7 +330,7 @@
     {
       "repo": "edgcpp/compiler",
       "url": "https://github.com/edgcpp/compiler",
-      "stars": 1078,
+      "stars": 1077,
       "description": "The Open EDG C & C++ Compiler Project",
       "language": "C",
       "merged_prs": 10,
