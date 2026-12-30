@@ -48,7 +48,7 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 | [systemd/systemd](https://github.com/systemd/systemd) | man: document all LoadState values | [3](https://github.com/systemd/systemd/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 17.2k |
 | [sched-ext/scx](https://github.com/sched-ext/scx) | scx\_mlfq fix for RT drain on not-yet-created DSQs; README kernel-config note | [5](https://github.com/sched-ext/scx/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 2.3k |
 | [edgcpp/compiler](https://github.com/edgcpp/compiler) | C++ front-end fixes: auto deduction from void, 128-bit integer limits, \<meta\>/reflection | [10](https://github.com/edgcpp/compiler/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 1.1k |
-| [sched-ext/scx-loader](https://github.com/sched-ext/scx-loader) | Removed leftover scxtui references from README and scxctl | [1](https://github.com/sched-ext/scx-loader/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 53 |
+| [sched-ext/scx-loader](https://github.com/sched-ext/scx-loader) | Removed leftover scxtui references from README and scxctl | [1](https://github.com/sched-ext/scx-loader/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 52 |
 <!-- FEATURED-CONTRIBUTIONS:END -->
 
 <sub>Merged PRs into public repositories I don't own, refreshed every 6 hours by <a href=".github/workflows/recent-activity.yml">recent-activity.yml</a> (data: <a href="contributions.json">contributions.json</a>).</sub>
@@ -67,11 +67,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Open PRs</b></summary>
 
 <!-- OPEN-PRS:START -->
+- [awslabs/aidlc-workflows#4784](https://github.com/awslabs/aidlc-workflows/pull/4784): perf\(kiro-ide\): the card before a tool call loads the engine once, opened 2026-12-29
+- [awslabs/aidlc-workflows#4783](https://github.com/awslabs/aidlc-workflows/pull/4783): fix\(rules\): after a memory file changes mid-chat, a step sends that file and points at…, opened 2026-12-29
+- [awslabs/aidlc-workflows#4782](https://github.com/awslabs/aidlc-workflows/pull/4782): perf\(build\): a native aidlc start parses only the parts of the engine its command loads, opened 2026-12-29
 - [awslabs/aidlc-workflows#4701](https://github.com/awslabs/aidlc-workflows/pull/4701): feat\(doctor\): doctor says how much instruction text each tool puts into every chat, and…, opened 2026-12-26
 - [Green-Software-Foundation/if-carmen#32](https://github.com/Green-Software-Foundation/if-carmen/pull/32): fix\(carbon-service\): raise Impact Framework errors from worker threads, opened 2026-12-23
-- [youki-dev/youki#4025](https://github.com/youki-dev/youki/pull/4025): fix\(libcontainer\): let delete kill a container left outside its cgroup, opened 2026-12-22
-- [microsoft/apm#7673](https://github.com/microsoft/apm/pull/7673): feat\(antigravity\): deploy agents to .agents/agents with validated frontmatter, opened 2026-12-22
-- [AmadeusITGroup/ai-primitives-hub#822](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/822): fix\(ci\): stop random test timeouts in the Windows job, opened 2026-12-22
 <!-- OPEN-PRS:END -->
 
 </details>
@@ -92,11 +92,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Issues I've reported
 
 <!-- OPEN-ISSUES:START -->
+- [awslabs/aidlc-workflows#4780](https://github.com/awslabs/aidlc-workflows/issues/4780): \[Feature\]: Fill the usage ledger on GitHub Copilot from the CLI's own session log, opened 2026-12-29
+- [awslabs/aidlc-workflows#4779](https://github.com/awslabs/aidlc-workflows/issues/4779): \[Bug\]: On Kiro IDE one shell or write card still starts up to five more engines, opened 2026-12-29
+- [awslabs/aidlc-workflows#4778](https://github.com/awslabs/aidlc-workflows/issues/4778): \[Bug\]: After a team rule changes mid-chat, every later step sends the full rules again…, opened 2026-12-29
+- [awslabs/aidlc-workflows#4777](https://github.com/awslabs/aidlc-workflows/issues/4777): \[Feature\]: Build the native binary with \`--splitting\`, so a start stops parsing the…, opened 2026-12-29
 - [awslabs/aidlc-workflows#4628](https://github.com/awslabs/aidlc-workflows/issues/4628): \[Feature\]: Configurable knowledge/rule freshness defaults and lazy steering budget…, opened 2026-12-23
-- [Green-Software-Foundation/if-carmen#31](https://github.com/Green-Software-Foundation/if-carmen/issues/31): \[BUG\] Reports show 0 emissions and the daemon exits 0 when Impact Framework fails, opened 2026-12-23
-- [microsoft/apm#7676](https://github.com/microsoft/apm/issues/7676): \[FEATURE\] Grok Build target: deploy hooks \(.grok/hooks/\) and MCP servers…, opened 2026-12-22
-- [microsoft/apm#7675](https://github.com/microsoft/apm/issues/7675): \[FEATURE\] Deploy Antigravity rules and hooks at user scope \(\~/.gemini/config\), opened 2026-12-22
-- [youki-dev/youki#4024](https://github.com/youki-dev/youki/issues/4024): \[Bug\]: delete fails for a rootless container that has no cgroup of its own, opened 2026-12-22
 <!-- OPEN-ISSUES:END -->
 
 <details>
