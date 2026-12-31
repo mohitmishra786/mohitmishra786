@@ -41,7 +41,7 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <!-- FEATURED-CONTRIBUTIONS:START -->
 | Repository | What I worked on | Merged PRs | Stars |
 |---|---|---:|---:|
-| [flutter/flutter](https://github.com/flutter/flutter) | \[flutter\_tools\] Find Chromium on Linux when google-chrome is not on the PATH | [1](https://github.com/flutter/flutter/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 181.9k |
+| [flutter/flutter](https://github.com/flutter/flutter) | \[flutter\_tools\] Find Chromium on Linux when google-chrome is not on the PATH | [1](https://github.com/flutter/flutter/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 182k |
 | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 141.4k |
 | [llvm/llvm-project](https://github.com/llvm/llvm-project) | \[clang\] Convert to a C23 enum with bool underlying type like bool | [1](https://github.com/llvm/llvm-project/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 42k |
 | [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) | Set page title on the build's Recorded Fingerprints page | [1](https://github.com/jenkinsci/jenkins/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 26.9k |
@@ -67,11 +67,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Open PRs</b></summary>
 
 <!-- OPEN-PRS:START -->
+- [awslabs/aidlc-workflows#4816](https://github.com/awslabs/aidlc-workflows/pull/4816): fix\(kiro\): a guard that crashes lets the call through and is named by doctor, opened 2026-12-31
 - [awslabs/aidlc-workflows#4783](https://github.com/awslabs/aidlc-workflows/pull/4783): fix\(rules\): after a memory file changes mid-chat, a step sends that file and points at…, opened 2026-12-29
 - [awslabs/aidlc-workflows#4782](https://github.com/awslabs/aidlc-workflows/pull/4782): perf\(build\): a native aidlc start parses only the parts of the engine its command loads, opened 2026-12-29
 - [awslabs/aidlc-workflows#4701](https://github.com/awslabs/aidlc-workflows/pull/4701): feat\(doctor\): doctor says how much instruction text each tool puts into every chat, and…, opened 2026-12-26
 - [Green-Software-Foundation/if-carmen#32](https://github.com/Green-Software-Foundation/if-carmen/pull/32): fix\(carbon-service\): raise Impact Framework errors from worker threads, opened 2026-12-23
-- [youki-dev/youki#4025](https://github.com/youki-dev/youki/pull/4025): fix\(libcontainer\): let delete kill a container left outside its cgroup, opened 2026-12-22
 <!-- OPEN-PRS:END -->
 
 </details>
@@ -80,11 +80,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Recently merged into my own repos</b></summary>
 
 <!-- RECENT-OWN-MERGES:START -->
+- [mohitmishra786/first-principles#7](https://github.com/mohitmishra786/first-principles/pull/7): Prepare version 1.0.0, merged 2026-12-31
+- [mohitmishra786/first-principles#6](https://github.com/mohitmishra786/first-principles/pull/6): Complete the collection with 18 skills and a plugin, merged 2026-12-31
 - [mohitmishra786/first-principles#5](https://github.com/mohitmishra786/first-principles/pull/5): Update instructions now that the repository is public, merged 2026-12-30
 - [mohitmishra786/first-principles#4](https://github.com/mohitmishra786/first-principles/pull/4): Make CI catch broken links, ignored compilers and vanished tests, merged 2026-12-30
 - [mohitmishra786/first-principles#3](https://github.com/mohitmishra786/first-principles/pull/3): Challenge every lesson with a plausible wrong answer, merged 2026-12-30
-- [mohitmishra786/first-principles#2](https://github.com/mohitmishra786/first-principles/pull/2): Document contribution and maintenance process, merged 2026-12-30
-- [mohitmishra786/first-principles#1](https://github.com/mohitmishra786/first-principles/pull/1): Check standalone skill contents and preserve the MIT notice, merged 2026-12-30
 <!-- RECENT-OWN-MERGES:END -->
 
 </details>
@@ -92,11 +92,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Issues I've reported
 
 <!-- OPEN-ISSUES:START -->
+- [awslabs/aidlc-workflows#4815](https://github.com/awslabs/aidlc-workflows/issues/4815): \[Bug\]: On Kiro CLI and Kiro IDE a guard that crashes lets the call through and leaves…, opened 2026-12-31
 - [awslabs/aidlc-workflows#4780](https://github.com/awslabs/aidlc-workflows/issues/4780): \[Feature\]: Fill the usage ledger on GitHub Copilot from the CLI's own session log, opened 2026-12-29
 - [awslabs/aidlc-workflows#4778](https://github.com/awslabs/aidlc-workflows/issues/4778): \[Bug\]: After a team rule changes mid-chat, every later step sends the full rules again…, opened 2026-12-29
 - [awslabs/aidlc-workflows#4777](https://github.com/awslabs/aidlc-workflows/issues/4777): \[Feature\]: Build the native binary with \`--splitting\`, so a start stops parsing the…, opened 2026-12-29
 - [awslabs/aidlc-workflows#4628](https://github.com/awslabs/aidlc-workflows/issues/4628): \[Feature\]: Configurable knowledge/rule freshness defaults and lazy steering budget…, opened 2026-12-23
-- [Green-Software-Foundation/if-carmen#31](https://github.com/Green-Software-Foundation/if-carmen/issues/31): \[BUG\] Reports show 0 emissions and the daemon exits 0 when Impact Framework fails, opened 2026-12-23
 <!-- OPEN-ISSUES:END -->
 
 <details>
