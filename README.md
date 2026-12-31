@@ -48,7 +48,7 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 | [systemd/systemd](https://github.com/systemd/systemd) | man: document all LoadState values | [3](https://github.com/systemd/systemd/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 17.2k |
 | [sched-ext/scx](https://github.com/sched-ext/scx) | scx\_mlfq fix for RT drain on not-yet-created DSQs; README kernel-config note | [5](https://github.com/sched-ext/scx/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 2.3k |
 | [edgcpp/compiler](https://github.com/edgcpp/compiler) | C++ front-end fixes: auto deduction from void, 128-bit integer limits, \<meta\>/reflection | [10](https://github.com/edgcpp/compiler/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 1.1k |
-| [sched-ext/scx-loader](https://github.com/sched-ext/scx-loader) | Removed leftover scxtui references from README and scxctl | [1](https://github.com/sched-ext/scx-loader/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 52 |
+| [sched-ext/scx-loader](https://github.com/sched-ext/scx-loader) | Removed leftover scxtui references from README and scxctl | [1](https://github.com/sched-ext/scx-loader/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 53 |
 <!-- FEATURED-CONTRIBUTIONS:END -->
 
 <sub>Merged PRs into public repositories I don't own, refreshed every 6 hours by <a href=".github/workflows/recent-activity.yml">recent-activity.yml</a> (data: <a href="contributions.json">contributions.json</a>).</sub>
@@ -80,11 +80,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <summary><b>Recently merged into my own repos</b></summary>
 
 <!-- RECENT-OWN-MERGES:START -->
+- [mohitmishra786/first-principles#5](https://github.com/mohitmishra786/first-principles/pull/5): Update instructions now that the repository is public, merged 2026-12-30
 - [mohitmishra786/first-principles#4](https://github.com/mohitmishra786/first-principles/pull/4): Make CI catch broken links, ignored compilers and vanished tests, merged 2026-12-30
 - [mohitmishra786/first-principles#3](https://github.com/mohitmishra786/first-principles/pull/3): Challenge every lesson with a plausible wrong answer, merged 2026-12-30
 - [mohitmishra786/first-principles#2](https://github.com/mohitmishra786/first-principles/pull/2): Document contribution and maintenance process, merged 2026-12-30
 - [mohitmishra786/first-principles#1](https://github.com/mohitmishra786/first-principles/pull/1): Check standalone skill contents and preserve the MIT notice, merged 2026-12-30
-- [mohitmishra786/memcage#3](https://github.com/mohitmishra786/memcage/pull/3): Library interfaces for multi-threaded callers, and release checksums \(0.1.1\), merged 2026-12-28
 <!-- RECENT-OWN-MERGES:END -->
 
 </details>
