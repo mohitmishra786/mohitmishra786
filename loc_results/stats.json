@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-30",
-  "total_repositories": 59,
-  "total_code_lines": 578234,
-  "total_files": 8541,
+  "generated_at": "2026-12-31",
+  "total_repositories": 60,
+  "total_code_lines": 580478,
+  "total_files": 8594,
   "languages": [
     {
       "language": "Python",
-      "files": 1264,
-      "blank": 36933,
-      "comment": 31879,
-      "code": 150457
+      "files": 1307,
+      "blank": 37251,
+      "comment": 31967,
+      "code": 152424
     },
     {
       "language": "TypeScript",
@@ -20,17 +20,17 @@
     },
     {
       "language": "Rust",
-      "files": 785,
-      "blank": 4943,
+      "files": 789,
+      "blank": 4946,
       "comment": 8928,
-      "code": 76668
+      "code": 76710
     },
     {
       "language": "C",
-      "files": 1756,
-      "blank": 8039,
-      "comment": 6825,
-      "code": 56554
+      "files": 1758,
+      "blank": 8044,
+      "comment": 6826,
+      "code": 56605
     },
     {
       "language": "Assembly",
@@ -55,10 +55,10 @@
     },
     {
       "language": "YAML",
-      "files": 214,
-      "blank": 3092,
-      "comment": 961,
-      "code": 18134
+      "files": 218,
+      "blank": 3096,
+      "comment": 963,
+      "code": 18318
     },
     {
       "language": "TOML",

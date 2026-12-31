@@ -158,35 +158,35 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 </p>
 
 <!-- LOC-STATS-START -->
-![Lines of code in my public repos: 578,234](https://img.shields.io/badge/code%20in%20my%20public%20repos-578.23k%20lines-blue) ![Lines added in merged PRs to other projects: 52,566](https://img.shields.io/badge/added%20via%20merged%20PRs%20to%20other%20projects-52.57k%20lines-green)
+![Lines of code in my public repos: 580,478](https://img.shields.io/badge/code%20in%20my%20public%20repos-580.48k%20lines-blue) ![Lines added in merged PRs to other projects: 52,566](https://img.shields.io/badge/added%20via%20merged%20PRs%20to%20other%20projects-52.57k%20lines-green)
 
 <details>
 <summary>Lines-of-code details</summary>
 
-_As of 2026-12-30. Counts own public, non-fork, non-archived repositories (cloc, excluding data/docs formats and vendored/build directories)._
+_As of 2026-12-31. Counts own public, non-fork, non-archived repositories (cloc, excluding data/docs formats and vendored/build directories)._
 
 | Metric | Count |
 |--------|------:|
-| Repositories counted | 59 |
+| Repositories counted | 60 |
 | Empty repositories skipped | 4 |
 | Failed repositories | 0 |
-| Files | 8,541 |
-| Code lines | 578,234 |
-| Comment lines | 70,490 |
-| Blank lines | 88,961 |
+| Files | 8,594 |
+| Code lines | 580,478 |
+| Comment lines | 70,581 |
+| Blank lines | 89,291 |
 
 **Top 15 languages by code lines**
 
 | Language | Files | Code | Comment | Blank |
 |----------|------:|-----:|--------:|------:|
-| Python | 1,264 | 150,457 | 31,879 | 36,933 |
+| Python | 1,307 | 152,424 | 31,967 | 37,251 |
 | TypeScript | 884 | 100,738 | 8,202 | 13,410 |
-| Rust | 785 | 76,668 | 8,928 | 4,943 |
-| C | 1,756 | 56,554 | 6,825 | 8,039 |
+| Rust | 789 | 76,710 | 8,928 | 4,946 |
+| C | 1,758 | 56,605 | 6,826 | 8,044 |
 | Assembly | 2,181 | 44,147 | 4,776 | 221 |
 | Go | 320 | 40,789 | 1,761 | 5,483 |
 | CSS | 43 | 29,998 | 603 | 3,638 |
-| YAML | 214 | 18,134 | 961 | 3,092 |
+| YAML | 218 | 18,318 | 963 | 3,096 |
 | TOML | 149 | 12,187 | 303 | 1,859 |
 | JavaScript | 127 | 11,444 | 1,276 | 1,567 |
 | Swift | 51 | 8,251 | 1,938 | 2,347 |
