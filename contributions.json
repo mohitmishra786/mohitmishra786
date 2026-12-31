@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-31T06:52:57Z",
+  "generated_at": "2026-12-31T12:50:25Z",
   "username": "mohitmishra786",
-  "total_merged_prs": 250,
+  "total_merged_prs": 251,
   "total_repos": 38,
   "repos": [
     {
       "repo": "flutter/flutter",
       "url": "https://github.com/flutter/flutter",
-      "stars": 181938,
+      "stars": 181941,
       "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
       "language": "Dart",
       "merged_prs": 1,
@@ -24,7 +24,7 @@
     {
       "repo": "ggml-org/llama.cpp",
       "url": "https://github.com/ggml-org/llama.cpp",
-      "stars": 141372,
+      "stars": 141405,
       "description": "LLM inference in C/C++",
       "language": "C++",
       "merged_prs": 1,
@@ -41,7 +41,7 @@
     {
       "repo": "llvm/llvm-project",
       "url": "https://github.com/llvm/llvm-project",
-      "stars": 42043,
+      "stars": 42049,
       "description": "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.",
       "language": "LLVM",
       "merged_prs": 1,
@@ -58,7 +58,7 @@
     {
       "repo": "jenkinsci/jenkins",
       "url": "https://github.com/jenkinsci/jenkins",
-      "stars": 26885,
+      "stars": 26886,
       "description": "Jenkins automation server",
       "language": "Java",
       "merged_prs": 1,
@@ -92,7 +92,7 @@
     {
       "repo": "winsw/winsw",
       "url": "https://github.com/winsw/winsw",
-      "stars": 14560,
+      "stars": 14561,
       "description": "A wrapper executable that can run any executable as a Windows service, in a permissive license.",
       "language": "C#",
       "merged_prs": 12,
@@ -109,7 +109,7 @@
     {
       "repo": "microsoft/mimalloc",
       "url": "https://github.com/microsoft/mimalloc",
-      "stars": 13676,
+      "stars": 13677,
       "description": "mimalloc is a compact general purpose allocator with excellent performance.",
       "language": "C",
       "merged_prs": 2,
@@ -126,7 +126,7 @@
     {
       "repo": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "stars": 8720,
+      "stars": 8736,
       "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
       "language": "Rust",
       "merged_prs": 46,
@@ -143,7 +143,7 @@
     {
       "repo": "youki-dev/youki",
       "url": "https://github.com/youki-dev/youki",
-      "stars": 7781,
+      "stars": 7785,
       "description": "A container runtime written in Rust",
       "language": "Rust",
       "merged_prs": 3,
@@ -160,24 +160,24 @@
     {
       "repo": "awslabs/aidlc-workflows",
       "url": "https://github.com/awslabs/aidlc-workflows",
-      "stars": 7666,
+      "stars": 7670,
       "description": "AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents",
       "language": "TypeScript",
-      "merged_prs": 4,
+      "merged_prs": 5,
       "merged_prs_url": "https://github.com/awslabs/aidlc-workflows/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786",
-      "summary": "fix(config): adding a harness on a fresh clone combines the .gitignore part another harness wrote (#4352)",
+      "summary": "perf(kiro-ide): the card before a tool call loads the engine once",
       "featured": false,
       "latest_pr": {
-        "number": 4700,
-        "title": "fix(config): adding a harness on a fresh clone combines the .gitignore part another harness wrote (#4352)",
-        "url": "https://github.com/awslabs/aidlc-workflows/pull/4700",
-        "merged_at": "2026-12-29"
+        "number": 4784,
+        "title": "perf(kiro-ide): the card before a tool call loads the engine once",
+        "url": "https://github.com/awslabs/aidlc-workflows/pull/4784",
+        "merged_at": "2026-12-31"
       }
     },
     {
       "repo": "kirodotdev/KiroCrew",
       "url": "https://github.com/kirodotdev/KiroCrew",
-      "stars": 5601,
+      "stars": 5603,
       "description": "A persistent workspace for development work that self-improves and continues beyond one session.",
       "language": "Python",
       "merged_prs": 1,
@@ -194,7 +194,7 @@
     {
       "repo": "microsoft/apm",
       "url": "https://github.com/microsoft/apm",
-      "stars": 4690,
+      "stars": 4691,
       "description": "Agent Package Manager",
       "language": "Python",
       "merged_prs": 1,
@@ -296,7 +296,7 @@
     {
       "repo": "sous-labs/songe",
       "url": "https://github.com/sous-labs/songe",
-      "stars": 1377,
+      "stars": 1378,
       "description": "A training engine for your local model, using your idle compute",
       "language": "Python",
       "merged_prs": 24,
@@ -347,7 +347,7 @@
     {
       "repo": "microsoft/nvx",
       "url": "https://github.com/microsoft/nvx",
-      "stars": 927,
+      "stars": 928,
       "description": "Cross-Platform Micro-VM Sandbox for Agentic Workloads",
       "language": "Rust",
       "merged_prs": 2,
@@ -364,7 +364,7 @@
     {
       "repo": "iamd3vil/blobasaur",
       "url": "https://github.com/iamd3vil/blobasaur",
-      "stars": 546,
+      "stars": 547,
       "description": "A Blob store based on SQLite compatible with Redis protocol",
       "language": "Rust",
       "merged_prs": 4,

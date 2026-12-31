@@ -56,22 +56,22 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Recently merged PRs
 
 <!-- RECENT-PRS:START -->
+- [awslabs/aidlc-workflows#4784](https://github.com/awslabs/aidlc-workflows/pull/4784): perf\(kiro-ide\): the card before a tool call loads the engine once, merged 2026-12-31
 - [awslabs/aidlc-workflows#4700](https://github.com/awslabs/aidlc-workflows/pull/4700): fix\(config\): adding a harness on a fresh clone combines the .gitignore part another…, merged 2026-12-29
 - [youki-dev/youki#4023](https://github.com/youki-dev/youki/pull/4023): fix\(libcgroups\): fail when a rootless container cannot join an existing cgroup, merged 2026-12-29
 - [awslabs/aidlc-workflows#4650](https://github.com/awslabs/aidlc-workflows/pull/4650): fix\(codekb\): an edit to a tracked file that .gitignore also matches makes the CodeKB…, merged 2026-12-26
 - [awslabs/aidlc-workflows#4649](https://github.com/awslabs/aidlc-workflows/pull/4649): fix\(source\): a .aidlc-source-paths.json that cannot be used is named in plain words…, merged 2026-12-26
-- [wattlint/watt-sampler#7](https://github.com/wattlint/watt-sampler/pull/7): ci: fix flaky macOS tests and a clippy error, merged 2026-12-25
 <!-- RECENT-PRS:END -->
 
 <details>
 <summary><b>Open PRs</b></summary>
 
 <!-- OPEN-PRS:START -->
-- [awslabs/aidlc-workflows#4784](https://github.com/awslabs/aidlc-workflows/pull/4784): perf\(kiro-ide\): the card before a tool call loads the engine once, opened 2026-12-29
 - [awslabs/aidlc-workflows#4783](https://github.com/awslabs/aidlc-workflows/pull/4783): fix\(rules\): after a memory file changes mid-chat, a step sends that file and points at…, opened 2026-12-29
 - [awslabs/aidlc-workflows#4782](https://github.com/awslabs/aidlc-workflows/pull/4782): perf\(build\): a native aidlc start parses only the parts of the engine its command loads, opened 2026-12-29
 - [awslabs/aidlc-workflows#4701](https://github.com/awslabs/aidlc-workflows/pull/4701): feat\(doctor\): doctor says how much instruction text each tool puts into every chat, and…, opened 2026-12-26
 - [Green-Software-Foundation/if-carmen#32](https://github.com/Green-Software-Foundation/if-carmen/pull/32): fix\(carbon-service\): raise Impact Framework errors from worker threads, opened 2026-12-23
+- [youki-dev/youki#4025](https://github.com/youki-dev/youki/pull/4025): fix\(libcontainer\): let delete kill a container left outside its cgroup, opened 2026-12-22
 <!-- OPEN-PRS:END -->
 
 </details>
@@ -93,21 +93,21 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 
 <!-- OPEN-ISSUES:START -->
 - [awslabs/aidlc-workflows#4780](https://github.com/awslabs/aidlc-workflows/issues/4780): \[Feature\]: Fill the usage ledger on GitHub Copilot from the CLI's own session log, opened 2026-12-29
-- [awslabs/aidlc-workflows#4779](https://github.com/awslabs/aidlc-workflows/issues/4779): \[Bug\]: On Kiro IDE one shell or write card still starts up to five more engines, opened 2026-12-29
 - [awslabs/aidlc-workflows#4778](https://github.com/awslabs/aidlc-workflows/issues/4778): \[Bug\]: After a team rule changes mid-chat, every later step sends the full rules again…, opened 2026-12-29
 - [awslabs/aidlc-workflows#4777](https://github.com/awslabs/aidlc-workflows/issues/4777): \[Feature\]: Build the native binary with \`--splitting\`, so a start stops parsing the…, opened 2026-12-29
 - [awslabs/aidlc-workflows#4628](https://github.com/awslabs/aidlc-workflows/issues/4628): \[Feature\]: Configurable knowledge/rule freshness defaults and lazy steering budget…, opened 2026-12-23
+- [Green-Software-Foundation/if-carmen#31](https://github.com/Green-Software-Foundation/if-carmen/issues/31): \[BUG\] Reports show 0 emissions and the daemon exits 0 when Impact Framework fails, opened 2026-12-23
 <!-- OPEN-ISSUES:END -->
 
 <details>
 <summary><b>Recently closed</b></summary>
 
 <!-- CLOSED-ISSUES:START -->
+- [awslabs/aidlc-workflows#4779](https://github.com/awslabs/aidlc-workflows/issues/4779): \[Bug\]: On Kiro IDE one shell or write card still starts up to five more engines, resolved 2026-12-31
 - [awslabs/aidlc-workflows#4352](https://github.com/awslabs/aidlc-workflows/issues/4352): \[Bug\]: Adding a second harness on a fresh clone fails with "managed block has no…, resolved 2026-12-29
 - [youki-dev/youki#4022](https://github.com/youki-dev/youki/issues/4022): \[Bug\]: rootless create succeeds when the container cannot join its existing cgroup, resolved 2026-12-29
 - [awslabs/aidlc-workflows#4645](https://github.com/awslabs/aidlc-workflows/issues/4645): \[Bug\]: codekb-scope-diff skips tracked files that .gitignore also matches, so a stale…, resolved 2026-12-26
 - [awslabs/aidlc-workflows#4646](https://github.com/awslabs/aidlc-workflows/issues/4646): \[Bug\]: an invalid .aidlc-source-paths.json is reported only as…, resolved 2026-12-26
-- [awslabs/aidlc-workflows#4647](https://github.com/awslabs/aidlc-workflows/issues/4647): \[Bug\]: switching .kiro from kiro-v2 to kiro deletes the team's MCP servers in…, resolved 2026-12-25
 <!-- CLOSED-ISSUES:END -->
 
 </details>
