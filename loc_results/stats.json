@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-31",
+  "generated_at": "2027-01-01",
   "total_repositories": 60,
-  "total_code_lines": 580478,
-  "total_files": 8594,
+  "total_code_lines": 581759,
+  "total_files": 8649,
   "languages": [
     {
       "language": "Python",
-      "files": 1307,
-      "blank": 37251,
-      "comment": 31967,
-      "code": 152424
+      "files": 1361,
+      "blank": 37621,
+      "comment": 32172,
+      "code": 153676
     },
     {
       "language": "TypeScript",
@@ -27,10 +27,10 @@
     },
     {
       "language": "C",
-      "files": 1758,
-      "blank": 8044,
-      "comment": 6826,
-      "code": 56605
+      "files": 1759,
+      "blank": 8049,
+      "comment": 6827,
+      "code": 56634
     },
     {
       "language": "Assembly",
@@ -193,9 +193,9 @@
     }
   ],
   "contributions": {
-    "prs": 206,
-    "added": 52566,
-    "removed": 24634,
+    "prs": 207,
+    "added": 52810,
+    "removed": 24635,
     "languages": [
       {
         "name": "Python",
@@ -209,8 +209,8 @@
       },
       {
         "name": "TypeScript",
-        "added": 10270,
-        "removed": 1538
+        "added": 10514,
+        "removed": 1539
       },
       {
         "name": "Other",
@@ -361,8 +361,8 @@
       },
       {
         "name": "awslabs/aidlc-workflows",
-        "added": 671,
-        "removed": 75
+        "added": 915,
+        "removed": 76
       },
       {
         "name": "nanomq/nanomq",

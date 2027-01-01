@@ -1,23 +1,23 @@
-_As of 2026-12-31. Counts own public, non-fork, non-archived repositories (cloc, excluding data/docs formats and vendored/build directories)._
+_As of 2027-01-01. Counts own public, non-fork, non-archived repositories (cloc, excluding data/docs formats and vendored/build directories)._
 
 | Metric | Count |
 |--------|------:|
 | Repositories counted | 60 |
 | Empty repositories skipped | 4 |
 | Failed repositories | 0 |
-| Files | 8,594 |
-| Code lines | 580,478 |
-| Comment lines | 70,581 |
-| Blank lines | 89,291 |
+| Files | 8,649 |
+| Code lines | 581,759 |
+| Comment lines | 70,787 |
+| Blank lines | 89,666 |
 
 **Top 15 languages by code lines**
 
 | Language | Files | Code | Comment | Blank |
 |----------|------:|-----:|--------:|------:|
-| Python | 1,307 | 152,424 | 31,967 | 37,251 |
+| Python | 1,361 | 153,676 | 32,172 | 37,621 |
 | TypeScript | 884 | 100,738 | 8,202 | 13,410 |
 | Rust | 789 | 76,710 | 8,928 | 4,946 |
-| C | 1,758 | 56,605 | 6,826 | 8,044 |
+| C | 1,759 | 56,634 | 6,827 | 8,049 |
 | Assembly | 2,181 | 44,147 | 4,776 | 221 |
 | Go | 320 | 40,789 | 1,761 | 5,483 |
 | CSS | 43 | 29,998 | 603 | 3,638 |
@@ -55,13 +55,13 @@ _As of 2026-12-31. Counts own public, non-fork, non-archived repositories (cloc,
 | [mohitmishra786/yt-setup](https://github.com/mohitmishra786/yt-setup) | 9,667 |
 | [mohitmishra786/control](https://github.com/mohitmishra786/control) | 8,818 |
 
-**Lines changed in my 206 merged PRs to other people's public repos**: +52,566 / -24,634 _(from the PR file diffs; data, docs, lockfiles and notebooks excluded)_
+**Lines changed in my 207 merged PRs to other people's public repos**: +52,810 / -24,635 _(from the PR file diffs; data, docs, lockfiles and notebooks excluded)_
 
 | Language | Added | Removed |
 |----------|------:|--------:|
 | Python | 17,833 | 687 |
 | Rust | 10,795 | 1,735 |
-| TypeScript | 10,270 | 1,538 |
+| TypeScript | 10,514 | 1,539 |
 | Other | 4,060 | 202 |
 | Dart | 2,525 | 1,022 |
 | YAML | 2,460 | 2,003 |
