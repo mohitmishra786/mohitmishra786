@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:50:09Z",
+  "generated_at": "2027-01-01T00:58:17Z",
   "username": "mohitmishra786",
   "total_merged_prs": 251,
   "total_repos": 38,
@@ -7,7 +7,7 @@
     {
       "repo": "flutter/flutter",
       "url": "https://github.com/flutter/flutter",
-      "stars": 181952,
+      "stars": 181979,
       "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
       "language": "Dart",
       "merged_prs": 1,
@@ -24,7 +24,7 @@
     {
       "repo": "ggml-org/llama.cpp",
       "url": "https://github.com/ggml-org/llama.cpp",
-      "stars": 141431,
+      "stars": 141447,
       "description": "LLM inference in C/C++",
       "language": "C++",
       "merged_prs": 1,
@@ -58,7 +58,7 @@
     {
       "repo": "jenkinsci/jenkins",
       "url": "https://github.com/jenkinsci/jenkins",
-      "stars": 26887,
+      "stars": 26888,
       "description": "Jenkins automation server",
       "language": "Java",
       "merged_prs": 1,
@@ -109,7 +109,7 @@
     {
       "repo": "microsoft/mimalloc",
       "url": "https://github.com/microsoft/mimalloc",
-      "stars": 13677,
+      "stars": 13678,
       "description": "mimalloc is a compact general purpose allocator with excellent performance.",
       "language": "C",
       "merged_prs": 2,
@@ -126,8 +126,8 @@
     {
       "repo": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "stars": 8753,
-      "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+      "stars": 8764,
+      "description": "Fast Anything is an open-source profiler and code optimizer for developers and AI coding agents.",
       "language": "Rust",
       "merged_prs": 46,
       "merged_prs_url": "https://github.com/EL4CTEO/fast-anything/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786",
@@ -160,7 +160,7 @@
     {
       "repo": "awslabs/aidlc-workflows",
       "url": "https://github.com/awslabs/aidlc-workflows",
-      "stars": 7676,
+      "stars": 7677,
       "description": "AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents",
       "language": "TypeScript",
       "merged_prs": 5,
@@ -177,7 +177,7 @@
     {
       "repo": "kirodotdev/KiroCrew",
       "url": "https://github.com/kirodotdev/KiroCrew",
-      "stars": 5604,
+      "stars": 5607,
       "description": "A persistent workspace for development work that self-improves and continues beyond one session.",
       "language": "Python",
       "merged_prs": 1,
@@ -194,7 +194,7 @@
     {
       "repo": "microsoft/apm",
       "url": "https://github.com/microsoft/apm",
-      "stars": 4692,
+      "stars": 4693,
       "description": "Agent Package Manager",
       "language": "Python",
       "merged_prs": 1,
@@ -228,7 +228,7 @@
     {
       "repo": "perses/perses",
       "url": "https://github.com/perses/perses",
-      "stars": 2614,
+      "stars": 2615,
       "description": "The CNCF sandbox for observability visualisation. Supports Prometheus, Tempo, Loki, Pyroscope, and more!",
       "language": "Go",
       "merged_prs": 1,
