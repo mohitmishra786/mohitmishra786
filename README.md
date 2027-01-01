@@ -42,8 +42,8 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 | Repository | What I worked on | Merged PRs | Stars |
 |---|---|---:|---:|
 | [flutter/flutter](https://github.com/flutter/flutter) | \[flutter\_tools\] Find Chromium on Linux when google-chrome is not on the PATH | [1](https://github.com/flutter/flutter/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 182k |
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 141.4k |
-| [llvm/llvm-project](https://github.com/llvm/llvm-project) | \[clang\] Convert to a C23 enum with bool underlying type like bool | [1](https://github.com/llvm/llvm-project/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 42k |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ggml/gguf : avoid creating invalid enum values from untrusted file data | [1](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 141.5k |
+| [llvm/llvm-project](https://github.com/llvm/llvm-project) | \[clang\] Convert to a C23 enum with bool underlying type like bool | [1](https://github.com/llvm/llvm-project/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 42.1k |
 | [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) | Set page title on the build's Recorded Fingerprints page | [1](https://github.com/jenkinsci/jenkins/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 26.9k |
 | [systemd/systemd](https://github.com/systemd/systemd) | man: document all LoadState values | [3](https://github.com/systemd/systemd/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 17.2k |
 | [sched-ext/scx](https://github.com/sched-ext/scx) | scx\_mlfq fix for RT drain on not-yet-created DSQs; README kernel-config note | [5](https://github.com/sched-ext/scx/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786) | 2.3k |
@@ -56,11 +56,11 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Recently merged PRs
 
 <!-- RECENT-PRS:START -->
+- [awslabs/aidlc-workflows#4783](https://github.com/awslabs/aidlc-workflows/pull/4783): fix\(rules\): after a memory file changes mid-chat, a step sends that file and points at…, merged 2027-01-01
 - [awslabs/aidlc-workflows#4784](https://github.com/awslabs/aidlc-workflows/pull/4784): perf\(kiro-ide\): the card before a tool call loads the engine once, merged 2026-12-31
 - [awslabs/aidlc-workflows#4700](https://github.com/awslabs/aidlc-workflows/pull/4700): fix\(config\): adding a harness on a fresh clone combines the .gitignore part another…, merged 2026-12-29
 - [youki-dev/youki#4023](https://github.com/youki-dev/youki/pull/4023): fix\(libcgroups\): fail when a rootless container cannot join an existing cgroup, merged 2026-12-29
 - [awslabs/aidlc-workflows#4650](https://github.com/awslabs/aidlc-workflows/pull/4650): fix\(codekb\): an edit to a tracked file that .gitignore also matches makes the CodeKB…, merged 2026-12-26
-- [awslabs/aidlc-workflows#4649](https://github.com/awslabs/aidlc-workflows/pull/4649): fix\(source\): a .aidlc-source-paths.json that cannot be used is named in plain words…, merged 2026-12-26
 <!-- RECENT-PRS:END -->
 
 <details>
@@ -69,9 +69,9 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 <!-- OPEN-PRS:START -->
 - [AmadeusITGroup/ai-primitives-hub#835](https://github.com/AmadeusITGroup/ai-primitives-hub/pull/835): fix\(vscode\): stop background work from opening the GitHub sign-in dialog, opened 2026-12-31
 - [awslabs/aidlc-workflows#4816](https://github.com/awslabs/aidlc-workflows/pull/4816): fix\(kiro\): a guard that crashes lets the call through and is named by doctor, opened 2026-12-31
-- [awslabs/aidlc-workflows#4783](https://github.com/awslabs/aidlc-workflows/pull/4783): fix\(rules\): after a memory file changes mid-chat, a step sends that file and points at…, opened 2026-12-29
 - [awslabs/aidlc-workflows#4782](https://github.com/awslabs/aidlc-workflows/pull/4782): perf\(build\): a native aidlc start parses only the parts of the engine its command loads, opened 2026-12-29
 - [awslabs/aidlc-workflows#4701](https://github.com/awslabs/aidlc-workflows/pull/4701): feat\(doctor\): doctor says how much instruction text each tool puts into every chat, and…, opened 2026-12-26
+- [Green-Software-Foundation/if-carmen#32](https://github.com/Green-Software-Foundation/if-carmen/pull/32): fix\(carbon-service\): raise Impact Framework errors from worker threads, opened 2026-12-23
 <!-- OPEN-PRS:END -->
 
 </details>
@@ -95,19 +95,19 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 - [AmadeusITGroup/ai-primitives-hub#834](https://github.com/AmadeusITGroup/ai-primitives-hub/issues/834): \[Bug\]: Cancelling GitHub sign-in is not remembered, so background sync re-prompts once…, opened 2026-12-31
 - [awslabs/aidlc-workflows#4815](https://github.com/awslabs/aidlc-workflows/issues/4815): \[Bug\]: On Kiro CLI and Kiro IDE a guard that crashes lets the call through and leaves…, opened 2026-12-31
 - [awslabs/aidlc-workflows#4780](https://github.com/awslabs/aidlc-workflows/issues/4780): \[Feature\]: Fill the usage ledger on GitHub Copilot from the CLI's own session log, opened 2026-12-29
-- [awslabs/aidlc-workflows#4778](https://github.com/awslabs/aidlc-workflows/issues/4778): \[Bug\]: After a team rule changes mid-chat, every later step sends the full rules again…, opened 2026-12-29
 - [awslabs/aidlc-workflows#4777](https://github.com/awslabs/aidlc-workflows/issues/4777): \[Feature\]: Build the native binary with \`--splitting\`, so a start stops parsing the…, opened 2026-12-29
+- [awslabs/aidlc-workflows#4628](https://github.com/awslabs/aidlc-workflows/issues/4628): \[Feature\]: Configurable knowledge/rule freshness defaults and lazy steering budget…, opened 2026-12-23
 <!-- OPEN-ISSUES:END -->
 
 <details>
 <summary><b>Recently closed</b></summary>
 
 <!-- CLOSED-ISSUES:START -->
+- [awslabs/aidlc-workflows#4778](https://github.com/awslabs/aidlc-workflows/issues/4778): \[Bug\]: After a team rule changes mid-chat, every later step sends the full rules again…, resolved 2027-01-01
 - [awslabs/aidlc-workflows#4779](https://github.com/awslabs/aidlc-workflows/issues/4779): \[Bug\]: On Kiro IDE one shell or write card still starts up to five more engines, resolved 2026-12-31
 - [awslabs/aidlc-workflows#4352](https://github.com/awslabs/aidlc-workflows/issues/4352): \[Bug\]: Adding a second harness on a fresh clone fails with "managed block has no…, resolved 2026-12-29
 - [youki-dev/youki#4022](https://github.com/youki-dev/youki/issues/4022): \[Bug\]: rootless create succeeds when the container cannot join its existing cgroup, resolved 2026-12-29
 - [awslabs/aidlc-workflows#4645](https://github.com/awslabs/aidlc-workflows/issues/4645): \[Bug\]: codekb-scope-diff skips tracked files that .gitignore also matches, so a stale…, resolved 2026-12-26
-- [awslabs/aidlc-workflows#4646](https://github.com/awslabs/aidlc-workflows/issues/4646): \[Bug\]: an invalid .aidlc-source-paths.json is reported only as…, resolved 2026-12-26
 <!-- CLOSED-ISSUES:END -->
 
 </details>
