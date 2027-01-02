@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-02T06:50:19Z",
+  "generated_at": "2027-01-02T13:03:57Z",
   "username": "mohitmishra786",
-  "total_merged_prs": 253,
+  "total_merged_prs": 255,
   "total_repos": 38,
   "repos": [
     {
@@ -24,7 +24,7 @@
     {
       "repo": "ggml-org/llama.cpp",
       "url": "https://github.com/ggml-org/llama.cpp",
-      "stars": 141608,
+      "stars": 141630,
       "description": "LLM inference in C/C++",
       "language": "C++",
       "merged_prs": 1,
@@ -41,7 +41,7 @@
     {
       "repo": "llvm/llvm-project",
       "url": "https://github.com/llvm/llvm-project",
-      "stars": 42062,
+      "stars": 42064,
       "description": "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.",
       "language": "LLVM",
       "merged_prs": 1,
@@ -58,7 +58,7 @@
     {
       "repo": "jenkinsci/jenkins",
       "url": "https://github.com/jenkinsci/jenkins",
-      "stars": 26888,
+      "stars": 26889,
       "description": "Jenkins automation server",
       "language": "Java",
       "merged_prs": 1,
@@ -75,7 +75,7 @@
     {
       "repo": "systemd/systemd",
       "url": "https://github.com/systemd/systemd",
-      "stars": 17194,
+      "stars": 17193,
       "description": "The systemd System and Service Manager ",
       "language": "C",
       "merged_prs": 3,
@@ -92,7 +92,7 @@
     {
       "repo": "winsw/winsw",
       "url": "https://github.com/winsw/winsw",
-      "stars": 14564,
+      "stars": 14565,
       "description": "A wrapper executable that can run any executable as a Windows service, in a permissive license.",
       "language": "C#",
       "merged_prs": 12,
@@ -109,7 +109,7 @@
     {
       "repo": "microsoft/mimalloc",
       "url": "https://github.com/microsoft/mimalloc",
-      "stars": 13686,
+      "stars": 13687,
       "description": "mimalloc is a compact general purpose allocator with excellent performance.",
       "language": "C",
       "merged_prs": 2,
@@ -126,7 +126,7 @@
     {
       "repo": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "stars": 8850,
+      "stars": 8870,
       "description": "Know why your code is slow, and whether your fix worked. Performance analysis for developers and AI agents.",
       "language": "Rust",
       "merged_prs": 46,
@@ -143,7 +143,7 @@
     {
       "repo": "youki-dev/youki",
       "url": "https://github.com/youki-dev/youki",
-      "stars": 7788,
+      "stars": 7789,
       "description": "A container runtime written in Rust",
       "language": "Rust",
       "merged_prs": 3,
@@ -160,24 +160,24 @@
     {
       "repo": "awslabs/aidlc-workflows",
       "url": "https://github.com/awslabs/aidlc-workflows",
-      "stars": 7693,
+      "stars": 7695,
       "description": "AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents",
       "language": "TypeScript",
-      "merged_prs": 7,
+      "merged_prs": 9,
       "merged_prs_url": "https://github.com/awslabs/aidlc-workflows/pulls?q=is%3Apr%20is%3Amerged%20author%3Amohitmishra786",
-      "summary": "perf(build): a native aidlc start parses only the parts of the engine its command loads",
+      "summary": "perf(hooks): the status hook loads the utility tool only when a task moves the stage",
       "featured": false,
       "latest_pr": {
-        "number": 4782,
-        "title": "perf(build): a native aidlc start parses only the parts of the engine its command loads",
-        "url": "https://github.com/awslabs/aidlc-workflows/pull/4782",
-        "merged_at": "2027-01-01"
+        "number": 4829,
+        "title": "perf(hooks): the status hook loads the utility tool only when a task moves the stage",
+        "url": "https://github.com/awslabs/aidlc-workflows/pull/4829",
+        "merged_at": "2027-01-02"
       }
     },
     {
       "repo": "kirodotdev/KiroCrew",
       "url": "https://github.com/kirodotdev/KiroCrew",
-      "stars": 5614,
+      "stars": 5616,
       "description": "A persistent workspace for development work that self-improves and continues beyond one session.",
       "language": "Python",
       "merged_prs": 1,

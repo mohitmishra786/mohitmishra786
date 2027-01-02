@@ -56,22 +56,22 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Recently merged PRs
 
 <!-- RECENT-PRS:START -->
+- [awslabs/aidlc-workflows#4829](https://github.com/awslabs/aidlc-workflows/pull/4829): perf\(hooks\): the status hook loads the utility tool only when a task moves the stage, merged 2027-01-02
+- [awslabs/aidlc-workflows#4827](https://github.com/awslabs/aidlc-workflows/pull/4827): test\(unit\): two macOS test files no longer fail on a small runner or on Bun's own cache, merged 2027-01-02
 - [awslabs/aidlc-workflows#4782](https://github.com/awslabs/aidlc-workflows/pull/4782): perf\(build\): a native aidlc start parses only the parts of the engine its command loads, merged 2027-01-01
 - [awslabs/aidlc-workflows#4783](https://github.com/awslabs/aidlc-workflows/pull/4783): fix\(rules\): after a memory file changes mid-chat, a step sends that file and points at…, merged 2027-01-01
 - [awslabs/aidlc-workflows#4784](https://github.com/awslabs/aidlc-workflows/pull/4784): perf\(kiro-ide\): the card before a tool call loads the engine once, merged 2026-12-31
-- [awslabs/aidlc-workflows#4700](https://github.com/awslabs/aidlc-workflows/pull/4700): fix\(config\): adding a harness on a fresh clone combines the .gitignore part another…, merged 2026-12-29
-- [youki-dev/youki#4023](https://github.com/youki-dev/youki/pull/4023): fix\(libcgroups\): fail when a rootless container cannot join an existing cgroup, merged 2026-12-29
 <!-- RECENT-PRS:END -->
 
 <details>
 <summary><b>Open PRs</b></summary>
 
 <!-- OPEN-PRS:START -->
+- [awslabs/aidlc-workflows#4841](https://github.com/awslabs/aidlc-workflows/pull/4841): perf\(windows\): a start with no unfinished uninstall no longer loads the engine library, opened 2027-01-02
+- [awslabs/aidlc-workflows#4839](https://github.com/awslabs/aidlc-workflows/pull/4839): fix\(orchestrate\): an invalid default scope is recorded in the project asked about, opened 2027-01-02
+- [awslabs/aidlc-workflows#4837](https://github.com/awslabs/aidlc-workflows/pull/4837): docs\(rules\): how to choose a stale\_after date, opened 2027-01-02
 - [awslabs/aidlc-workflows#4835](https://github.com/awslabs/aidlc-workflows/pull/4835): fix\(codex\): a core hook that fails on its own leaves its error line for doctor, opened 2027-01-01
 - [awslabs/aidlc-workflows#4833](https://github.com/awslabs/aidlc-workflows/pull/4833): perf\(build\): the native aidlc runs the core hooks it carries instead of reading them…, opened 2027-01-01
-- [awslabs/aidlc-workflows#4831](https://github.com/awslabs/aidlc-workflows/pull/4831): perf\(kiro\): after a shell command that is not AI-DLC's, Kiro CLI's hook ends before the…, opened 2027-01-01
-- [awslabs/aidlc-workflows#4829](https://github.com/awslabs/aidlc-workflows/pull/4829): perf\(hooks\): the status hook loads the utility tool only when a task moves the stage, opened 2027-01-01
-- [awslabs/aidlc-workflows#4827](https://github.com/awslabs/aidlc-workflows/pull/4827): test\(unit\): two macOS test files no longer fail on a small runner or on Bun's own cache, opened 2027-01-01
 <!-- OPEN-PRS:END -->
 
 </details>
@@ -92,22 +92,22 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 ## Issues I've reported
 
 <!-- OPEN-ISSUES:START -->
+- [awslabs/aidlc-workflows#4840](https://github.com/awslabs/aidlc-workflows/issues/4840): \[Bug\]: On Windows every command and hook loads the engine library to look for an…, opened 2027-01-02
+- [awslabs/aidlc-workflows#4838](https://github.com/awslabs/aidlc-workflows/issues/4838): \[Bug\]: With an invalid default scope, \`next --project-dir\` records the error in the…, opened 2027-01-02
 - [awslabs/aidlc-workflows#4834](https://github.com/awslabs/aidlc-workflows/issues/4834): \[Bug\]: On Codex a core hook that fails on its own lets the call through and leaves no…, opened 2027-01-01
 - [awslabs/aidlc-workflows#4832](https://github.com/awslabs/aidlc-workflows/issues/4832): \[Feature\]: The native binary runs the core hooks it carries instead of reading them…, opened 2027-01-01
 - [awslabs/aidlc-workflows#4830](https://github.com/awslabs/aidlc-workflows/issues/4830): \[Feature\]: On Kiro CLI, skip the hook after a shell command that is not AI-DLC's before…, opened 2027-01-01
-- [awslabs/aidlc-workflows#4828](https://github.com/awslabs/aidlc-workflows/issues/4828): \[Feature\]: The status hook loads the utility tool only when a task moves the stage, opened 2027-01-01
-- [awslabs/aidlc-workflows#4826](https://github.com/awslabs/aidlc-workflows/issues/4826): \[Bug\]: Two unit test files fail on macOS on main: one runs out of time, one counts…, opened 2027-01-01
 <!-- OPEN-ISSUES:END -->
 
 <details>
 <summary><b>Recently closed</b></summary>
 
 <!-- CLOSED-ISSUES:START -->
+- [awslabs/aidlc-workflows#4828](https://github.com/awslabs/aidlc-workflows/issues/4828): \[Feature\]: The status hook loads the utility tool only when a task moves the stage, resolved 2027-01-02
+- [awslabs/aidlc-workflows#4826](https://github.com/awslabs/aidlc-workflows/issues/4826): \[Bug\]: Two unit test files fail on macOS on main: one runs out of time, one counts…, resolved 2027-01-02
 - [awslabs/aidlc-workflows#4777](https://github.com/awslabs/aidlc-workflows/issues/4777): \[Feature\]: Build the native binary with \`--splitting\`, so a start stops parsing the…, resolved 2027-01-01
 - [awslabs/aidlc-workflows#4778](https://github.com/awslabs/aidlc-workflows/issues/4778): \[Bug\]: After a team rule changes mid-chat, every later step sends the full rules again…, resolved 2027-01-01
 - [awslabs/aidlc-workflows#4779](https://github.com/awslabs/aidlc-workflows/issues/4779): \[Bug\]: On Kiro IDE one shell or write card still starts up to five more engines, resolved 2026-12-31
-- [awslabs/aidlc-workflows#4352](https://github.com/awslabs/aidlc-workflows/issues/4352): \[Bug\]: Adding a second harness on a fresh clone fails with "managed block has no…, resolved 2026-12-29
-- [youki-dev/youki#4022](https://github.com/youki-dev/youki/issues/4022): \[Bug\]: rootless create succeeds when the container cannot join its existing cgroup, resolved 2026-12-29
 <!-- CLOSED-ISSUES:END -->
 
 </details>
