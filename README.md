@@ -158,39 +158,39 @@ xAI Grok is a separate provider from Groq in [weirling](https://github.com/mohit
 </p>
 
 <!-- LOC-STATS-START -->
-![Lines of code in my public repos: 581,759](https://img.shields.io/badge/code%20in%20my%20public%20repos-581.76k%20lines-blue) ![Lines added in merged PRs to other projects: 52,810](https://img.shields.io/badge/added%20via%20merged%20PRs%20to%20other%20projects-52.81k%20lines-green)
+![Lines of code in my public repos: 584,165](https://img.shields.io/badge/code%20in%20my%20public%20repos-584.16k%20lines-blue) ![Lines added in merged PRs to other projects: 52,998](https://img.shields.io/badge/added%20via%20merged%20PRs%20to%20other%20projects-53k%20lines-green)
 
 <details>
 <summary>Lines-of-code details</summary>
 
-_As of 2027-01-01. Counts own public, non-fork, non-archived repositories (cloc, excluding data/docs formats and vendored/build directories)._
+_As of 2027-01-02. Counts own public, non-fork, non-archived repositories (cloc, excluding data/docs formats and vendored/build directories)._
 
 | Metric | Count |
 |--------|------:|
 | Repositories counted | 60 |
 | Empty repositories skipped | 4 |
 | Failed repositories | 0 |
-| Files | 8,649 |
-| Code lines | 581,759 |
-| Comment lines | 70,787 |
-| Blank lines | 89,666 |
+| Files | 8,677 |
+| Code lines | 584,165 |
+| Comment lines | 70,874 |
+| Blank lines | 89,950 |
 
 **Top 15 languages by code lines**
 
 | Language | Files | Code | Comment | Blank |
 |----------|------:|-----:|--------:|------:|
-| Python | 1,361 | 153,676 | 32,172 | 37,621 |
-| TypeScript | 884 | 100,738 | 8,202 | 13,410 |
+| Python | 1,375 | 155,288 | 32,267 | 37,864 |
+| TypeScript | 898 | 101,510 | 8,188 | 13,442 |
 | Rust | 789 | 76,710 | 8,928 | 4,946 |
 | C | 1,759 | 56,634 | 6,827 | 8,049 |
 | Assembly | 2,181 | 44,147 | 4,776 | 221 |
 | Go | 320 | 40,789 | 1,761 | 5,483 |
-| CSS | 43 | 29,998 | 603 | 3,638 |
-| YAML | 218 | 18,318 | 963 | 3,096 |
+| CSS | 43 | 30,007 | 604 | 3,639 |
+| YAML | 218 | 18,323 | 968 | 3,096 |
 | TOML | 149 | 12,187 | 303 | 1,859 |
 | JavaScript | 127 | 11,444 | 1,276 | 1,567 |
 | Swift | 51 | 8,251 | 1,938 | 2,347 |
-| HTML | 64 | 7,217 | 61 | 812 |
+| HTML | 64 | 7,225 | 61 | 820 |
 | Bourne Shell | 257 | 6,263 | 897 | 750 |
 | SWIG | 3 | 3,765 | 0 | 3,766 |
 | C/C++ Header | 142 | 2,692 | 609 | 511 |
@@ -199,7 +199,7 @@ _As of 2027-01-01. Counts own public, non-fork, non-archived repositories (cloc,
 
 | Repository | Code |
 |------------|-----:|
-| [mohitmishra786/weirling](https://github.com/mohitmishra786/weirling) | 60,175 |
+| [mohitmishra786/weirling](https://github.com/mohitmishra786/weirling) | 62,581 |
 | [mohitmishra786/neuro-code](https://github.com/mohitmishra786/neuro-code) | 46,659 |
 | [mohitmishra786/understandingCompiler](https://github.com/mohitmishra786/understandingCompiler) | 40,497 |
 | [mohitmishra786/decoding-magic-of-compiler-code](https://github.com/mohitmishra786/decoding-magic-of-compiler-code) | 39,909 |
@@ -220,13 +220,13 @@ _As of 2027-01-01. Counts own public, non-fork, non-archived repositories (cloc,
 | [mohitmishra786/yt-setup](https://github.com/mohitmishra786/yt-setup) | 9,667 |
 | [mohitmishra786/control](https://github.com/mohitmishra786/control) | 8,818 |
 
-**Lines changed in my 207 merged PRs to other people's public repos**: +52,810 / -24,635 _(from the PR file diffs; data, docs, lockfiles and notebooks excluded)_
+**Lines changed in my 209 merged PRs to other people's public repos**: +52,998 / -24,733 _(from the PR file diffs; data, docs, lockfiles and notebooks excluded)_
 
 | Language | Added | Removed |
 |----------|------:|--------:|
 | Python | 17,833 | 687 |
 | Rust | 10,795 | 1,735 |
-| TypeScript | 10,514 | 1,539 |
+| TypeScript | 10,702 | 1,637 |
 | Other | 4,060 | 202 |
 | Dart | 2,525 | 1,022 |
 | YAML | 2,460 | 2,003 |
